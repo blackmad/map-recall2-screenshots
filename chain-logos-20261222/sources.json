@@ -1,0 +1,500 @@
+{
+ "30ml": {
+  "url": "https://30ml.nl/wp-content/themes/roaldcraenen_v2.1/images/logo.svg",
+  "page": "https://30ml.nl/",
+  "width": 67,
+  "note": "white, for a dark board"
+ },
+ "abn-amro": {
+  "url": "inline data: SVG in page header",
+  "page": "https://www.abnamro.nl/nl/prive/index.html",
+  "width": 295,
+  "note": ""
+ },
+ "adidas": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Adidas%202022%20logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adidas_2022_logo.svg",
+  "width": 1000,
+  "note": "three-bars symbol only"
+ },
+ "asn-bank": {
+  "url": "https://static.asn.nl/illustration/logo-asn.svg",
+  "page": "https://www.asnbank.nl/home.html",
+  "width": 145,
+  "note": ""
+ },
+ "autotaalglas": {
+  "url": "https://www.autotaalglas.nl/images/svgs/autotaalglas-logo-white.svg",
+  "page": "https://www.autotaalglas.nl/",
+  "width": 150,
+  "note": "white and blue, for a dark board"
+ },
+ "bagelboy": {
+  "url": "inline SVG in page header",
+  "page": "https://www.bagelboyshop.com/",
+  "width": 132,
+  "note": ""
+ },
+ "basic-fit": {
+  "url": "https://www.basic-fit.com/on/demandware.static/Sites-BFE-Site/-/default/dw1445332f/img/svg/logo-bf-orange.svg",
+  "page": "https://www.basic-fit.com/nl-nl/home",
+  "width": 88,
+  "note": ""
+ },
+ "bershka": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bershka%20logo%202023.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bershka_logo_2023.svg",
+  "width": 500,
+  "note": ""
+ },
+ "bouwmaat": {
+  "url": "https://www.bouwmaat.nl/cdn/shop/files/Bouwmaat_BlauwDonkerBlauw_RGB.svg?v=1783008129",
+  "page": "https://www.bouwmaat.nl/",
+  "width": 306,
+  "note": "the blue bar under the name has no slogan in it"
+ },
+ "burgerbar": {
+  "url": "https://www.burgerbar.nl/wp-content/uploads/BURGERBAR-LOGO-WORDMARK_06.png",
+  "page": "https://www.burgerbar.nl/",
+  "width": 1710,
+  "note": "white, for a dark board"
+ },
+ "burgermeester": {
+  "url": "https://burgermeester.eu/img/logonew@2x.png",
+  "page": "https://burgermeester.eu/",
+  "width": 976,
+  "note": ""
+ },
+ "calzedonia": {
+  "url": "https://www.calzedonia.com/on/demandware.static/-/Library-Sites-CalzedoniaContentLibrary/nl_NL/Calzedonia_logo.svg",
+  "page": "https://www.calzedonia.com/nl/",
+  "width": 1191,
+  "note": ""
+ },
+ "cannibale-royale": {
+  "url": "https://cannibaleroyale.nl/wp-content/themes/cannibale-royale/public/images/branding/logo.0903be.svg",
+  "page": "https://cannibaleroyale.nl/nl/home/",
+  "width": 300,
+  "note": "white, for a dark board"
+ },
+ "carglass": {
+  "url": "https://www.carglass.nl/drupal/drupal-next/assets/dependencies/6c4693eb546fdd5f37580cfd81ed7d41d6d1418385ae56ce9fcee07c2533cd41/logo.svg",
+  "page": "https://www.carglass.nl/",
+  "width": 59,
+  "note": ""
+ },
+ "chatime": {
+  "url": "https://cdn.chatime.com/2026/08/chatime-stacked-white-YLD3ICQX.svg",
+  "page": "https://chatime.com/",
+  "width": 101,
+  "note": "round mark, white disc; from the international site"
+ },
+ "coolblue": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Coolblue%20Logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Coolblue_Logo.svg",
+  "width": 400,
+  "note": "round mark"
+ },
+ "cos": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/COS%20Logo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:COS_Logo.png",
+  "width": 705,
+  "note": ""
+ },
+ "d-reizen": {
+  "url": "https://cdn.d-reizen.nl/themes/D-reizen/img/d-reizen.nl/Base/logo/d-reizen_logo_left.svg",
+  "page": "https://www.d-reizen.nl/",
+  "width": 264,
+  "note": ""
+ },
+ "de-japanner": {
+  "url": "https://images.squarespace-cdn.com/content/v1/64142077649ae446b84580f3/1de0b78e-f4f5-4c58-bc62-0fe39f0f3a00/japanner_logo_wit.png",
+  "page": "https://www.dejapanner.com/",
+  "width": 545,
+  "note": "white round mark"
+ },
+ "diesel": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Diesel.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Diesel.svg",
+  "width": 187,
+  "note": ""
+ },
+ "dirck-iii": {
+  "url": "https://www.dirckiii.nl/media/logo/websites/1/Group_3_2x.png",
+  "page": "https://www.dirckiii.nl/",
+  "width": 487,
+  "note": ""
+ },
+ "doppio-espresso": {
+  "url": "https://www.doppio-espresso.nl/wp-content/uploads/2025/06/doppio-logo-caffe-cucina_licht_2023.svg",
+  "page": "https://www.doppio-espresso.nl/",
+  "width": 426,
+  "note": "cream, for a dark board; caffe & cucina version"
+ },
+ "ecco": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ecco%20shoes%20logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ecco_shoes_logo.svg",
+  "width": 525,
+  "note": ""
+ },
+ "gauchos": {
+  "url": "https://static.wixstatic.com/media/17f7b0_cf53734054b641eca07092a25bf868ee~mv2.png",
+  "page": "https://www.gauchosgrill.nl/",
+  "width": 1116,
+  "note": "grey and dark letters with a \"since 1976\" line"
+ },
+ "geldmaat": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Geldmaat%20logo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Geldmaat_logo.png",
+  "width": 2000,
+  "note": "yellow background"
+ },
+ "gollem": {
+  "url": "https://cafegollem.nl/wp-content/uploads/2026/06/cropped-Tekengebied_500px-removebg-preview.png",
+  "page": "https://cafegollem.nl/",
+  "width": 512,
+  "note": "round illustrated mark"
+ },
+ "goudwisselkantoor": {
+  "url": "https://www.goudwisselkantoor.nl/wp-content/themes/goudwisselkantoor/ferrari/gwk-styleguide/img/nl/logo-1984.svg",
+  "page": "https://www.goudwisselkantoor.nl/",
+  "width": 614,
+  "note": "includes the \"sinds 1984\" part"
+ },
+ "hizi-hair": {
+  "url": "https://www.hizihair.nl/wp-content/uploads/2026/07/HiziHair_gevellogo_noPadding-scaled.png",
+  "page": "https://www.hizihair.nl/",
+  "width": 2560,
+  "note": ""
+ },
+ "joe-and-the-juice": {
+  "url": "https://www.joejuice.com/assets/logo-D5gjnUki.svg",
+  "page": "https://www.joejuice.com/",
+  "width": 1339,
+  "note": "round pink symbol only, no wordmark found; the sign may be text"
+ },
+ "johnny-s-burger-company": {
+  "url": "https://cdn.prod.website-files.com/6a33d378c50e1ae494eb052b/6a3d13a9ae18f6c77ec6aab2_JBC%20logo.avif",
+  "page": "https://www.johnnys.nl/",
+  "width": 3972,
+  "note": "converted from AVIF"
+ },
+ "kaldi": {
+  "url": "https://www.kaldi.nl/cdn/shop/files/Kaldi_Logo_-_Koper.jpg?v=1754303457",
+  "page": "https://www.kaldi.nl/",
+  "width": 576,
+  "note": "white background; converted from JPEG"
+ },
+ "keuken-kampioen": {
+  "url": "https://app-dmgd01saaso3ga7p001.cms.optimizely.com/Content/2.-keukenkampioen/_assets/favicons--logo/logo/keukenkampioen-190.png",
+  "page": "https://www.keukenkampioen.nl/",
+  "width": 190,
+  "note": "only 190 px wide, largest found"
+ },
+ "keukenconcurrent": {
+  "url": "https://app-dmgd01saaso3ga7p001.cms.optimizely.com/Content/4.-keukenconcurrent/_assets/favicons--logo/logo/keukenconcurrent-170.png",
+  "page": "https://www.keukenconcurrent.nl/",
+  "width": 170,
+  "note": "only 170 px wide, largest found"
+ },
+ "kinki": {
+  "url": "https://www.kinki.nl/wp-content/uploads/2026/09/kinki_logo_nopad.png",
+  "page": "https://www.kinki.nl/",
+  "width": 493,
+  "note": ""
+ },
+ "kwekkeboom": {
+  "url": "https://kwekkeboom.amsterdam/wp-content/uploads/2022/04/Kwekkeboomlogo.png",
+  "page": "https://kwekkeboom.amsterdam/",
+  "width": 1000,
+  "note": ""
+ },
+ "kwik-fit": {
+  "url": "https://www.kwik-fit.nl/media/logo2.png",
+  "page": "https://www.kwik-fit.nl/",
+  "width": 347,
+  "note": "cropped to the blue version from a two-version sprite; under 400 px"
+ },
+ "livera": {
+  "url": "https://www.livera.nl/_next/static/media/logo-livera.ffcd2302.svg",
+  "page": "https://www.livera.nl/",
+  "width": 98,
+  "note": ""
+ },
+ "lululemon": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lululemon%20Athletica%20logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg",
+  "width": 33,
+  "note": "symbol only"
+ },
+ "manfield": {
+  "url": "inline SVG in page header",
+  "page": "https://www.manfield.com/",
+  "width": 182,
+  "note": ""
+ },
+ "maoz": {
+  "url": "https://maozfalafel.eu/wp-content/uploads/2024/02/MaozFalafel.png",
+  "page": "https://maozfalafel.eu/",
+  "width": 992,
+  "note": ""
+ },
+ "maxi-zoo": {
+  "url": "https://cdn.prod.website-files.com/63172f5ac8e9d5bdce585af3/669a1378ecf0b0084c6809d9_MZ-logo_horizontal_white_sRGB.png",
+  "page": "https://www.maxizoo.nl/",
+  "width": 5556,
+  "note": "white, for a dark board"
+ },
+ "menspire": {
+  "url": "https://menspire.nl/wp-content/uploads/2024/09/menspire.svg",
+  "page": "https://menspire.nl/",
+  "width": 1150,
+  "note": "white, for a dark board"
+ },
+ "mr-sushi": {
+  "url": "https://mrsushi.nl/wp-content/uploads/2023/02/logo_mrsushi-1.svg",
+  "page": "https://mrsushi.nl/",
+  "width": 441,
+  "note": "white, for a dark board"
+ },
+ "ms-mode": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MS%20Mode%20logo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:MS_Mode_logo.png",
+  "width": 2630,
+  "note": ""
+ },
+ "multivlaai": {
+  "url": "https://www.multivlaai.nl/static/version1797869161/frontend/Multivlaai/Multivlaai/nl_NL/images/logo.svg",
+  "page": "https://www.multivlaai.nl/",
+  "width": 1616,
+  "note": ""
+ },
+ "odin": {
+  "url": "inline SVG in page",
+  "page": "https://www.odin.nl/",
+  "width": 586,
+  "note": ""
+ },
+ "old-amsterdam-cheese-store": {
+  "url": "https://oldamsterdam.com/wp-content/uploads/2025/08/LogoOldAmsterdam-1.png",
+  "page": "https://oldamsterdam.com/",
+  "width": 1142,
+  "note": "white; brand wordmark from oldamsterdam.com, where the store site redirects; may differ from the shop sign"
+ },
+ "pauw": {
+  "url": "inline SVG in page header",
+  "page": "https://pauw.com/",
+  "width": 138,
+  "note": ""
+ },
+ "pazzi": {
+  "url": "https://cdn.prod.website-files.com/6a1943ae91229695f15be36a/6a19581139df80166aac4249_Pazzi%20Logo%20%5BGreen%5D.svg",
+  "page": "https://www.pazziamsterdam.nl/",
+  "width": 38,
+  "note": "symbol only, no wordmark found"
+ },
+ "pizza-beppe": {
+  "url": "https://cdn.prod.website-files.com/631f2fd46a6cdc4ec879caf3/6329c0b36c502731991da616_Logo.svg",
+  "page": "https://www.pizzabeppe.nl/",
+  "width": 145,
+  "note": "carries a small \"QUATTRO\" line that the sign may not have"
+ },
+ "plts": {
+  "url": "inline SVG in page header",
+  "page": "https://www.plts.nl/en",
+  "width": 84,
+  "note": ""
+ },
+ "poke-perfect": {
+  "url": "https://pokeperfect.nl/assets/logo/poke-perfect-logo.png",
+  "page": "https://pokeperfect.nl/",
+  "width": 1537,
+  "note": ""
+ },
+ "printerette": {
+  "url": "https://printerette.nl/files/public/company/1-logo.jpg",
+  "page": "https://printerette.nl/",
+  "width": 676,
+  "note": "white background; converted from JPEG"
+ },
+ "pull-and-bear": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pull%26Bear%20logo%202023.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pull%26Bear_logo_2023.svg",
+  "width": 375,
+  "note": ""
+ },
+ "rabobank": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rabobank%20text%20logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rabobank_text_logo.svg",
+  "width": 2500,
+  "note": ""
+ },
+ "rataplan": {
+  "url": "https://rataplan.nl/wp-content/uploads/2024/02/RataPlan-logo-kleur.png",
+  "page": "https://rataplan.nl/",
+  "width": 600,
+  "note": ""
+ },
+ "saint-jean": {
+  "url": "https://www.saintjean.nl/cdn/shop/files/Saint-Jean_Logo_Straight_black.png?v=1631622831",
+  "page": "https://www.saintjean.nl/",
+  "width": 940,
+  "note": ""
+ },
+ "schoonenberg": {
+  "url": "https://eu-images.contentstack.com/v3/assets/blt7831180d775082fd/bltad9fa5ca57176516/695ba84c82ed4e5789400e90/Schoonenberg-logo-kleinere-bol-web.png?branch=web_prod",
+  "page": "https://www.schoonenberg.nl/",
+  "width": 1536,
+  "note": "\"100 jaar\" anniversary edition; the shop sign is probably without it"
+ },
+ "screaming-beans": {
+  "url": "https://www.screamingbeans.nl/cdn/shop/files/Screaming-Beans-Logotype_212121.svg?v=1768395367",
+  "page": "https://www.screamingbeans.nl/",
+  "width": 347,
+  "note": ""
+ },
+ "shurgard": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shurgard%20Logo%202012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Shurgard_Logo_2012.jpg",
+  "width": 290,
+  "note": "only 290 px wide (JPEG source, converted); white panel with red frame"
+ },
+ "siebel": {
+  "url": "https://www.siebeljuweliers.nl/media/25/ae/8d/1690553726/Siebel_lang_zwart_1912_nieuw%20%281%29.svg?ts=1690553726",
+  "page": "https://www.siebeljuweliers.nl/",
+  "width": 1306,
+  "note": "includes \"sinds 1912\""
+ },
+ "sportcity": {
+  "url": "https://www.sportcity.nl/static/images/sportcity/logos/logo-light.svg",
+  "page": "https://www.sportcity.nl/",
+  "width": 210,
+  "note": "white, for a dark board"
+ },
+ "stradivarius": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stradivarius%20logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Stradivarius_logo.svg",
+  "width": 500,
+  "note": ""
+ },
+ "sundays": {
+  "url": "https://sundays.nl/wp-content/uploads/logo.png",
+  "page": "https://sundays.nl/",
+  "width": 500,
+  "note": ""
+ },
+ "sushito": {
+  "url": "https://sushito.nl/wp-content/uploads/2021/04/Logo-wit-simpel.svg",
+  "page": "https://sushito.nl/",
+  "width": 1417,
+  "note": "green on a white rounded panel"
+ },
+ "swapfiets": {
+  "url": "inline data: SVG in page header",
+  "page": "https://swapfiets.nl/",
+  "width": 82,
+  "note": ""
+ },
+ "takumi": {
+  "url": "https://www.takumiramennoodles.com/wp-content/uploads/2021/11/Logo2-black.png",
+  "page": "https://www.takumiramennoodles.com/",
+  "width": 595,
+  "note": ""
+ },
+ "technische-unie": {
+  "url": "https://nld-tecunie.mo.cloudinary.net/scontent/images/themes/nld-tecunie/logo-white.svg",
+  "page": "https://www.technischeunie.nl/nl-nl",
+  "width": 284,
+  "note": "white, for a dark board"
+ },
+ "the-breakfast-club": {
+  "url": "https://www.thebreakfastclub.nl/_next/static/immutable/media/logo-wide.0x1mm_47aqvz1.svg",
+  "page": "https://www.thebreakfastclub.nl/",
+  "width": 851,
+  "note": "white, for a dark board"
+ },
+ "the-color": {
+  "url": "https://www.thecolor.nl/wp-content/uploads/2018/07/The-Color-Logo-ZW.jpeg",
+  "page": "https://www.thecolor.nl/",
+  "width": 768,
+  "note": "white background; includes \"hair coloring salon\" line; converted from JPEG"
+ },
+ "the-lebanese-sajeria": {
+  "url": "https://thesajeria.com/wp-content/uploads/2023/10/Sajeria-Logo.png",
+  "page": "https://thesajeria.com/",
+  "width": 1218,
+  "note": ""
+ },
+ "the-seafood-bar": {
+  "url": "https://theseafoodbar.com/wp-content/uploads/2023/05/SFB-Logo.jpg",
+  "page": "https://theseafoodbar.com/",
+  "width": 1750,
+  "note": "white background; converted from JPEG"
+ },
+ "the-sting": {
+  "url": "inline SVG in page header",
+  "page": "https://www.thesting.com:443/nl-nl/home",
+  "width": 161,
+  "note": ""
+ },
+ "tommy-hilfiger": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tommy%20hilfig%20vectorlogo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tommy_hilfig_vectorlogo.svg",
+  "width": 567,
+  "note": ""
+ },
+ "tours-and-tickets": {
+  "url": "inline SVG in page header",
+  "page": "https://www.tours-tickets.com/",
+  "width": 190,
+  "note": "red and blue on transparent"
+ },
+ "tui": {
+  "url": "https://mwa.tui.com/shared/mwa/assets/v2/logos/tui/tui-logo.svg",
+  "page": "https://www.tui.nl/",
+  "width": 389,
+  "note": ""
+ },
+ "urban-outfitters": {
+  "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Urban%20Outfitters%20logo.svg",
+  "page": "https://commons.wikimedia.org/wiki/File:Urban_Outfitters_logo.svg",
+  "width": 2420,
+  "note": ""
+ },
+ "used-products": {
+  "url": "https://usedproducts.nl/images/used-products-logo.png",
+  "page": "https://usedproducts.nl/",
+  "width": 512,
+  "note": "round mark"
+ },
+ "vanharen": {
+  "url": "https://asset.vanharen.nl/f_auto,q_100,d_fallback-vha.png/g_west,c_fill,w_245,h_30/dpr_2.0/vanharen-px",
+  "page": "https://www.vanharen.nl/nl-nl/",
+  "width": 490,
+  "note": ""
+ },
+ "warmteservice": {
+  "url": "https://www.warmteservice.nl/images/logo.desktop.svg",
+  "page": "https://www.warmteservice.nl/",
+  "width": 216,
+  "note": "white, for a dark board"
+ },
+ "we-are-labels": {
+  "url": "https://wearelabels.com/cdn/shop/files/We_Are_Labels_Logo.png?v=1768813900",
+  "page": "https://wearelabels.com/",
+  "width": 1973,
+  "note": ""
+ },
+ "yoyo": {
+  "url": "inline SVG in page header",
+  "page": "https://www.yoyofreshtea.com/",
+  "width": 156,
+  "note": "white with green leaves, for a dark board"
+ },
+ "zuivelhoeve": {
+  "url": "https://www.zuivelhoeve.nl/uploads/brand/logo.svg",
+  "page": "https://www.zuivelhoeve.nl/",
+  "width": 518,
+  "note": ""
+ }
+}
