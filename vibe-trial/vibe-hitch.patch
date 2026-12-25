@@ -1,0 +1,37 @@
+diff --git a/src/canalRecall/engine/hitchRecorder.test.ts b/src/canalRecall/engine/hitchRecorder.test.ts
+index 3243698d78..e04fa150a6 100644
+--- a/src/canalRecall/engine/hitchRecorder.test.ts
++++ b/src/canalRecall/engine/hitchRecorder.test.ts
+@@ -50,7 +50,12 @@ test('the frame path allocates nothing: sampled heap of the loop with the record
+   // which makes total_allocated_bytes (below) noisy. An object or boxed number per frame would add 16+ bytes a frame.
+   const { Session } = await import('node:inspector/promises');
+   const clock = { t: 0 };
+-  const rec = new HitchRecorder();
++  // The fake clock, like every other test here: on the measured path Node's own performance.now never runs. That matters
++  // because its boxing is version-dependent, not recorder work: Node 22's V8 boxes the double performance.now returns at
++  // every recorder call site (~82 sampled bytes a frame charged to hitchRecorder.ts frames), Node 24's V8 does not (0.8).
++  // With the fake clock the one remaining boxed double per now() lands in the `now` frame the walk already excludes, on
++  // both versions, so `own` measures only what the recorder's own functions allocate.
++  const rec = new HitchRecorder(() => clock.t);
+   const none = new NoRecorder();
+   rec.setNotch(3); rec.setPixelRatio(2); rec.setState(true, false, false);
+   drive(rec, 3 * FRAME_SLOTS, clock);
+@@ -74,12 +79,12 @@ test('the frame path allocates nothing: sampled heap of the loop with the record
+   const withRec = await sampled(() => drive(rec, n, clock));
+   session.disconnect();
+   const perFrame = (withRec.bytes - base.bytes) / n;
+-  // Nothing in the recorder's own functions; the loop as a whole boxes about two clock reads a frame (~35 bytes): Node's
+-  // performance.now is a JS function whose double result is boxed (16 bytes) when the 25-call loop runs out of inlining
+-  // budget. Each call alone measures ~0.1 bytes a frame. An array per frame (frame path) would add 40-100+ bytes.
+-  // Thresholds (2026-11-30): CI's Node 24 read 0.84 own and 49.8 whole-loop bytes a frame, and a local run at load 94 read
+-  // 1.17 own, against 0.5 and 48 before. The bars now sit at half an object a frame (an object is 16+ bytes), above
+-  // sampling noise and below any real per-frame allocation inside the recorder.
++  // Nothing in the recorder's own functions; the loop as a whole boxes one clock read a frame (~16 bytes, the fake
++  // clock's double, charged to `now` on Node 22 and to the loop on Node 24): both versions read the same. An array per
++  // frame (frame path) would add 40-100+ bytes, an object 16+.
++  // Thresholds (2026-11-30): half an object a frame (an object is 16+ bytes), above sampling noise and below any real
++  // per-frame allocation inside the recorder. With the fake clock, Node 22 and Node 24 both read under 0.2 own and about
++  // 16 whole-loop bytes a frame (earlier, with performance.now on the path, Node 22 read 82 own and 211 whole-loop).
+   assert.ok(withRec.own / n < 8, `${(withRec.own / n).toFixed(3)} sampled bytes a frame inside hitchRecorder.ts`);
+   assert.ok(perFrame < 96, `${perFrame.toFixed(3)} sampled bytes a frame over the loop's own ${(base.bytes / n).toFixed(3)}`);
+ });
