@@ -1,0 +1,602 @@
+{
+ "b00000": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "b00000",
+  "seen": "Brick street, tiled pavement, and brick wall with gates",
+  "sure": 95
+ },
+ "b00006": {
+  "bare": 0,
+  "dm": 3,
+  "flower": "none",
+  "look": [
+   "low leafy mat",
+   "small-leaved shrub"
+  ],
+  "photo": "b00006",
+  "seen": "Dense low leafy groundcover bed with young trees",
+  "sure": 85
+ },
+ "b00010": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "b00010",
+  "seen": "Wide brick-paved path with grass beds on far sides",
+  "sure": 80
+ },
+ "b00032": {
+  "bare": 0,
+  "dm": 9,
+  "flower": "none",
+  "look": [
+   "broad glossy evergreen"
+  ],
+  "photo": "b00032",
+  "seen": "Dense bed of broad glossy evergreen laurel shrubs",
+  "sure": 95
+ },
+ "b00041": {
+  "bare": 25,
+  "dm": 5,
+  "flower": "pink",
+  "look": [
+   "roses",
+   "wild or weedy"
+  ],
+  "photo": "b00041",
+  "seen": "Sparse pink roses, weeds, and bare soil before hedge",
+  "sure": 75
+ },
+ "b00047": {
+  "bare": 0,
+  "dm": 10,
+  "flower": "white",
+  "look": [
+   "other flowers"
+  ],
+  "photo": "b00047",
+  "seen": "Large bed of white hydrangeas beside brick street",
+  "sure": 95
+ },
+ "b00056": {
+  "bare": 25,
+  "dm": 4,
+  "flower": "purple",
+  "look": [
+   "other flowers",
+   "grass or sedge tussocks"
+  ],
+  "photo": "b00056",
+  "seen": "Curved corner bed with mixed flowers and grasses",
+  "sure": 90
+ },
+ "b00075": {
+  "bare": 0,
+  "dm": 7,
+  "flower": "yellow",
+  "look": [
+   "wild or weedy",
+   "other flowers"
+  ],
+  "photo": "b00075",
+  "seen": "Bushy wild plants with tiny yellow flowers by tram tracks",
+  "sure": 75
+ },
+ "b00077": {
+  "bare": 0,
+  "dm": 20,
+  "flower": "none",
+  "look": [
+   "clipped hedge",
+   "broad glossy evergreen"
+  ],
+  "photo": "b00077",
+  "seen": "Tall clipped broad-leaved evergreen hedge along footpath",
+  "sure": 95
+ },
+ "b00080": {
+  "bare": 0,
+  "dm": 8,
+  "flower": "none",
+  "look": [
+   "clipped hedge"
+  ],
+  "photo": "b00080",
+  "seen": "Low clipped green deciduous hedge beside brick path",
+  "sure": 90
+ },
+ "fine-13": {
+  "bare": 0,
+  "dm": 6,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub",
+   "low leafy mat"
+  ],
+  "photo": "fine-13",
+  "seen": "Sprawling small-leaved shrubs around a lamppost by brick wall",
+  "sure": 85
+ },
+ "fine-22": {
+  "bare": 0,
+  "dm": 8,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub",
+   "low leafy mat"
+  ],
+  "photo": "fine-22",
+  "seen": "Dense green small-leaved shrubs growing along a brick wall",
+  "sure": 80
+ },
+ "fine-31": {
+  "bare": 25,
+  "dm": 5,
+  "flower": "purple",
+  "look": [
+   "spiky lavender or salvia"
+  ],
+  "photo": "fine-31",
+  "seen": "Mounds of purple-flowering lavender with bare soil between them",
+  "sure": 95
+ },
+ "fine-34": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "fine-34",
+  "seen": "Asphalt road intersection with lavender bed in bottom-left corner",
+  "sure": 85
+ },
+ "p00000": {
+  "bare": 25,
+  "dm": 5,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub"
+  ],
+  "photo": "p00000",
+  "seen": "Raised brick bed with low brownish-green small-leaved shrubs",
+  "sure": 90
+ },
+ "p00002": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00002",
+  "seen": "white car parked beside paving and grass lawn",
+  "sure": 90
+ },
+ "p00005": {
+  "bare": 25,
+  "dm": 10,
+  "flower": "none",
+  "look": [
+   "wild or weedy"
+  ],
+  "photo": "p00005",
+  "seen": "fenced area with tall weeds, grass, and fallen logs",
+  "sure": 75
+ },
+ "p00006": {
+  "bare": 0,
+  "dm": 3,
+  "flower": "none",
+  "look": [
+   "ivy"
+  ],
+  "photo": "p00006",
+  "seen": "mounded bed of dense ivy beside blue trailer",
+  "sure": 95
+ },
+ "p00007": {
+  "bare": 0,
+  "dm": 7,
+  "flower": "white",
+  "look": [
+   "other flowers",
+   "low leafy mat"
+  ],
+  "photo": "p00007",
+  "seen": "planted border with hydrangeas, white and yellow flowers",
+  "sure": 90
+ },
+ "p00009": {
+  "bare": 0,
+  "dm": 5,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub"
+  ],
+  "photo": "p00009",
+  "seen": "low small-leaved shrubs beside red cycle path",
+  "sure": 85
+ },
+ "p00010": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00010",
+  "seen": "Brick-paved parking lot with parked cars",
+  "sure": 95
+ },
+ "p00012": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00012",
+  "seen": "Paved street, sidewalk, lamppost, and wooden fence",
+  "sure": 95
+ },
+ "p00013": {
+  "bare": 0,
+  "dm": 9,
+  "flower": "none",
+  "look": [
+   "clipped hedge"
+  ],
+  "photo": "p00013",
+  "seen": "Tiled sidewalk with a long clipped hedge behind it",
+  "sure": 85
+ },
+ "p00014": {
+  "bare": 0,
+  "dm": 8,
+  "flower": "pink",
+  "look": [
+   "other flowers"
+  ],
+  "photo": "p00014",
+  "seen": "Parked silver car before a bed of pink hydrangeas",
+  "sure": 90
+ },
+ "p00017": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00017",
+  "seen": "Brick-paved road with grass verge and distant trees",
+  "sure": 95
+ },
+ "p00018": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00018",
+  "seen": "Empty brick street with parked truck and cars",
+  "sure": 98
+ },
+ "p00019": {
+  "bare": 25,
+  "dm": 4,
+  "flower": "none",
+  "look": [
+   "wild or weedy"
+  ],
+  "photo": "p00019",
+  "seen": "Weedy grass patch beside grey waste bins and tree",
+  "sure": 85
+ },
+ "p00020": {
+  "bare": 50,
+  "dm": 2,
+  "flower": "none",
+  "look": [
+   "low leafy mat",
+   "bare earth"
+  ],
+  "photo": "p00020",
+  "seen": "Low leafy bed with bare soil beside concrete slabs",
+  "sure": 85
+ },
+ "p00021": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00021",
+  "seen": "Paved residential street with white stripes and brick walls",
+  "sure": 95
+ },
+ "p00022": {
+  "bare": 0,
+  "dm": 8,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub",
+   "low leafy mat"
+  ],
+  "photo": "p00022",
+  "seen": "Dense green shrubs in bed against brick building wall",
+  "sure": 90
+ },
+ "p00024": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00024",
+  "seen": "Curved paved sidewalk and glass building facade",
+  "sure": 98
+ },
+ "p00027": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00027",
+  "seen": "Brick paving and garage entrance with barrier",
+  "sure": 95
+ },
+ "p00028": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00028",
+  "seen": "Asphalt road and paved median with sparse weeds",
+  "sure": 92
+ },
+ "p00029": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00029",
+  "seen": "Red paved cycle path between shrubs and lawn",
+  "sure": 90
+ },
+ "p00031": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00031",
+  "seen": "Paved street, grey sidewalk, and brick wall",
+  "sure": 92
+ },
+ "p00032": {
+  "bare": 0,
+  "dm": 7,
+  "flower": "yellow",
+  "look": [
+   "small-leaved shrub",
+   "wild or weedy"
+  ],
+  "photo": "p00032",
+  "seen": "Raised brick bed with loose green shrubs and weeds.",
+  "sure": 80
+ },
+ "p00037": {
+  "bare": 50,
+  "dm": 2,
+  "flower": "none",
+  "look": [
+   "low leafy mat",
+   "wild or weedy"
+  ],
+  "photo": "p00037",
+  "seen": "Curved roadside bed with low weeds and bare soil.",
+  "sure": 80
+ },
+ "p00041": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00041",
+  "seen": "Parked cars along a street with lawn behind.",
+  "sure": 95
+ },
+ "p00042": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00042",
+  "seen": "Sidewalk, zone 30 sign, and brick wall with hedge.",
+  "sure": 85
+ },
+ "p00043": {
+  "bare": 0,
+  "dm": 10,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub"
+  ],
+  "photo": "p00043",
+  "seen": "Road, sidewalk, and green shrubs behind a low fence.",
+  "sure": 75
+ },
+ "p00047": {
+  "bare": 0,
+  "dm": 8,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub"
+  ],
+  "photo": "p00047",
+  "seen": "paved path beside dense small-leaved shrub bed",
+  "sure": 75
+ },
+ "p00048": {
+  "bare": 0,
+  "dm": 4,
+  "flower": "none",
+  "look": [
+   "low leafy mat",
+   "small-leaved shrub"
+  ],
+  "photo": "p00048",
+  "seen": "raised bed with dense low green foliage behind wall",
+  "sure": 85
+ },
+ "p00049": {
+  "bare": 0,
+  "dm": 4,
+  "flower": "white",
+  "look": [
+   "other flowers",
+   "wild or weedy"
+  ],
+  "photo": "p00049",
+  "seen": "roadside bed with grass and white daisy flowers",
+  "sure": 90
+ },
+ "p00050": {
+  "bare": 25,
+  "dm": 3,
+  "flower": "none",
+  "look": [
+   "low leafy mat"
+  ],
+  "photo": "p00050",
+  "seen": "low leafy groundcover bed between sidewalk and fence",
+  "sure": 85
+ },
+ "p00058": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00058",
+  "seen": "asphalt road with dashed lines and construction barriers",
+  "sure": 90
+ },
+ "p00061": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00061",
+  "seen": "Paved sidewalk, kerb, grass verge, trees, and reeds behind",
+  "sure": 90
+ },
+ "p00063": {
+  "bare": 0,
+  "dm": 7,
+  "flower": "none",
+  "look": [
+   "grass or sedge tussocks",
+   "wild or weedy"
+  ],
+  "photo": "p00063",
+  "seen": "Long narrow bed of tall grass tussocks along railing",
+  "sure": 85
+ },
+ "p00067": {
+  "bare": 25,
+  "dm": 10,
+  "flower": "none",
+  "look": [
+   "small-leaved shrub",
+   "ivy"
+  ],
+  "photo": "p00067",
+  "seen": "Planted bed with loose shrubs, ivy, and bare earth",
+  "sure": 85
+ },
+ "p00068": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00068",
+  "seen": "Paved sidewalk, empty parking spaces, and parking meter",
+  "sure": 95
+ },
+ "p00069": {
+  "bare": 0,
+  "dm": 0,
+  "flower": "none",
+  "look": [
+   "no bed visible"
+  ],
+  "photo": "p00069",
+  "seen": "Brick-paved street with parked car, bikes, and buildings",
+  "sure": 95
+ },
+ "perennial-19": {
+  "bare": 0,
+  "dm": 4,
+  "flower": "yellow",
+  "look": [
+   "low leafy mat",
+   "other flowers"
+  ],
+  "photo": "perennial-19",
+  "seen": "Low leafy perennial bed with tall yellow sunflowers",
+  "sure": 90
+ },
+ "t0005": {
+  "bare": 0,
+  "dm": 9,
+  "flower": "none",
+  "look": [
+   "broad glossy evergreen"
+  ],
+  "photo": "t0005",
+  "seen": "Broad glossy evergreen shrub bed behind paved sidewalk",
+  "sure": 85
+ },
+ "t0008": {
+  "bare": 0,
+  "dm": 12,
+  "flower": "none",
+  "look": [
+   "broad glossy evergreen"
+  ],
+  "photo": "t0008",
+  "seen": "Tall woody broad glossy evergreen shrub against wall",
+  "sure": 85
+ }
+}
