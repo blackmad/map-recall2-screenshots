@@ -105,3 +105,53 @@ Bottom row, left to right:
 7. "LUIERS" - soft peach nappy pack front, showing a folded nappy
 8. "PARFUM" - black and gold perfume box front
 
+
+## Sheet 8
+
+A flat texture atlas: a strict grid of 4 equal columns by 2 equal rows filling the whole square, eight cells, each cell exactly twice as tall as it is wide. Each cell is filled edge to edge with ONE flat front of a product pack. Straight-on orthographic flat artwork, no perspective, no can or bottle shape, no shelf, no shadows, no gaps or margins between cells, no cell borders, no outer border. Style: photographic, with one appetising photorealistic product picture in every cell, bold saturated colours. Each cell is flat printed artwork whose background colour runs right to the cell edge: no bevels, no raised edges, no foil frame, no wrinkles.
+Write the brand name as plain bold capital letters in an ordinary sans-serif typeface. Do not reproduce any real logo, mascot, emblem or real pack design; only the words and the colours given.
+The text sits in the upper third on plain background, in big readable condensed letters: two lines, the brand name small on the first line and the product name large on the second line, each on a single line that fits inside the cell. The picture sits entirely below the text, never overlapping. The only text in each cell is the words given for it, spelled exactly; no small print, no other text or numbers.
+Top row, left to right:
+1. small line "DE RUIJTER", large line "HAGELSLAG" - dark brown and pale blue; picture: chocolate sprinkles on a slice of buttered bread
+2. small line "BOLLETJE", large line "BESCHUIT" - yellow; picture: round crisp rusks
+3. small line "PEIJNENBURG", large line "ONTBIJTKOEK" - orange; picture: slices of brown spiced cake
+4. small line "HERO", large line "JAM" - white and red; picture: strawberries
+Bottom row, left to right:
+5. small line "CAMPINA", large line "VLA" - yellow and blue; picture: a bowl of yellow custard
+6. small line "CAMPINA", large line "MELK" - blue and white; picture: a glass of milk
+7. small line "OPTIMEL", large line "FRAMBOOS" - pink and white; picture: raspberries
+8. one large line only, "FRISTI" - bright pink; picture: red berries and a glass of pink yoghurt drink
+
+
+## Sheet 9
+
+A flat texture atlas: a strict grid of 4 equal columns by 2 equal rows filling the whole square, eight cells, each cell exactly twice as tall as it is wide. Each cell is filled edge to edge with ONE flat front of a product pack. Straight-on orthographic flat artwork, no perspective, no can or bottle shape, no shelf, no shadows, no gaps or margins between cells, no cell borders, no outer border. Style: photographic, with one appetising photorealistic product picture in every cell, bold saturated colours. Each cell is flat printed artwork whose background colour runs right to the cell edge: no bevels, no raised edges, no foil frame, no wrinkles.
+Write the brand name as plain bold capital letters in an ordinary sans-serif typeface. Do not reproduce any real logo, mascot, emblem or real pack design; only the words and the colours given.
+The text sits in the upper third on plain background, in big readable condensed letters: two lines, the brand name small on the first line and the product name large on the second line, each on a single line that fits inside the cell. The picture sits entirely below the text, never overlapping. The only text in each cell is the words given for it, spelled exactly; no small print, no other text or numbers.
+Top row, left to right:
+1. small line "DOUWE EGBERTS", large line "KOFFIE" - deep red; picture: a cup of coffee and coffee beans
+2. small line "PICKWICK", large line "BOSVRUCHTEN" - purple and green; picture: a glass of tea with forest berries
+3. small line "KARVAN CEVITAM", large line "SIROOP" - deep red; picture: raspberries
+4. small line "UNOX", large line "ERWTENSOEP" - blue and red; picture: a bowl of thick green pea soup
+Bottom row, left to right:
+5. small line "KOOPMANS", large line "PANNENKOEKEN" - yellow and blue; picture: a stack of pancakes
+6. small line "HONIG", large line "MACARONI" - red and orange; picture: elbow macaroni
+7. small line "CONIMEX", large line "KETJAP" - red and gold; picture: a small bowl of dark soy sauce
+8. small line "HAK", large line "APPELMOES" - green and white; picture: a bowl of apple sauce and an apple
+
+
+## Sheet 10
+
+A flat texture atlas: a strict grid of 4 equal columns by 2 equal rows filling the whole square, eight cells, each cell exactly twice as tall as it is wide. Each cell is filled edge to edge with ONE flat front of a product pack. Straight-on orthographic flat artwork, no perspective, no can or bottle shape, no shelf, no shadows, no gaps or margins between cells, no cell borders, no outer border. Style: photographic, with one appetising photorealistic product picture in every cell, bold saturated colours. Each cell is flat printed artwork whose background colour runs right to the cell edge: no bevels, no raised edges, no foil frame, no wrinkles.
+Write the brand name as plain bold capital letters in an ordinary sans-serif typeface. Do not reproduce any real logo, mascot, emblem or real pack design; only the words and the colours given.
+The text sits in the upper third on plain background, in big readable condensed letters: two lines, the brand name small on the first line and the product name large on the second line, each on a single line that fits inside the cell. The picture sits entirely below the text, never overlapping. The only text in each cell is the words given for it, spelled exactly; no small print, no other text or numbers.
+Top row, left to right:
+1. small line "MAGGI", large line "AROMA" - yellow and red; picture: fresh green herbs
+2. small line "REMIA", large line "FRITESSAUS" - yellow and white; picture: chips with creamy white sauce
+3. small line "ROBIJN", large line "WASMIDDEL" - pink and purple; picture: flowers and soft folded laundry
+4. small line "EDET", large line "WC-PAPIER" - soft green and white; picture: white toilet rolls
+Bottom row, left to right:
+5. small line "SULTANA", large line "FRUITBISCUIT" - red and gold; picture: fruit biscuits with raisins
+6. small line "VENZ", large line "HAGELSLAG" - red and dark brown; picture: a heap of chocolate sprinkles
+7. small line "UNOX", large line "ROOKWORST" - blue and orange; picture: a smoked sausage on kale
+8. small line "HERO", large line "CASSIS" - dark purple; picture: blackcurrants
