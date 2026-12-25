@@ -1,9 +1,9 @@
 diff --git a/src/canalRecall/routing/deadEnds.test.ts b/src/canalRecall/routing/deadEnds.test.ts
 new file mode 100644
-index 0000000000..80fd799c0d
+index 0000000000..21e3a462ae
 --- /dev/null
 +++ b/src/canalRecall/routing/deadEnds.test.ts
-@@ -0,0 +1,217 @@
+@@ -0,0 +1,262 @@
 +import { test } from 'node:test';
 +import assert from 'node:assert/strict';
 +import {
@@ -103,6 +103,14 @@ index 0000000000..80fd799c0d
 +  assert.equal(graphNodes([feat('f', [at(0, 0), at(9, 0)])], 20).size, 1);
 +  // Rounding is to the nearest cell: 2.5 m and 3.5 m sit on opposite sides of the 3 m boundary.
 +  assert.equal(graphNodes([feat('f', [at(2.5, 0), at(3.5, 0)])]).size, 2);
++  // ... on both axes, not just x.
++  assert.equal(graphNodes([feat('f', [at(0, 2.5), at(0, 3.5)])]).size, 2);
++  // The cell key divides by mergeMeters: 2.95 m and 3.05 m are in different cells by round(x/6)
++  // (0 vs 1) but in the same cell by round(x*6) (18 vs 18).
++  assert.equal(graphNodes([feat('f', [at(2.95, 0), at(3.05, 0)])]).size, 2);
++  assert.equal(graphNodes([feat('f', [at(0, 2.95), at(0, 3.05)])]).size, 2);
++  // A 4-point line closed in latitude only (ends share lat, not lon) is not a ring: it builds nodes.
++  assert.equal(graphNodes([feat('ring1', [at(0, 0), at(10, 0), at(10, 10), at(5, 0)])]).size, 4);
 +});
 +
 +// A street along y=0 from x=0 to x=100 and a stub north off its east end.
@@ -146,6 +154,30 @@ index 0000000000..80fd799c0d
 +  assert.deepEqual(idx2.near(at(-5, 0), 16).map((w) => w.id), ['w3']);
 +});
 +
++test('SegmentIndex: degenerate segments, past-the-end clamping, and full cell coverage', () => {
++  // A zero-length segment (l2 = 0) still measures the distance to its point: t = 0.
++  const deg = new SegmentIndex([way('deg', {}, [at(0, 0), at(0, 0)])]);
++  assert.deepEqual(deg.near(at(1, 0), 2).map((w) => w.id), ['deg']);
++  assert.deepEqual(deg.near(at(1, 0), 0.5), []);
++  // t clamps to 1 at the way's end: 5 m past the end is outside 4 m (a clamp at 1.25 would
++  // measure 0 m there).
++  const index = new SegmentIndex([way('w1', {}, [at(0, 0), at(50, 0), at(100, 0)])]);
++  assert.deepEqual(index.near(at(105, 0), 4), [], '5 m past the end is outside 4 m');
++  assert.deepEqual(index.near(at(105, 0), 5.5).map((w) => w.id), ['w1']);
++  // The constructor adds each segment to every cell its bounding box touches, so a diagonal
++  // way is findable near both of its ends.
++  const idx = new SegmentIndex([way('wA', {}, [at(10, 80), at(90, 20)]), way('wB', {}, [at(90, 20), at(10, 80)])]);
++  assert.deepEqual(idx.near(at(11, 79), 2).map((w) => w.id).sort(), ['wA', 'wB']);
++  assert.deepEqual(idx.near(at(89, 21), 2).map((w) => w.id).sort(), ['wA', 'wB']);
++  // The near-scan covers the whole query box on both axes: ways living only in the boundary
++  // cells are found.
++  assert.deepEqual(new SegmentIndex([way('wV', {}, [at(10, 0), at(10, 100)])]).near(at(10, 40), 2).map((w) => w.id), ['wV']);
++  assert.deepEqual(new SegmentIndex([way('wV2', {}, [at(10, 30), at(10, 100)])]).near(at(10, 40), 2).map((w) => w.id), ['wV2']);
++  assert.deepEqual(new SegmentIndex([way('wH', {}, [at(0, 10), at(100, 10)])]).near(at(40, 10), 2).map((w) => w.id), ['wH']);
++  assert.deepEqual(new SegmentIndex([way('wY', {}, [at(0, 20), at(100, 20)])]).near(at(30, 23), 3.5).map((w) => w.id), ['wY']);
++  assert.deepEqual(new SegmentIndex([way('wZ', {}, [at(0, 45), at(100, 45)])]).near(at(30, 43), 3.5).map((w) => w.id), ['wZ']);
++});
++
 +test('routingIndex + isCarried: 80% of a line\'s vertices on routing geometry', () => {
 +  const index = routingIndex([street]);
 +  assert.deepEqual(index.near(at(50, 2), 3).map((w) => w.id), ['s1']);
@@ -162,6 +194,8 @@ index 0000000000..80fd799c0d
 +  assert.equal(isCarried(index, [at(0, 0), at(25, 5), at(50, 0), at(75, 10), at(100, 0)]), false, 'the 5 m vertex is outside the 3.5 m default');
 +  // ...but is one at an explicit 6 m.
 +  assert.equal(isCarried(index, [at(0, 0), at(25, 5), at(50, 0), at(75, 10), at(100, 0)], 6), true);
++  // Vertices 4 m off are outside the 3.5 m default (a 4.375 m default would carry them).
++  assert.equal(isCarried(index, [at(0, 0), at(25, 4), at(50, 0), at(75, 4), at(100, 0)]), false);
 +});
 +
 +test('isAdmittedServiceWay: service ways, unless private or an area', () => {
@@ -204,6 +238,13 @@ index 0000000000..80fd799c0d
 +  // A closed pedestrian polygon (4 points, first == last) is a pedestrian area.
 +  const ring: LatLon[] = [at(0, 0), at(10, 0), at(10, 10), at(0, 0)];
 +  assert.deepEqual(classifyDeadEnd([way('w10', { highway: 'pedestrian' }, ring)]), { klass: 'pedestrian-area', ways: ['w10'] });
++  // A ring whose second vertex is off both axes still closes on its ends.
++  assert.deepEqual(classifyDeadEnd([way('w11', { highway: 'pedestrian' }, [at(0, 0), at(10, 10), at(20, 0), at(0, 0)])]), { klass: 'pedestrian-area', ways: ['w11'] });
++  // A ring closes only when BOTH coordinates of its ends agree.
++  assert.deepEqual(classifyDeadEnd([way('w12', { highway: 'pedestrian' }, [at(0, 0), at(10, 0), at(10, 10), at(5, 0)])]), { klass: 'other-highway', ways: ['w12'] }, 'same latitude, different longitude: not closed');
++  assert.deepEqual(classifyDeadEnd([way('w13', { highway: 'pedestrian' }, [at(0, 0), at(10, 0), at(10, 10), at(0, 5)])]), { klass: 'other-highway', ways: ['w13'] }, 'same longitude, different latitude: not closed');
++  // Three points are never a ring, even with first == last (the check needs length > 3).
++  assert.deepEqual(classifyDeadEnd([way('w14', { highway: 'pedestrian' }, [at(0, 0), at(10, 0), at(0, 0)])]), { klass: 'other-highway', ways: ['w14'] });
 +  assert.deepEqual(classifyDeadEnd([]), { klass: 'none', ways: [] });
 +});
 +
@@ -220,13 +261,17 @@ index 0000000000..80fd799c0d
 +  // With a 6 m reach the steps way decides the stub's class instead (rideable is gone here).
 +  assert.deepEqual(classifyDeadEnds([street, stub], [dropped[1]], 6).map((d) => d.klass), ['none', 'steps']);
 +  assert.deepEqual(classifyDeadEnds([street, stub], [dropped[1]], 2).map((d) => d.klass), ['none', 'none']);
++  // The default reach is 2 m and strict: a dropped way 2.2 m from the end is out of reach
++  // (a 2.5 m reach would class the stub end as steps).
++  const nearSteps = way('wNear', { highway: 'steps' }, [at(100, 52.2), at(110, 52.2)]);
++  assert.deepEqual(classifyDeadEnds([street, stub], [nearSteps]).map((d) => d.klass), ['none', 'none']);
 +});
 diff --git a/src/canalRecall/streetEnsembles.test.ts b/src/canalRecall/streetEnsembles.test.ts
 new file mode 100644
-index 0000000000..4839a7398f
+index 0000000000..9f1928ca19
 --- /dev/null
 +++ b/src/canalRecall/streetEnsembles.test.ts
-@@ -0,0 +1,330 @@
+@@ -0,0 +1,588 @@
 +import { test } from 'node:test';
 +import assert from 'node:assert/strict';
 +import {
@@ -544,6 +589,264 @@ index 0000000000..4839a7398f
 +  assert.deepEqual(empty.faces, []);
 +  assert.deepEqual(empty.ensembles, []);
 +  assert.equal(empty.ensembleOf.length, 0);
++});
++
++test('chainWays: the 1.5 m touch key applies on both axes; arc length follows off-axis segments', () => {
++  // round(y/1.5): 10 -> 7 and 11 -> 7 chain on the y axis too (a floor would give 6 vs 7).
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0, 10]]), way('w2', 'A', [[0, 11], [0, 20]])]).length, 1);
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0, 10]]), way('w2', 'A', [[0, 12], [0, 20]])]).length, 2);
++  // The key divides by 1.5: ends 0.2 and 0.7 m apart share round(x/1.5) = 0 but not round(x*1.5) (0 vs 1).
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0.2, 0]]), way('w2', 'A', [[0.7, 0], [5, 0]])]).length, 1);
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0, 0.2]]), way('w2', 'A', [[0, 0.7], [0, 5]])]).length, 1);
++  // A 1.875 m key grid: 0.9 and 1.1 chain at 1.5 (round(0.6) = round(0.733) = 1) but not at 1.875 (0 vs 1);
++  // 0.7 and 0.8 do not chain at 1.5 (0 vs 1) but would at 1.875 (0 vs 0).
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0.9, 0]]), way('w2', 'A', [[1.1, 0], [5, 0]])]).length, 1);
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0.7, 0]]), way('w2', 'A', [[0.8, 0], [5, 0]])]).length, 2);
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0, 0.9]]), way('w2', 'A', [[0, 1.1], [0, 5]])]).length, 1);
++  assert.equal(chainWays([way('w1', 'A', [[0, 0], [0, 0.7]]), way('w2', 'A', [[0, 0.8], [0, 5]])]).length, 2);
++  // cumM sums the real segment lengths, including the y difference (not the y sum).
++  const bent = chainWays([way('w1', 'A', [[0, 3], [10, 5]]), way('w2', 'A', [[10, 5], [20, 9]])]);
++  assert.equal(bent.length, 1);
++  assert.ok(Math.abs(bent[0].cumM[1] - Math.hypot(10, 2)) < 1e-9);
++  assert.ok(Math.abs(bent[0].cumM[2] - (Math.hypot(10, 2) + Math.hypot(10, 4))) < 1e-9);
++});
++
++test('blockFacesOf: the building line is quantile(depths, 0.25) over sorted depths', () => {
++  const bs4 = [0, 1, 2, 3].map((i) => house(`q${i}`, i * 15, 1900, 15));
++  // Unsorted depths [30, 9, 9]: sorted [9, 9, 30], floor(0.25*3) = 0 -> line 9, keep <= 15.
++  const unsorted = blockFacesOf([fr(0, 0, 10, 30), fr(1, 10, 20, 9), fr(2, 20, 30, 9)], bs4, chainsX, OPTS);
++  assert.deepEqual(unsorted.map((f) => f.members.map((m) => m.building)), [[1, 2]]);
++  // Four depths [9, 16, 20, 30]: line = s[1] = 16 (floor(0.25*4) = 1), keep <= 22 -> three members.
++  const four = blockFacesOf([fr(0, 0, 10, 9), fr(1, 10, 20, 16), fr(2, 20, 30, 20), fr(3, 30, 40, 30)], bs4, chainsX, OPTS);
++  assert.deepEqual(four[0].members.map((m) => m.building), [0, 1, 2]);
++  // Five depths [9, 10, 17, 20, 30]: floor(0.25*5) = 1 -> line 10 (ceil would give 2 -> 17).
++  const bs5 = [0, 1, 2, 3, 4].map((i) => house(`p${i}`, i * 15, 1900, 15));
++  const five = blockFacesOf([fr(0, 0, 10, 9), fr(1, 10, 20, 10), fr(2, 20, 30, 17), fr(3, 30, 40, 20), fr(4, 40, 50, 30)], bs5, chainsX, OPTS);
++  assert.deepEqual(five[0].members.map((m) => m.building), [0, 1]);
++  // Seven depths: floor(0.25*7) = 1 vs floor(0.3125*7) = 2 -> line 12 vs 15.
++  const bs7 = [0, 1, 2, 3, 4, 5, 6].map((i) => house(`r${i}`, i * 15, 1900, 15));
++  const seven = blockFacesOf(
++    [fr(0, 0, 10, 9), fr(1, 10, 20, 12), fr(2, 20, 30, 15), fr(3, 30, 40, 20), fr(4, 40, 50, 25), fr(5, 50, 60, 30), fr(6, 60, 70, 35)],
++    bs7, chainsX, OPTS,
++  );
++  assert.deepEqual(seven[0].members.map((m) => m.building), [0, 1, 2], 'line 12 keeps depths <= 18');
++});
++
++test('blockFacesOf: the line tolerance is inclusive; members sort by startM; runs split and restart', () => {
++  const bs = [house('a', 0, 1900, 15), house('b', 15, 1900, 15), house('c', 30, 1900, 15)];
++  // Depths [9, 9, 15]: line 9 + 6 = 15, and 15 <= 15 keeps the third member.
++  const incl = blockFacesOf([fr(0, 0, 10, 9), fr(1, 10, 20, 9), fr(2, 20, 30, 15)], bs, chainsX, OPTS);
++  assert.deepEqual(incl[0].members.map((m) => m.building), [0, 1, 2]);
++  // Inserted out of order, the face still sorts by startM.
++  const reordered = blockFacesOf([fr(1, 10, 20, 9), fr(0, 0, 10, 9)], bs, chainsX, OPTS);
++  assert.deepEqual(reordered[0].members.map((m) => m.building), [0, 1]);
++  // 10 m gaps split three runs of two; each run starts fresh (reach resets at every flush).
++  const bs6 = [0, 1, 2, 3, 4, 5].map((i) => house(`g${i}`, i * 15, 1900, 15));
++  const three = blockFacesOf(
++    [fr(0, 0, 10, 9), fr(1, 10, 20, 9), fr(2, 30, 40, 9), fr(3, 40, 50, 9), fr(4, 60, 70, 9), fr(5, 70, 80, 9)],
++    bs6, chainsX, OPTS,
++  );
++  assert.deepEqual(three.map((f) => f.members.map((m) => m.building)), [[0, 1], [2, 3], [4, 5]]);
++});
++
++test('blockFacesOf: shopShare >= commercialShare is inclusive at exactly 0.35', () => {
++  // Twenty 6 m plots, shops on the first seven: share 7/20 = 0.35 exactly, band [0, 42] >= 40.
++  const many = Array.from({ length: 20 }, (_, i) => house(`s${i}`, i * 20, 1900, 15, i < 7));
++  const fronts = many.map((_, i) => fr(i, i * 6, i * 6 + 6, 9));
++  const face = blockFacesOf(fronts, many, chainsX, OPTS);
++  assert.equal(face.length, 1);
++  assert.equal(face[0].shopShare, 0.35);
++  assert.deepEqual(face[0].shopBands, [[0, 42]]);
++  assert.equal(face[0].commercial, true, 'share 0.35 >= 0.35 and band 42 >= 40');
++});
++
++test('shopBands: a band is kept by its length b - a, not by b + a', () => {
++  const bs = [house('x0', 0, 1900, 15, true), house('x1', 20, 1900, 15)];
++  // One shop spanning [2, 12]: length 10 < 12 -> no band (b + a = 14 would pass).
++  const f = blockFacesOf([fr(0, 2, 12, 9), fr(1, 12, 20, 9)], bs, chainsX, OPTS);
++  assert.deepEqual(f[0].shopBands, []);
++  assert.equal(f[0].commercial, false);
++});
++
++test('ensemblesOf: null years never join each other; the year and height tolerances are inclusive', () => {
++  // Two unknown-year houses of the same height are still two runs.
++  const nn = [house('n0', 0, null, 15), house('n1', 5, null, 15)];
++  const two = ensemblesOf(face('N', [fr(0, 0, 5), fr(1, 5, 10)]), nn, OPTS);
++  assert.equal(two.length, 2);
++  assert.deepEqual(two.map((e) => e.year), [null, null]);
++  // Years 1900 and 1903 (diff 3 > 2) never join, even though the span 3 <= maxYearSpan 6.
++  const y = [house('y0', 0, 1900, 15), house('y1', 5, 1903, 15)];
++  assert.equal(ensemblesOf(face('Y', [fr(0, 0, 5), fr(1, 5, 10)]), y, OPTS).length, 2);
++  // Height diff exactly 1.6 joins (<=; 1 and 2.6 differ by exactly 1.6 in float).
++  const h = [house('h0', 0, 1900, 1), house('h1', 5, 1900, 2.6)];
++  assert.equal(ensemblesOf(face('H', [fr(0, 0, 5), fr(1, 5, 10)]), h, OPTS).length, 1);
++  // A member exactly snapEavesM = 1.2 m from the eave snaps to it (<=; 2 - 0.8 is exactly 1.2).
++  const s = [house('s0', 0, 1900, 0.8), house('s1', 5, 1900, 0.8), house('s2', 10, 1900, 2)];
++  const e = ensemblesOf(face('S', [fr(0, 0, 5), fr(1, 5, 10), fr(2, 10, 15)]), s, OPTS);
++  assert.equal(e[0].eaveM, 0.8);
++  assert.deepEqual(e[0].snappedM, [0.8, 0.8, 0.8]);
++});
++
++test('frontagesOf: a repeated vertex in a street is skipped; the nearest segment wins; ties keep the first', () => {
++  // A chain with a zero-length first segment: the degenerate segment must not win.
++  const dup = chainWays([way('w', 'A', [[0, 0], [0, 0], [100, 0]])]);
++  const f = frontagesOf([house('h', 0, 1900, 15)], dup, OPTS);
++  assert.equal(f.length, 1);
++  assert.deepEqual({ startM: f[0].startM, endM: f[0].endM, depthM: f[0].depthM }, { startM: 0, endM: 5, depthM: 9 });
++  // On a bent street the closest segment (the horizontal leg), not the last one, gives the wall.
++  const bent = chainWays([way('b', 'B', [[0, 0], [100, 0], [100, 50]])]);
++  const g = frontagesOf([house('h2', 40, 1900, 15)], bent, OPTS);
++  assert.equal(g.length, 1);
++  assert.equal(g[0].depthM, 9);
++  assert.equal(g[0].startM, 40);
++  assert.equal(g[0].endM, 45);
++  // A there-and-back street ties seg1 and seg2 at every wall sample: the first segment wins.
++  const back = chainWays([way('t', 'T', [[0, 0], [100, 0], [0, 0]])]);
++  const tr = { id: 'tr', ring: [[45, 9], [55, 9], [55, 20], [45, 20], [45, 9]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const t = frontagesOf([tr], back, OPTS);
++  assert.equal(t.length, 1);
++  assert.ok(Math.abs(t[0].startM - 45) < 1e-9);
++  assert.ok(Math.abs(t[0].endM - 55) < 1e-9, 'the first segment wins the tie (the second would give 145..155)');
++});
++
++test('frontagesOf: side and bearing come from the closest wall sample via the cross product', () => {
++  // Diagonal street y = x; a sliver SE of it: cross = dx*(py-ay) - dy*(px-ax) < 0 -> side -1.
++  const diag = chainWays([way('d', 'D', [[0, 0], [100, 100]])]);
++  const sliver = { id: 'sl', ring: [[3, 0.2], [3.1, 0.2], [3.1, 0.25], [3, 0.25], [3, 0.2]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const f = frontagesOf([sliver], diag, OPTS);
++  assert.equal(f.length, 1);
++  assert.equal(f[0].side, -1);
++  assert.ok(Math.abs(f[0].depthM - 2.75 / Math.SQRT2) < 1e-9);
++  // The same slivers beside a diagonal through (10, 10): SE side -1, NW side +1 (the ends of
++  // the cross product must be the right coordinates).
++  const diag2 = chainWays([way('e', 'E', [[10, 10], [110, 110]])]);
++  const se = { id: 'se', ring: [[13, 10.2], [13.1, 10.2], [13.1, 10.25], [13, 10.25], [13, 10.2]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const nw = { id: 'nw', ring: [[10.2, 13], [10.2, 13.1], [10.25, 13.1], [10.25, 13], [10.2, 13]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([se], diag2, OPTS)[0].side, -1);
++  assert.equal(frontagesOf([nw], diag2, OPTS)[0].side, 1);
++  // A sample exactly on a vertical side street: cross = 0 -> side 1 (the >= is inclusive).
++  const crossing = chainWays([streetX('a', 'A'), way('b', 'B', [[50, -20], [50, 20]])]);
++  const cornerRing: EnsembleBuilding = { id: 'c0', ring: [[46, 9], [54, 9], [54, 18], [46, 18], [46, 9]], heightM: 12, year: 1900, shop: false };
++  const c = frontagesOf([cornerRing], crossing, OPTS);
++  assert.equal(c.length, 2);
++  assert.equal(c.find((x) => x.chain === 1)!.side, 1, 'cross = 0 on the side street gives side 1');
++  // The near-sample reduce picks the minimum, not the first or the last wall sample.
++  const lbent = chainWays([way('l', 'L', [[0, 0], [100, 0], [100, 100]])]);
++  const r1 = { id: 'r1', ring: [[95, -3], [105, -3], [105, 3], [95, 3], [95, -3]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([r1], lbent, OPTS)[0].side, 1, 'the on-line sample (cross 0) is nearest, not the first');
++  const r2 = { id: 'r2', ring: [[95, 0], [105, 3], [105, -3], [95, -3], [95, 0]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([r2], lbent, OPTS)[0].side, 1, '...nor the last');
++});
++
++test('frontagesOf: the wall window is dmin + 4 inclusive, and the cycleway penalty is exactly 6', () => {
++  const chains = chainWays([streetX('w', 'Teststraat')]);
++  // Diamond ring: dmin 9 at (5,9); samples at d = 13 = dmin+4 sit at the extent ends.
++  const diamond = { id: 'dia', ring: [[0, 13], [5, 9], [10, 14], [5, 22], [0, 13]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const d = frontagesOf([diamond], chains, OPTS);
++  assert.equal(d.length, 1);
++  assert.equal(d[0].depthM, 9);
++  assert.ok(Math.abs(d[0].startM - 20) < 1e-9, 'the sample at d = dmin+4 (x=0) is inside the window');
++  assert.ok(Math.abs(d[0].endM - 27.5) < 1e-9, 'a dmin+5 window would reach x=10 (endM 30)');
++  // A cycleway 3 m away (score 3+6 = 9) still beats a road 9.2 m away (9.2).
++  const cw = chainWays([streetX('r', 'A'), way('c', 'C', [[-20, 6.2], [80, 6.2]], 'cycleway')]);
++  const near = frontagesOf([{ id: 'h', ring: [[0, 9.2], [5, 9.2], [5, 20], [0, 20], [0, 9.2]] as Pt[], heightM: 15, year: 1900, shop: false }], cw, OPTS);
++  assert.equal(near[0].chain, 1, 'score 3+6 = 9 < 9.2: the cycleway still wins');
++  assert.ok(Math.abs(near[0].depthM - 3) < 1e-9);
++  // The non-cycleway penalty is 0: with the track at 3.5 m (score 9.5) the road at 9 wins.
++  const cw2 = chainWays([streetX('r', 'A'), way('c', 'C', [[-20, 5.5], [80, 5.5]], 'cycleway')]);
++  const road = frontagesOf([house('h2', 0, 1900, 15)], cw2, OPTS);
++  assert.equal(road[0].chain, 0, 'road score 9 (+0) < 3.5+6 = 9.5');
++});
++
++test('frontagesOf: the corner tests at their exact limits', () => {
++  const crossing = (bx: number) => chainWays([streetX('a', 'A'), way('b', 'B', [[bx, -20], [bx, 20]])]);
++  // dmin on B exactly first.dmin + 12 = 21 -> still a corner (the check is >).
++  assert.equal(frontagesOf([house('n', 30, 1900, 15)], crossing(56), OPTS).length, 2, 'dmin 21 = 9 + 12 is not > 21');
++  // dmin 24 is > 9 + 12 but not > 9 + 15 -> no corner under the 12 m rule.
++  assert.equal(frontagesOf([house('n', 30, 1900, 15)], crossing(59), OPTS).length, 1, 'dmin 24 > 9 + 12');
++  // Wall extent on B exactly 4 m -> a corner (the check is < 4).
++  const ext4 = { id: 'e4', ring: [[30, 9], [35, 9], [35, 13], [30, 13], [30, 9]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([ext4], crossing(50), OPTS).length, 2, 'extent 4 is not < 4');
++  // Extent 4.5: a corner under the 4 m rule, not under a 5 m rule.
++  const ext45 = { id: 'e45', ring: [[30, 9], [35, 9], [35, 13.5], [30, 13.5], [30, 9]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([ext45], crossing(50), OPTS).length, 2, 'extent 4.5 is not < 4');
++  // Perpendicular diagonals: a corner (the turn term is bearing difference based).
++  const diagA = chainWays([way('a', 'A', [[0, 0], [100, 100]]), way('b', 'B', [[60, 40], [40, 60]])]);
++  const corner = { id: 'k', ring: [[46, 46], [54, 46], [54, 54], [46, 54], [46, 46]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([corner], diagA, OPTS).length, 2, 'perpendicular diagonals: a corner');
++  // Second street at bearing 1.0 rad through the crossing: turn 0.57 <= pi/2 - 0.6 -> a corner.
++  const hx = { id: 'f', ring: [[46, -4], [54, -4], [54, 4], [46, 4], [46, -4]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const b1 = [[50 - 30 * Math.cos(1), -30 * Math.sin(1)], [50 + 30 * Math.cos(1), 30 * Math.sin(1)]] as Pt[];
++  assert.equal(frontagesOf([hx], chainWays([streetX('a', 'A'), way('b', 'B', b1)]), OPTS).length, 2, 'turn 0.57 is inside the band');
++  // Bearing 0.6708: turn 0.9 <= pi/2 - 0.6 but > pi/2 - 0.75.
++  const b2 = [[50 - 30 * Math.cos(0.6708), -30 * Math.sin(0.6708)], [50 + 30 * Math.cos(0.6708), 30 * Math.sin(0.6708)]] as Pt[];
++  assert.equal(frontagesOf([hx], chainWays([streetX('a', 'A'), way('b', 'B', b2)]), OPTS).length, 2, 'turn 0.9 is inside the 0.6 band');
++  // Bearing 2.5 rad: turn 0.929 <= pi/2 - 0.6, but with a pi/2.5 divisor the turn is 1.24 -> not a corner.
++  const b3 = [[50 - 30 * Math.cos(2.5), -30 * Math.sin(2.5)], [50 + 30 * Math.cos(2.5), 30 * Math.sin(2.5)]] as Pt[];
++  assert.equal(frontagesOf([hx], chainWays([streetX('a', 'A'), way('b', 'B', b3)]), OPTS).length, 2, 'turn 0.929 is inside the band');
++  // Three streets crossing at one corner building: the loop breaks after the first crossing.
++  const triple = chainWays([streetX('a', 'A'), way('b', 'B', [[50, -20], [50, 40]]), way('c', 'C', [[30, -10], [70, 30]])]);
++  const at = { id: 't', ring: [[46, 6], [54, 6], [54, 14], [46, 14], [46, 6]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const t = frontagesOf([at], triple, OPTS);
++  assert.equal(t.length, 2, 'only one corner frontage is added');
++  assert.deepEqual(t.map((x) => x.chain).sort(), [1, 2]);
++});
++
++test('frontagesOf: the chain grid covers every touched cell, and the scan reaches the boundary cells', () => {
++  // A diagonal chain: buildings near both ends are found (low and high cells on both axes).
++  const diag = chainWays([way('d', 'D', [[10, 80], [90, 20]])]);
++  const endA = { id: 'eA', ring: [[6, 74], [16, 74], [16, 84], [6, 84], [6, 74]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const endB = { id: 'eB', ring: [[84, 16], [94, 16], [94, 26], [84, 26], [84, 16]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([endA], diag, OPTS).length, 1, 'near the (10,80) end');
++  assert.equal(frontagesOf([endB], diag, OPTS).length, 1, 'near the (90,20) end');
++  // The same diagonal drawn in the other direction covers the same cells.
++  const diagR = chainWays([way('dr', 'DR', [[90, 20], [10, 80]])]);
++  assert.equal(frontagesOf([endA], diagR, OPTS).length, 1, 'reversed diagonal near the (10,80) end');
++  assert.equal(frontagesOf([endB], diagR, OPTS).length, 1, 'reversed diagonal near the (90,20) end');
++  // A street living only in the last scanned cell on each axis is still found.
++  const right = chainWays([way('s', 'S', [[45, 0], [70, 0]])]);
++  const lowRight = { id: 'lr', ring: [[35, -4], [40, -4], [40, 5], [35, 5], [35, -4]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const rf = frontagesOf([lowRight], right, OPTS);
++  assert.equal(rf.length, 1);
++  assert.ok(Math.abs(rf[0].depthM - Math.hypot(5, 0.5)) < 1e-9);
++  const up = chainWays([way('t', 'T', [[50, 85], [50, 110]])]);
++  const highUp = { id: 'hu', ring: [[40, 75], [45, 75], [45, 86], [40, 86], [40, 75]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const uf = frontagesOf([highUp], up, OPTS);
++  assert.equal(uf.length, 1);
++  assert.ok(Math.abs(uf[0].depthM - 5) < 1e-9, 'the (45,86) sample is 5 m off the street');
++  // A street living only in the first scanned cell on each axis.
++  const left = chainWays([way('u', 'U', [[-35, 40], [-1, 40]])]);
++  const lowLeft = { id: 'll', ring: [[25, 35], [30, 35], [30, 46], [25, 46], [25, 35]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([lowLeft], left, OPTS).length, 1, 'street in the gx=-1 cell');
++  const down = chainWays([way('v', 'V', [[55, -10], [80, -10]])]);
++  const lowDown = { id: 'ld', ring: [[60, 0], [65, 0], [65, 11], [60, 11], [60, 0]] as Pt[], heightM: 15, year: 1900, shop: false };
++  assert.equal(frontagesOf([lowDown], down, OPTS).length, 1, 'street in the gy=-1 cell');
++  // A far street reached only because the scan box is reachM + the ring's radius (reachM 90).
++  const wide = { id: 'w', ring: [[0, 40], [50, 40], [50, 44], [0, 44], [0, 40]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const farRight = chainWays([way('f', 'F', [[130, 0], [130, 84]])]);
++  const wf = frontagesOf([wide], farRight, { ...OPTS, reachM: 90 });
++  assert.equal(wf.length, 1);
++  assert.ok(Math.abs(wf[0].depthM - 80) < 1e-9);
++  const farUp = chainWays([way('g', 'G', [[0, 130], [50, 130]])]);
++  const wu = frontagesOf([wide], farUp, { ...OPTS, reachM: 90 });
++  assert.equal(wu.length, 1);
++  assert.ok(Math.abs(wu[0].depthM - 86) < 1e-9);
++  // The ring radius in the scan box is the max sample distance (reachM 72, street 70 m away).
++  const wide2 = { id: 'w2', ring: [[0, 40], [60, 40], [60, 44], [0, 44], [0, 40]] as Pt[], heightM: 15, year: 1900, shop: false };
++  const wf2 = frontagesOf([wide2], farRight, { ...OPTS, reachM: 72 });
++  assert.equal(wf2.length, 1);
++  assert.ok(Math.abs(wf2[0].depthM - 70) < 1e-9);
++});
++
++test('analyseStreets: a corner building belongs to its first (lowest-index) ensemble', () => {
++  const ways = [streetX('a', 'A'), way('b', 'B', [[50, -20], [50, 20]])];
++  const corner: EnsembleBuilding = { id: 'c0', ring: [[46, 9], [54, 9], [54, 18], [46, 18], [46, 9]], heightM: 12, year: 1900, shop: false };
++  const h1 = house('h1', 36, 1900, 15), h2 = house('h2', 41, 1900, 15);
++  const east: EnsembleBuilding = { id: 'e0', ring: [[55, 10], [60, 10], [60, 19], [55, 19], [55, 10]], heightM: 12, year: 1900, shop: false };
++  const a = analyseStreets([corner, h1, h2, east], ways);
++  const owners = a.ensembles.flatMap((e, ei) => (e.buildings.includes(0) ? [ei] : []));
++  assert.equal(owners.length, 2, 'the corner building fronts two faces, so two ensembles');
++  assert.equal(a.ensembleOf[0], Math.min(...owners), 'ensembleOf keeps the first ensemble that claimed it');
 +});
 +
 +test('ensembleLook: one FNV-1a hash of the seed feeds the wall and bay picks', () => {
