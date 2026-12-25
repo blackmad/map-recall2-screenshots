@@ -59,6 +59,8 @@ Row 2, picture 2: the words "DE DRAAK"; a friendly round dragon; background red.
 Row 2, picture 3: the words "MUIS EN KAAS"; a mouse with a piece of cheese; background lime green.
 Row 2, picture 4: the words "RAKET"; a rocket flying upward; background magenta.
 
+The model drew six ducklings for "TIEN EENDJES", so its title was changed by hand to "ZES EENDJES".
+
 ## covers-4
 
 Use your image generation tool exactly once to make ONE picture, a sheet, with image aspect ratio 4:3. Save it in the current folder as covers-4.png. Do not write code, do not draw it with a script, do not make any other files.
