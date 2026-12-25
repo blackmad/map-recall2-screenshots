@@ -1,0 +1,447 @@
+diff --git a/src/canalRecall/buildingArticles.test.ts b/src/canalRecall/buildingArticles.test.ts
+new file mode 100644
+index 0000000000..c62443a5c7
+--- /dev/null
++++ b/src/canalRecall/buildingArticles.test.ts
+@@ -0,0 +1,216 @@
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { NOTHING_KNOWN } from './buildingFacts';
++import {
++  ARTICLE_EXTRACT_CHARS,
++  BUILDING_ARTICLE_VERSION,
++  articleCard,
++  clipExtract,
++  isBuildingClass,
++  parseWikipediaTag,
++  pickArticle,
++  registerLineUnderArticle,
++  type ArticleCandidate,
++  type BuildingArticle,
++} from './buildingArticles';
++
++test('exported constants match their comments', () => {
++  // "Longest lede a card shows" / tile format version.
++  assert.equal(ARTICLE_EXTRACT_CHARS, 360);
++  assert.equal(BUILDING_ARTICLE_VERSION, 1);
++});
++
++test('isBuildingClass: a class label saying "building" passes', () => {
++  assert.equal(isBuildingClass(['office building']), true); // 'office' and 'build' both match
++  assert.equal(isBuildingClass(['church']), true);
++  assert.equal(isBuildingClass(['windmill']), true);
++  assert.equal(isBuildingClass(['CHURCH']), true); // the regex is case-insensitive
++  assert.equal(isBuildingClass(['museum', 'tourist attraction']), true); // any one class is enough
++});
++
++test('isBuildingClass: no building class, or an excluded one, fails', () => {
++  assert.equal(isBuildingClass([]), false); // joined '' matches nothing
++  assert.equal(isBuildingClass(['residential street']), false); // 'street' is excluded, no building word
++  assert.equal(isBuildingClass(['canal']), false);
++  assert.equal(isBuildingClass(['event']), false);
++  // A building word plus an excluded word: excluded wins.
++  assert.equal(isBuildingClass(['destroyed church']), false);
++  assert.equal(isBuildingClass(['former factory']), false);
++  assert.equal(isBuildingClass(['building', 'demolished building']), false);
++  // 'club' matches the building regex but EXCLUDED_CLASS_RE has 'club$'.
++  assert.equal(isBuildingClass(['football club']), false);
++  // More excluded entries winning over a building word in the same list.
++  assert.equal(isBuildingClass(['park building']), false); // 'park\b'
++  assert.equal(isBuildingClass(['team hall']), false); // 'team' + 'hall'
++  assert.equal(isBuildingClass(['bridge building']), false); // 'bridge'
++  // The building regex matches substrings, so 'workshop' counts via 'shop'.
++  assert.equal(isBuildingClass(['workshop']), true);
++});
++
++test('pickArticle: empty in, null out; one candidate comes back', () => {
++  assert.equal(pickArticle([]), null);
++  const only: ArticleCandidate = { how: 'point', sitelinks: 3, hasEnglish: false };
++  assert.equal(pickArticle([only]), only);
++});
++
++test('pickArticle: the mapper\'s own tag beats a better-known point item', () => {
++  // rank = (osm-tag ? 1000 : 0) + sitelinks*2 + hasEnglish: 1004 vs 201.
++  const tagged: ArticleCandidate = { how: 'osm-tag', sitelinks: 2, hasEnglish: false };
++  const point: ArticleCandidate = { how: 'point', sitelinks: 100, hasEnglish: true };
++  assert.equal(pickArticle([point, tagged]), tagged);
++  assert.equal(pickArticle([tagged, point]), tagged);
++});
++
++test('pickArticle: among the same kind, sitelinks then English decide; exact ties keep the first', () => {
++  // 20*2=40 beats 10*2=20.
++  const many: ArticleCandidate = { how: 'point', sitelinks: 20, hasEnglish: false };
++  const few: ArticleCandidate = { how: 'point', sitelinks: 10, hasEnglish: true }; // 21
++  assert.equal(pickArticle([few, many]), many);
++  // Equal sitelinks: the English one wins by +1 (11 vs 10).
++  const en: ArticleCandidate = { how: 'point', sitelinks: 5, hasEnglish: true };
++  const nl: ArticleCandidate = { how: 'point', sitelinks: 5, hasEnglish: false };
++  assert.equal(pickArticle([nl, en]), en);
++  // Identical ranks: strict > keeps the first candidate.
++  const a: ArticleCandidate = { how: 'point', sitelinks: 5, hasEnglish: true };
++  const b: ArticleCandidate = { how: 'point', sitelinks: 5, hasEnglish: true };
++  assert.equal(pickArticle([a, b]), a);
++});
++
++test('clipExtract: empty and short text come back cleaned but whole', () => {
++  assert.equal(clipExtract(''), '');
++  // \s+ collapses and a space before punctuation is removed.
++  assert.equal(clipExtract('Hello   world.\nNext ,  sentence.'), 'Hello world. Next, sentence.');
++  const exact = 'x'.repeat(30);
++  assert.equal(clipExtract(exact, 30), exact); // length <= max returns as-is
++});
++
++test('clipExtract: cuts at the last sentence end that fits past min(80, max/3)', () => {
++  // max=30 -> head is the first 31 chars; '.' after 'three' ends at 14 >= min(80,10)=10.
++  assert.equal(clipExtract('One two three. Four five six seven eight nine ten.', 30), 'One two three.');
++  // max=40 -> threshold min(80,13.33)=13.33. Head (41 chars) holds two sentence ends:
++  // 'First one.' ends at 10 (below threshold) and 'Second two.' ends at 22 (above).
++  // The loop keeps the LAST one that fits, so the cut is at 22.
++  assert.equal(clipExtract('First one. Second two. And a long tail of words here.', 40), 'First one. Second two.');
++  // Default max is ARTICLE_EXTRACT_CHARS=360: threshold min(80,120)=80; the '.' at
++  // index 90 (end 91) is the first sentence end, so the 90-x sentence survives whole.
++  const long = 'x'.repeat(90) + '. ' + 'y'.repeat(400);
++  assert.equal(clipExtract(long), 'x'.repeat(90) + '.');
++});
++
++test('clipExtract: "St." and initials are not sentence ends', () => {
++  // The '.' after 'St' (end 3) is skipped by the abbreviation rule; the one after
++  // 'old' (end 14 >= 10) wins.
++  assert.equal(clipExtract('St. Jan is old. It was rebuilt many times over the centuries.', 30), 'St. Jan is old.');
++  // The '.' after 'J' (end 12) matches the initial rule /(?:^|[\s(])(?:[A-Z]\.)+$/ and
++  // is skipped; 'Jansen.' (end 19 >= 10) wins.
++  assert.equal(clipExtract('Designed by J. Jansen. The house is tall and narrow indeed.', 30), 'Designed by J. Jansen.');
++});
++
++test('clipExtract: double initials like "J.J." and "c. 1660" are not sentence ends', () => {
++  // 'Designed by J.J. Jansen and partners, a firm.' at max=30: the only '.' followed by
++  // a space is the second one (end 16 >= threshold 10); before it is 'Designed by J.J.',
++  // which the (?:[A-Z]\.)+$ rule skips. cut stays -1, so the word cut applies:
++  // head=slice(0,31), words=slice(0,29), last space at 27 -> 'Designed by J.J. Jansen and…'.
++  assert.equal(clipExtract('Designed by J.J. Jansen and partners, a firm.', 30), 'Designed by J.J. Jansen and…');
++  // 'Constructed c. 1660 by a local builder firm.': the '.' after 'c' (end 14 >= 10) is
++  // skipped by the abbreviation list; word cut -> last space at 24 ->
++  // 'Constructed c. 1660 by a…'.
++  assert.equal(clipExtract('Constructed c. 1660 by a local builder firm.', 30), 'Constructed c. 1660 by a…');
++  // Another list entry: 'nr.' — 'Refer to nr. 12 for more details here.': '.' after
++  // 'nr' ends at 12 >= 10, skipped; word cut -> last space at 24 ->
++  // 'Refer to nr. 12 for more…'.
++  assert.equal(clipExtract('Refer to nr. 12 for more details here.', 30), 'Refer to nr. 12 for more…');
++});
++
++test('clipExtract: an abbreviation as the last period in the window does not end the extract', () => {
++  // head is the first 31 chars; the only '.' is after 'St' (end 12 >= threshold 10).
++  // The skip leaves cut=-1, so the word cut applies: words=head.slice(0,29) ends
++  // at the last space (index 25) -> 'Built by St. Nicolaas and…'.
++  assert.equal(clipExtract('Built by St. Nicolaas and sons, a firm of note.', 30), 'Built by St. Nicolaas and…');
++  // Same for an initial: 'Designed by J.' (end 14) is skipped, word cut gives
++  // 'Designed by J. Jansen and…'.
++  assert.equal(clipExtract('Designed by J. Jansen and partners, a firm.', 30), 'Designed by J. Jansen and…');
++});
++
++test('clipExtract: a closing quote after the sentence end is kept with the cut', () => {
++  // The match is '!"' (end 15 >= 10), so the quote stays.
++  assert.equal(clipExtract('He said "Stop!" Then he left the building for good.', 30), 'He said "Stop!"');
++});
++
++test('clipExtract: no early sentence end means a word cut with an ellipsis', () => {
++  // max=20: head=slice(0,21)='abcdefghij klmnopqrst '; no [.!?] -> words=slice(0,19),
++  // lastIndexOf(' ')=10 -> 'abcdefghij' + '…'.
++  assert.equal(clipExtract('abcdefghij klmnopqrst uvwxyz', 20), 'abcdefghij…');
++  // The only '.' ends at 3, below min(80,20/3)=6.67, so it falls through to the word
++  // cut: head='Hi. aa bb cc dd ee ff g', words=slice(0,19) ends '…ee ', last space
++  // at 18 -> 'Hi. aa bb cc dd ee…'.
++  assert.equal(clipExtract('Hi. aa bb cc dd ee ff gg hh', 20), 'Hi. aa bb cc dd ee…');
++});
++
++test('registerLineUnderArticle: nothing-known bodies drop, real lines stay', () => {
++  for (const body of Object.values(NOTHING_KNOWN)) {
++    assert.equal(registerLineUnderArticle(body), '');
++  }
++  assert.equal(registerLineUnderArticle(''), '');
++  assert.equal(registerLineUnderArticle('Built in 1995, in the late twentieth century.'), 'Built in 1995, in the late twentieth century.');
++});
++
++const FULL_ARTICLE: BuildingArticle = {
++  t: 'Emerald Empire',
++  u: 'https://en.wikipedia.org/wiki/Emerald_Empire',
++  e: 'A canal-side tower on KNSM-eiland.',
++  l: 'nl',
++  i: 'https://upload.wikimedia.org/thumb.jpg',
++  q: 'Q123',
++};
++
++test('articleCard: article names the card, register line follows in the panel', () => {
++  assert.deepEqual(
++    articleCard(FULL_ARTICLE, { name: 'Pand 14', detail: 'Built in 1995, in the late twentieth century.' }),
++    {
++      name: 'Emerald Empire',
++      detail: 'A canal-side tower on KNSM-eiland.',
++      longDetail: 'A canal-side tower on KNSM-eiland.\n\nBuilt in 1995, in the late twentieth century.',
++      wikipediaUrl: 'https://en.wikipedia.org/wiki/Emerald_Empire',
++      imageUrl: 'https://upload.wikimedia.org/thumb.jpg',
++      extractLang: 'nl',
++      wikidata: 'Q123',
++    },
++  );
++});
++
++test('articleCard: a spoiling title keeps the register name; a nothing-known register adds no line', () => {
++  const spoiled = articleCard(FULL_ARTICLE, { name: 'Pand 14', detail: 'Built in 1995.' }, true);
++  assert.equal(spoiled.name, 'Pand 14');
++  const anonymous = articleCard(FULL_ARTICLE, { name: 'Pand 14', detail: NOTHING_KNOWN.anonymous });
++  assert.equal(anonymous.longDetail, FULL_ARTICLE.e); // no '\n\n' appended
++});
++
++test('articleCard: optional fields default to empty image, en, no wikidata key', () => {
++  const card = articleCard({ t: 'T', u: 'u', e: 'e' }, { name: 'n', detail: 'd' });
++  assert.equal(card.imageUrl, '');
++  assert.equal(card.extractLang, 'en');
++  assert.equal('wikidata' in card, false);
++});
++
++test('parseWikipediaTag: lang:Title parses, underscores become spaces', () => {
++  assert.deepEqual(parseWikipediaTag('en:Herengracht 1'), { lang: 'en', title: 'Herengracht 1' });
++  assert.deepEqual(parseWikipediaTag('nl:De_Emerald_Empire'), { lang: 'nl', title: 'De Emerald Empire' });
++  assert.deepEqual(parseWikipediaTag('en:Title_With_Spaces'), { lang: 'en', title: 'Title With Spaces' });
++  // Surrounding whitespace on the tag is trimmed first.
++  assert.deepEqual(parseWikipediaTag('  en:Pand  '), { lang: 'en', title: 'Pand' });
++  // A colon inside the title is kept: only the first colon splits lang from title.
++  assert.deepEqual(parseWikipediaTag('en:Foo:Bar'), { lang: 'en', title: 'Foo:Bar' });
++});
++
++test('parseWikipediaTag: malformed tags are null', () => {
++  assert.equal(parseWikipediaTag(null), null);
++  assert.equal(parseWikipediaTag(undefined), null);
++  assert.equal(parseWikipediaTag(''), null);
++  assert.equal(parseWikipediaTag('en:'), null); // empty title
++  assert.equal(parseWikipediaTag('english:X'), null); // lang must be 2-3 letters
++  assert.equal(parseWikipediaTag('a:X'), null);
++  assert.equal(parseWikipediaTag('abcd:X'), null);
++  assert.equal(parseWikipediaTag('EN:X'), null); // lowercase only
++  assert.equal(parseWikipediaTag('no lang here'), null);
++});
+diff --git a/src/utils/geo.test.ts b/src/utils/geo.test.ts
+new file mode 100644
+index 0000000000..bfdf50869d
+--- /dev/null
++++ b/src/utils/geo.test.ts
+@@ -0,0 +1,219 @@
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import {
++  calculateClosestPointOnFeature,
++  calculateHaversineDistanceMeters,
++  calculatePinpointScore,
++  calculateShortestDistanceToFeature,
++  formatDistance,
++} from './geo';
++
++// Expected distances are worked out by hand with R = 6371000 m and cross-checked
++// against the spherical law of cosines, not copied from the function under test.
++
++test('calculateHaversineDistanceMeters: identical points are 0', () => {
++  assert.equal(calculateHaversineDistanceMeters([52.37, 4.89], [52.37, 4.89]), 0);
++});
++
++test('calculateHaversineDistanceMeters: one degree of latitude is pi/180 * R', () => {
++  // pi/180 * 6371000 = 111194.9 m -> 111195, independent of longitude.
++  assert.equal(calculateHaversineDistanceMeters([52.0, 4.0], [53.0, 4.0]), 111195);
++  // Symmetric in the two points.
++  assert.equal(calculateHaversineDistanceMeters([53.0, 4.0], [52.0, 4.0]), 111195);
++});
++
++test('calculateHaversineDistanceMeters: one degree of longitude shrinks by cos(lat)', () => {
++  // On the equator a longitude degree is also 111195 m.
++  assert.equal(calculateHaversineDistanceMeters([0, 0], [0, 1]), 111195);
++  // At lat 52 the cos(52 deg) factor scales it to ~68458 m.
++  assert.equal(calculateHaversineDistanceMeters([52.0, 4.0], [52.0, 5.0]), 68458);
++  // 0.001 deg of latitude: 0.001 * 111194.9 = 111.19 -> 111 m.
++  assert.equal(calculateHaversineDistanceMeters([0, 0.5], [0.001, 0.5]), 111);
++});
++
++test('calculateShortestDistanceToFeature: no usable path means distance to the center', () => {
++  assert.equal(calculateShortestDistanceToFeature([0.001, 0.5], [0, 0.5]), 111);
++  // A one-point path has no segment (needs length >= 2), so also the center.
++  assert.equal(calculateShortestDistanceToFeature([0.001, 0.5], [0, 0.5], [[0, 9]]), 111);
++  assert.equal(calculateShortestDistanceToFeature([0.001, 0.5], [0, 0.5], []), 111);
++});
++
++test('calculateShortestDistanceToFeature: distance to the nearest segment', () => {
++  // Segment along the equator v=[0,0] w=[0,1]; p=[0.001,0.5] projects to t=0.5,
++  // i.e. [0,0.5], which is 0.001 deg of latitude away = 111 m. Center far away.
++  assert.equal(calculateShortestDistanceToFeature([0.001, 0.5], [1, 1], [[0, 0], [0, 1]]), 111);
++  // Reversed endpoints give the same segment.
++  assert.equal(calculateShortestDistanceToFeature([0.001, 0.5], [1, 1], [[0, 1], [0, 0]]), 111);
++  // Touching the segment is 0.
++  assert.equal(calculateShortestDistanceToFeature([0, 0.5], [1, 1], [[0, 0], [0, 1]]), 0);
++});
++
++test('calculateShortestDistanceToFeature: slanted segment near Amsterdam uses the cos(lat) lng factor', () => {
++  // Segment [52.37,4.90]->[52.38,4.91], p=[52.376,4.90]. Flat projection with
++  // lngFactor = 111320*cos(52.3767 deg) = 67973: t = (667.92*1113.2) / (679.73^2 + 1113.2^2)
++  // = 0.4371, projection [52.374371, 4.904371], 348 m from p. Without the cos factor
++  // t would be 0.3 (projection [52.373, 4.903]) and the distance 391 m.
++  assert.equal(calculateShortestDistanceToFeature([52.376, 4.90], [9, 9], [[52.37, 4.90], [52.38, 4.91]]), 348);
++});
++
++test('calculateShortestDistanceToFeature: a point before the segment start clamps to v', () => {
++  // Due-north segment, p 0.01 deg south of v: t clamps to 0, distance is p->v =
++  // 0.01 deg of latitude = 1111.95 -> 1112 m. Without the lower clamp t = -1, dist 0.
++  assert.equal(calculateShortestDistanceToFeature([52.36, 4.90], [9, 9], [[52.37, 4.90], [52.38, 4.90]]), 1112);
++});
++
++test('calculateShortestDistanceToFeature: the closest of several segments and paths wins', () => {
++  // Second segment of the path is 111 m away (projection [0.5, 1]); the first is ~55.6 km.
++  assert.equal(calculateShortestDistanceToFeature([0.5, 1.001], [9, 9], [[0, 0], [0, 1], [1, 1]]), 111);
++  // Second path holds the equator segment (111 m); the first path is ~5791 km away.
++  assert.equal(
++    calculateShortestDistanceToFeature([0.001, 0.5], [1, 1], undefined, [[[52, 4], [52, 4.001]], [[0, 0], [0, 1]]]),
++    111,
++  );
++});
++
++test('calculateShortestDistanceToFeature: clamping and degenerate segments', () => {
++  // p beyond the end: t clamps to 1, projection is w=[0,1]; the remaining gap is
++  // 1 deg of longitude on the equator = 111195 m.
++  assert.equal(calculateShortestDistanceToFeature([0.001, 2], [5, 5], [[0, 0], [0, 1]]), 111195);
++  // Degenerate segment v == w: distance is straight to v, 0.001 deg lng = 111 m.
++  assert.equal(calculateShortestDistanceToFeature([0, 0.001], [5, 5], [[0, 0], [0, 0]]), 111);
++});
++
++test('calculateShortestDistanceToFeature: paths win over path; the closer center can win', () => {
++  // path is far away, paths holds the equator segment: 111 m from it.
++  assert.equal(
++    calculateShortestDistanceToFeature([0.001, 0.5], [1, 1], [[5, 5], [5, 6]], [[[0, 0], [0, 1]]]),
++    111,
++  );
++  // Center 0.0005 deg of latitude from the user (56 m) beats the 111 m segment.
++  assert.equal(calculateShortestDistanceToFeature([0.001, 0.5], [0.0005, 0.5], [[0, 0], [0, 1]]), 56);
++});
++
++test('calculateClosestPointOnFeature: without lines it is the center', () => {
++  assert.deepEqual(calculateClosestPointOnFeature([0.001, 0.5], [1, 1]), [1, 1]);
++  // A one-point path has no segment to walk.
++  assert.deepEqual(calculateClosestPointOnFeature([0.001, 0.5], [1, 1], [[0, 0]]), [1, 1]);
++});
++
++test('calculateClosestPointOnFeature: projection onto the nearest segment', () => {
++  // p=[0.001,0.5] projects to [0,0.5] on the equator segment.
++  assert.deepEqual(calculateClosestPointOnFeature([0.001, 0.5], [1, 1], [[0, 0], [0, 1]]), [0, 0.5]);
++  // Touching the segment returns the touch point itself.
++  assert.deepEqual(calculateClosestPointOnFeature([0, 0.5], [1, 1], [[0, 0], [0, 1]]), [0, 0.5]);
++  // Beyond the end the projection clamps to w.
++  assert.deepEqual(calculateClosestPointOnFeature([0.001, 2], [5, 5], [[0, 0], [0, 1]]), [0, 1]);
++  // Degenerate segment v == w returns v.
++  assert.deepEqual(calculateClosestPointOnFeature([0, 0.001], [5, 5], [[0, 0], [0, 0]]), [0, 0]);
++});
++
++test('calculateClosestPointOnFeature: slanted segment near Amsterdam uses the cos(lat) lng factor', () => {
++  // Same geometry as the distance test: t = 0.4371, projection [52.374371, 4.904371].
++  // Without the cos factor the projection would be [52.373, 4.903].
++  const closest = calculateClosestPointOnFeature([52.376, 4.90], [9, 9], [[52.37, 4.90], [52.38, 4.91]]);
++  assert.ok(Math.abs(closest[0] - 52.374371) < 1e-5, `lat ${closest[0]}`);
++  assert.ok(Math.abs(closest[1] - 4.904371) < 1e-5, `lng ${closest[1]}`);
++});
++
++test('calculateClosestPointOnFeature: clamps to segment ends and walks every segment and path', () => {
++  // Before the start of a due-north segment t clamps to 0, so the answer is v.
++  assert.deepEqual(calculateClosestPointOnFeature([52.36, 4.90], [9, 9], [[52.37, 4.90], [52.38, 4.90]]), [52.37, 4.90]);
++  // Second segment of the path is closest: projection [0.5, 1].
++  assert.deepEqual(calculateClosestPointOnFeature([0.5, 1.001], [9, 9], [[0, 0], [0, 1], [1, 1]]), [0.5, 1]);
++  // Second path is closest: projection [0, 0.5] on the equator segment.
++  assert.deepEqual(
++    calculateClosestPointOnFeature([0.001, 0.5], [1, 1], undefined, [[[52, 4], [52, 4.001]], [[0, 0], [0, 1]]]),
++    [0, 0.5],
++  );
++});
++
++test('calculateClosestPointOnFeature: a closer center beats the path; paths beat path', () => {
++  // Center 56 m away beats the segment's 111 m.
++  assert.deepEqual(calculateClosestPointOnFeature([0.001, 0.5], [0.0005, 0.5], [[0, 0], [0, 1]]), [0.0005, 0.5]);
++  // paths holds the near segment, path the far one.
++  assert.deepEqual(
++    calculateClosestPointOnFeature([0.001, 0.5], [1, 1], [[5, 5], [5, 6]], [[[0, 0], [0, 1]]]),
++    [0, 0.5],
++  );
++});
++
++// The source comment and code disagree on the decay constant (the inline comment says
++// 5000 * e^(-dist / 1400), the code divides by 1500, and the comment's table fits
++// neither), so these tests deliberately do NOT pin the constant. They pin what is
++// unambiguous: 5000 flat up to 30 m, the tier limits and labels, and that the score
++// never rises with distance and stays within 0..5000.
++
++test('calculatePinpointScore: within 30 m is a flat 5000 / 100% bullseye', () => {
++  assert.deepEqual(calculatePinpointScore(0), {
++    score: 5000,
++    accuracyPercentage: 100,
++    tier: 'bullseye',
++    tierLabel: 'Within 60 m',
++    tierColor: 'text-emerald-600 dark:text-emerald-400',
++  });
++  const at30 = calculatePinpointScore(30); // boundary is <=
++  assert.equal(at30.score, 5000);
++  assert.equal(at30.accuracyPercentage, 100);
++  assert.equal(at30.tier, 'bullseye');
++  assert.ok(calculatePinpointScore(31).score < 5000, 'past 30 m the flat bonus ends');
++});
++
++test('calculatePinpointScore: score never rises with distance and stays within 0..5000', () => {
++  const distances = [0, 30, 31, 60, 100, 250, 600, 1400, 3000, 6000, 20000];
++  let previous = Infinity;
++  for (const d of distances) {
++    const r = calculatePinpointScore(d);
++    assert.ok(r.score >= 0 && r.score <= 5000, `score ${r.score} within 0..5000 at ${d} m`);
++    assert.ok(r.score <= previous, `score does not rise at ${d} m`);
++    previous = r.score;
++    // accuracyPercentage is the score as a clamped percentage of 5000.
++    assert.equal(r.accuracyPercentage, Math.max(0, Math.min(100, Math.round((r.score / 5000) * 100))));
++  }
++});
++
++test('calculatePinpointScore: tier boundaries at 60/250/600/1400/3000, with labels and colors', () => {
++  assert.equal(calculatePinpointScore(60).tier, 'bullseye'); // <= 60
++  const excellent = calculatePinpointScore(100);
++  assert.equal(excellent.tier, 'excellent');
++  assert.equal(excellent.tierLabel, 'Within a block');
++  assert.equal(excellent.tierColor, 'text-teal-600 dark:text-teal-400');
++  assert.equal(calculatePinpointScore(250).tier, 'excellent'); // <= 250
++  assert.equal(calculatePinpointScore(251).tier, 'great');
++  const great = calculatePinpointScore(251);
++  assert.equal(great.tierLabel, 'A few streets off');
++  assert.equal(great.tierColor, 'text-blue-600 dark:text-blue-400');
++  assert.equal(calculatePinpointScore(600).tier, 'great'); // <= 600
++  assert.equal(calculatePinpointScore(601).tier, 'good');
++  const good = calculatePinpointScore(601);
++  assert.equal(good.tierLabel, 'Right neighbourhood');
++  assert.equal(good.tierColor, 'text-amber-600 dark:text-amber-400');
++  assert.equal(calculatePinpointScore(1400).tier, 'good'); // <= 1400
++  assert.equal(calculatePinpointScore(1401).tier, 'fair');
++  const fair = calculatePinpointScore(1401);
++  assert.equal(fair.tierLabel, 'Nearby');
++  assert.equal(fair.tierColor, 'text-orange-600 dark:text-orange-400');
++  assert.equal(calculatePinpointScore(3000).tier, 'fair'); // <= 3000
++  const miss = calculatePinpointScore(3001);
++  assert.equal(miss.tier, 'miss');
++  assert.equal(miss.tierLabel, 'Wrong part of town');
++  assert.equal(miss.tierColor, 'text-rose-600 dark:text-rose-400');
++});
++
++test('formatDistance: metric is the default', () => {
++  assert.equal(formatDistance(0), '0 m');
++  assert.equal(formatDistance(999), '999 m');
++  assert.equal(formatDistance(999, 'metric'), '999 m');
++  // 1000 m -> km with 2 decimals below 10 km.
++  assert.equal(formatDistance(1000), '1.00 km');
++  assert.equal(formatDistance(9999), '10.00 km'); // 9.999 km < 10 -> toFixed(2)
++  assert.equal(formatDistance(10000), '10.0 km'); // 10 km and up -> toFixed(1)
++});
++
++test('formatDistance: imperial switches at 1000 ft / 10 mi', () => {
++  assert.equal(formatDistance(0, 'imperial'), '0 ft');
++  assert.equal(formatDistance(100, 'imperial'), '328 ft'); // 100 * 3.28084 = 328.08
++  assert.equal(formatDistance(304, 'imperial'), '997 ft'); // 304 * 3.28084 = 997.38, < 1000 ft
++  assert.equal(formatDistance(305, 'imperial'), '0.19 mi'); // 1000.7 ft = 0.1894 mi
++  assert.equal(formatDistance(1609.344, 'imperial'), '1.00 mi'); // exactly 5280 ft = 1 mi
++  assert.equal(formatDistance(16093.44, 'imperial'), '10.0 mi'); // 10 mi and up -> toFixed(1)
++});

@@ -1,0 +1,372 @@
+diff --git a/scripts/gate/nightlyFailures.test.ts b/scripts/gate/nightlyFailures.test.ts
+new file mode 100644
+index 0000000000..35627c6a0c
+--- /dev/null
++++ b/scripts/gate/nightlyFailures.test.ts
+@@ -0,0 +1,143 @@
++import assert from 'node:assert/strict';
++import { test } from 'node:test';
++import { cleanLine, compareNights, dedupe, ERROR_CUT, firstError, formatLine, parseLog, parseMark, substantive, type Failure } from './nightlyFailures.ts';
++
++// Short snippets of the real logs in .cache/nightly-sample/51745596813 (tonight) and .../51530939823 (the night before).
++const TONIGHT = [
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:54.4417621Z   … 12.0 min, running: check:floating-parts 139s, test:look-e2e 18s; 370 waiting',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:29.3697301Z   ✓ test:blank-walls (4 units) 1.6s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:51.3557099Z   ✗ check:blank-walls 88.2s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:52.6782960Z   ✓ test:landmark-triage 1.3s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:36.8623928Z   ✓ build:explorer-looks -- --check 3.0s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2444957Z ',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2450283Z ──── check:blank-walls ────',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2452958Z 1714 models, 6576 plain patches, 2690 seen from a street and not against a neighbour, on 664 models; 221 confirmed blank on a photo, 2469 not (memory off)',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2455278Z BLANK WALL artis-library: 73 m2 of plain wall seen from the street without a photo saying so, a model without an entry may have none',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2457461Z      10.8 x 6.8 m from 0 m, faces 299.6, seen from Plantage Middenlaan @ 52.365717,4.914417',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2517811Z 835 passed, 1 failed in 19.7 min: check:blank-walls (logs in /tmp/check-canal-Xh19TA)',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:40.0000000Z ##[error]Process completed with exit code 1.',
++].join('\n');
++
++const NIGHT_BEFORE = [
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:05:06.1362910Z   ✗ check:window-stickers 36.3s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:06:58.2792010Z   ✗ check:blank-walls 111.5s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7026740Z ──── check:window-stickers ────',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7030302Z STALE bergstraat-5-11: sticker share 0 < baseline 0.067 (lower with --write)',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7036454Z FAIL carrousel-casino: sticker share 1 > 0.2 for a model without a baseline entry (set its windows into the wall: set-in-parts.ts)',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7038778Z FAIL de-papegaai: sticker share 0.5 > baseline 0',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7065402Z 1055 models: 1041 ok, 2 over, 12 stale',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7065877Z ──── check:blank-walls ────',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7068136Z BLANK WALL nieuwe-achtergracht-129: 431 m2 of plain wall seen from the street without a photo saying so, allowed 96',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-24T07:12:49.7205331Z 779 passed, 2 failed in 15.3 min: check:window-stickers, check:blank-walls (logs in /tmp/check-canal-dQemhJ)',
++].join('\n');
++
++test('cleanLine strips the BOM, colour codes and the job/step/timestamp prefix', () => {
++  assert.deepEqual(cleanLine('﻿check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:13:52.5966601Z Current runner version: \'2.338.2\''),
++    { job: 'check:canal (rest)', message: 'Current runner version: \'2.338.2\'' });
++  assert.deepEqual(cleanLine('\u001b[91mcheck:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:51.3557099Z   ✗ check:blank-walls 88.2s\u001b[0m'),
++    { job: 'check:canal (rest)', message: '✗ check:blank-walls 88.2s' });
++  assert.deepEqual(cleanLine('a bare line without tabs'), { job: '', message: 'a bare line without tabs' });
++});
++
++test('substantive leaves out blank lines, ## annotations and ──── banners', () => {
++  assert.equal(substantive(' '), false);
++  assert.equal(substantive('##[error]Process completed with exit code 1.'), false);
++  assert.equal(substantive('──── check:blank-walls ────'), false);
++  assert.equal(substantive('BLANK WALL artis-library: 73 m2 of plain wall'), true);
++});
++
++test('parseMark reads every mark form scripts/check-canal.ts prints', () => {
++  assert.deepEqual(parseMark('✗ check:blank-walls 88.2s'), { name: 'check:blank-walls', form: 'plain', failed: true });
++  assert.deepEqual(parseMark('✓ test:engine (84 units) 63.6s'), { name: 'test:engine', form: 'grouped', failed: false });
++  assert.deepEqual(parseMark('✗ test:blank-walls (4 units, 1 failed) 1.6s'), { name: 'test:blank-walls', form: 'grouped', failed: true });
++  assert.deepEqual(parseMark('✓ build:explorer-looks -- --check 3.0s'), { name: 'build:explorer-looks -- --check', form: 'plain', failed: false });
++  assert.deepEqual(parseMark('- check:window-stickers skipped'), { name: 'check:window-stickers', form: 'plain', failed: true });
++  assert.deepEqual(parseMark('- test:trees (4 units, 4 skipped) 0.1s'), { name: 'test:trees', form: 'grouped', failed: true });
++  assert.deepEqual(parseMark('✓ check:tunnels unchanged since it passed (693s then)'), { name: 'check:tunnels', form: 'plain', failed: false });
++  assert.deepEqual(parseMark('not ok 3 swapComplement swaps the complement'), { name: 'swapComplement swaps the complement', form: 'tap', failed: true });
++  assert.equal(parseMark('… 12.0 min, running: check:tunnels 660s; 389 waiting'), undefined);
++  assert.equal(parseMark('835 passed, 1 failed in 19.7 min: check:blank-walls (logs in /tmp/x)'), undefined);
++  assert.equal(parseMark('- a bullet of some output, not a mark'), undefined);
++});
++
++test('parseLog reads tonight\'s log: one failure, and its error is the first BLANK WALL finding, not the summary', () => {
++  const failures = parseLog(TONIGHT);
++  assert.equal(failures.length, 1);
++  assert.equal(failures[0].name, 'check:blank-walls');
++  assert.deepEqual(failures[0].jobs, ['check:canal (rest)']);
++  assert.match(failures[0].error, /^BLANK WALL artis-library: 73 m2 of plain wall/);
++});
++
++test('parseLog reads the night before: FAIL beats the STALE notes, BLANK WALL beats the counts', () => {
++  const failures = parseLog(NIGHT_BEFORE);
++  assert.deepEqual(failures.map(f => f.name), ['check:window-stickers', 'check:blank-walls']);
++  assert.match(failures.find(f => f.name === 'check:window-stickers')!.error, /^FAIL carrousel-casino: sticker share 1 > 0\.2/);
++  assert.match(failures.find(f => f.name === 'check:blank-walls')!.error, /^BLANK WALL nieuwe-achtergracht-129: 431 m2/);
++});
++
++// Made up: the real log has `  ✓ test:blank-walls (4 units) 1.6s` here; flipping the ✓ to ✗ is the case to cover.
++const FLIPPED_GROUP = [
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:29.3697301Z   ✗ test:blank-walls (4 units) 1.6s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:27:32.7727212Z   ✓ test:landmark-lod (6 units) 3.4s',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2450283Z ──── check:blank-walls ────',
++  'check:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:35:39.2455278Z BLANK WALL artis-library: 73 m2 of plain wall seen from the street',
++].join('\n');
++
++test('a grouped unit that failed is named, even when no ──── section carries its name', () => {
++  const failures = parseLog(FLIPPED_GROUP);
++  assert.deepEqual(failures.map(f => f.name), ['test:blank-walls']);
++});
++
++test('a pass of the same name in the same form cancels an earlier failure (a grouped unit retried green)', () => {
++  const retried = FLIPPED_GROUP + '\ncheck:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:40:00.0000000Z   ✓ test:blank-walls (4 units) 0.9s';
++  assert.deepEqual(parseLog(retried), []);
++  // …but a pass in another form does not: the plain mark is a different unit line.
++  const otherForm = FLIPPED_GROUP + '\ncheck:canal (rest)\tUNKNOWN STEP\t2026-12-25T07:40:00.0000000Z   ✓ test:blank-walls 5.0s';
++  assert.deepEqual(parseLog(otherForm).map(f => f.name), ['test:blank-walls']);
++  // A plain retry that passed is left out, and a plain failure after a pass stands.
++  const plain = [
++    'job\tS\t2026-12-25T07:00:00.0000000Z   ✗ test:flaky 1.0s',
++    'job\tS\t2026-12-25T07:01:00.0000000Z   ✓ test:flaky 0.9s',
++    'job\tS\t2026-12-25T07:02:00.0000000Z   ✓ test:steady 2.0s',
++    'job\tS\t2026-12-25T07:03:00.0000000Z   ✗ test:broken 3.0s',
++  ].join('\n');
++  assert.deepEqual(parseLog(plain).map(f => f.name), ['test:broken']);
++});
++
++test('parseLog reads a node:test not ok line, and firstError falls back to the line after the mark without a section', () => {
++  const tap = [
++    'test:engine\tUNKNOWN STEP\t2026-12-25T08:00:00.0000000Z not ok 3 swapComplement swaps the complement',
++    'test:engine\tUNKNOWN STEP\t2026-12-25T08:00:01.0000000Z AssertionError: expected 1 to equal 2',
++    'test:engine\tUNKNOWN STEP\t2026-12-25T08:00:02.0000000Z ok 4 the other one',
++  ].join('\n');
++  const failures = parseLog(tap);
++  assert.equal(failures.length, 1);
++  assert.equal(failures[0].name, 'swapComplement swaps the complement');
++  assert.equal(failures[0].error, 'AssertionError: expected 1 to equal 2');
++});
++
++test('dedupe: the same failure in two jobs is one entry, jobs listed together', () => {
++  const a: Failure = { name: 'check:blank-walls', jobs: ['check:canal (rest)'], error: 'BLANK WALL x' };
++  const b: Failure = { name: 'check:blank-walls', jobs: ['check:canal (more)'], error: 'BLANK WALL y' };
++  const merged = dedupe([[a], [b]]);
++  assert.equal(merged.length, 1);
++  assert.deepEqual(merged[0].jobs, ['check:canal (more)', 'check:canal (rest)']);
++  assert.equal(merged[0].error, 'BLANK WALL x');
++});
++
++test('compareNights marks tonight\'s failures still failing, new, or mended against the night before', () => {
++  const report = compareNights(parseLog(TONIGHT), parseLog(NIGHT_BEFORE));
++  assert.deepEqual(report.map(r => [r.name, r.status]), [['check:blank-walls', 'still failing'], ['check:window-stickers', 'mended']]);
++  const flipped = compareNights(parseLog(NIGHT_BEFORE), parseLog(TONIGHT));
++  assert.deepEqual(flipped.map(r => [r.name, r.status]), [['check:blank-walls', 'still failing'], ['check:window-stickers', 'new']]);
++  const withGroup = compareNights(parseLog(FLIPPED_GROUP), []);
++  assert.deepEqual(withGroup.map(r => [r.name, r.status]), [['test:blank-walls', 'new']]);
++});
++
++test('formatLine prints name, job, the error cut at 160 characters, and the status', () => {
++  const long = 'x'.repeat(200);
++  const line = formatLine({ name: 'check:blank-walls', jobs: ['check:canal (rest)'], error: long, status: 'new' }, 18);
++  assert.equal(line, `${'check:blank-walls'.padEnd(18)}  [check:canal (rest)]  ${'x'.repeat(ERROR_CUT)}  new`);
++  assert.equal(ERROR_CUT, 160);
++  assert.equal(firstError([], 'nothing', 0), '');
++});
+diff --git a/scripts/gate/nightlyFailures.ts b/scripts/gate/nightlyFailures.ts
+new file mode 100644
+index 0000000000..642be57c93
+--- /dev/null
++++ b/scripts/gate/nightlyFailures.ts
+@@ -0,0 +1,217 @@
++/**
++ * One line per failed test or check in last night's GitHub job logs, against the night before.
++ *
++ * Each argument is a folder of raw job logs of one nightly run (`.cache/nightly-sample/<run id>/<job>.txt`, one file
++ * per job, each line `job<TAB>step<TAB>timestamp message`). For every unit a job reports as failed it prints one line:
++ *
++ *   name  [job]  first real error line, cut at 160 characters  new | still failing | mended
++ *
++ * Every mark form scripts/check-canal.ts prints is read (`line`/`finish`, around lines 213 and 235): `✗ name 88.2s`,
++ * the grouped `✗ step (4 units, 1 failed) 12.0s`, names with arguments (`✗ build:explorer-looks -- --check 3.0s`),
++ * `✗ name skipped` and `- step (N units, K skipped)` (a skipped unit counts as failed), plus `not ok` of node:test.
++ * A pass of the same name in the same form cancels an earlier failure: a retried unit whose last mark is a pass is
++ * left out. The same failure in two jobs is one line (the jobs are listed together). `mended` names what failed the
++ * night before and did not fail tonight.
++ *
++ * The first real error line is the first line of the unit's own report section (`──── name ────`, printed at the end
++ * of a check:canal log; for a grouped unit the section may be named after one of its parts), or, when the log has no
++ * such section, the first substantive line after the failure mark. Within that stretch a line that says something
++ * failed is preferred over summaries, counts and STALE notes; see `firstError`. Log noise is left out: colour codes,
++ * the per-line job/step/timestamp prefix, `##[group]`/`##[warning]`/`##[error]` annotations, blank lines and banners.
++ *
++ *   node --import tsx scripts/gate/nightlyFailures.ts .cache/nightly-sample/51745596813 .cache/nightly-sample/51530939823
++ *
++ * `scripts/gate/nightlyFailures.test.ts` runs the parsers on short snippets of the real logs.
++ */
++import { readdirSync, readFileSync, statSync } from 'node:fs';
++import { join } from 'node:path';
++import { fileURLToPath } from 'node:url';
++
++/** The error line is cut at this many characters. */
++export const ERROR_CUT = 160;
++
++/** One failed unit of one job. */
++export interface Failure {
++  name: string;
++  /** The jobs that reported it, sorted; one failure in two jobs is one entry. */
++  jobs: string[];
++  /** The first real error line of its report, noise stripped. */
++  error: string;
++}
++
++export type Status = 'new' | 'still failing' | 'mended';
++
++/** One printed line: a failure of tonight or of the night before, with its status. */
++export interface Reported extends Failure {
++  status: Status;
++}
++
++/** One raw log line, with the noise prefix gone. */
++export interface Line {
++  job: string;
++  message: string;
++}
++
++/** One unit's mark as check:canal prints it: failed or passed, and the name in the form it was printed. */
++interface Mark {
++  name: string;
++  /** `plain` (`✗ name 88.2s`), `grouped` (`✗ step (4 units) 1.6s`) or `tap` (`not ok 3 name`); a pass must be of the same form to cancel a failure. */
++  form: 'plain' | 'grouped' | 'tap';
++  failed: boolean;
++}
++
++const ANSI = /\x1b\[[0-9;]*[A-Za-z]/g;
++const STAMP = /^\d{4}-\d{2}-\d{2}T[0-9:.]+Z\s+/;
++const BANNER = /^─+\s*(.+?)\s*─+$/;
++const PROGRESS = /^\s*(?:[✓✗✖✔…]|\.\.\.|not ok\b|ok\b)/;
++// The mark forms of scripts/check-canal.ts, matched against the text after `✓`/`✗`/`-`.
++const MARK = /^\s*([✗✖✓✔-])\s+(.+?)\s*$/;
++const GROUPED = /^(.+?) \((\d+ units(?:, [^)]*)?)\) [\d.]+m?s$/;
++const SKIPPED = /^(.+?) skipped$/;
++const CACHED = /^(.+?) unchanged since it passed \([\d.]+s then\)$/;
++const DURATION = /^(.+?) [\d.]+m?s$/;
++const TAP = /^(not ok|ok)\s+\d+\s+-?\s*(.+?)\s*$/;
++
++/**
++ * A line that says something failed, preferred over summaries, counts and STALE notes as the error line: a
++ * FAIL / not ok / ✗ / ✖ line (the vocabulary of scripts/gate/record.ts's `failingLines`), or an Error line
++ * (`Error: …`, `TypeError: …`, `AssertionError: …`).
++ */
++const FAILED_LINE = /^(?:✗|✖|FAIL\b|not ok\b)|\b\w*Error\s*:/;
++/** A finding named in capitals (`BLANK WALL artis-library: …`), but not a STALE note: a baseline going down is not a failure. */
++const FINDING = /^[A-Z]{2,}(?: [A-Z]{2,})*\s+\S/;
++const NOTE = /^STALE\b/;
++
++/** A raw log line without BOM, colour codes, and the `job<TAB>step<TAB>timestamp ` prefix. */
++export function cleanLine(raw: string): Line {
++  const text = raw.replace(/\uFEFF/g, '').replace(ANSI, '').replace(/\r$/, '');
++  const first = text.indexOf('\t');
++  if (first < 0) return { job: '', message: text };
++  const second = text.indexOf('\t', first + 1);
++  if (second < 0) return { job: '', message: text };
++  return { job: text.slice(0, first), message: text.slice(second + 1).replace(STAMP, '') };
++}
++
++/** Whether a cleaned message carries content, not noise: not blank, not an annotation, not a banner. */
++export function substantive(message: string): boolean {
++  const text = message.trim();
++  return text !== '' && !text.startsWith('##[') && !BANNER.test(text);
++}
++
++/** The unit's mark on a cleaned message, or undefined when the line is no mark. */
++export function parseMark(message: string): Mark | undefined {
++  const tap = message.match(TAP);
++  if (tap) return { name: tap[2], form: 'tap', failed: tap[1] === 'not ok' };
++  const mark = message.match(MARK);
++  if (!mark) return undefined;
++  const [, sign, rest] = mark;
++  const grouped = rest.match(GROUPED);
++  const skipped = rest.match(SKIPPED);
++  // `-` marks a skipped unit, which counts as failed; any other `-` line is not a mark.
++  if (sign === '-' && !grouped && !skipped) return undefined;
++  if (grouped) return { name: grouped[1], form: 'grouped', failed: sign !== '✓' && sign !== '✔' };
++  if (skipped) return { name: skipped[1], form: 'plain', failed: true };
++  const cached = rest.match(CACHED);
++  if (cached) return { name: cached[1], form: 'plain', failed: false };
++  const plain = rest.match(DURATION);
++  return { name: plain ? plain[1] : rest, form: 'plain', failed: sign === '✗' || sign === '✖' || sign === '-' };
++}
++
++/**
++ * The first real error line of a unit's report: its `──── name ────` section when the log has one (for a grouped unit
++ * the section may be named after one of its parts, so a mark whose name has no section falls back to the lines after
++ * the mark), bounded by the next section. Within the stretch, in order of preference: a line that says something
++ * failed (`FAILED_LINE`), then a finding named in capitals (`FINDING`, not a STALE note), then the first substantive
++ * line — summaries and counts never beat a real error, but answer when nothing better is there.
++ */
++export function firstError(lines: readonly Line[], name: string, from: number): string {
++  let start = -1;
++  for (let i = 0; i < lines.length; i++) {
++    const banner = lines[i].message.trim().match(BANNER);
++    if (banner && banner[1] === name) { start = i + 1; break; }
++  }
++  const hadSection = start >= 0;
++  if (!hadSection) start = from + 1;
++  let end = lines.length;
++  for (let i = start; i < lines.length; i++) if (BANNER.test(lines[i].message.trim())) { end = i; break; }
++  const candidates: string[] = [];
++  for (let i = start; i < end; i++) {
++    const message = lines[i].message;
++    if (!substantive(message)) continue;
++    if (!hadSection && PROGRESS.test(message)) continue;
++    candidates.push(message.trim());
++  }
++  return candidates.find(line => FAILED_LINE.test(line))
++    ?? candidates.find(line => FINDING.test(line) && !NOTE.test(line))
++    ?? candidates[0] ?? '';
++}
++
++/**
++ * Every unit a job's log reports as failed. The last mark of a name in a form wins: a `✗` followed by a `✓` of the
++ * same form was a retry that passed and is left out.
++ */
++export function parseLog(text: string): Failure[] {
++  const lines = text.split('\n').map(cleanLine);
++  const lastMark = new Map<string, { failed: boolean; at: number; job: string }>();
++  for (let i = 0; i < lines.length; i++) {
++    const mark = parseMark(lines[i].message);
++    if (!mark) continue;
++    lastMark.set(`${mark.form}\0${mark.name}`, { failed: mark.failed, at: i, job: lines[i].job });
++  }
++  return [...lastMark].filter(([, mark]) => mark.failed)
++    .map(([key, mark]) => ({ name: key.split('\0')[1], jobs: [mark.job].filter(Boolean), error: firstError(lines, key.split('\0')[1], mark.at) }));
++}
++
++/** One list of failures per job: the same failure in two jobs becomes one entry. */
++export function dedupe(groups: readonly Failure[][]): Failure[] {
++  const byName = new Map<string, Failure>();
++  for (const group of groups) for (const failure of group) {
++    const seen = byName.get(failure.name);
++    if (!seen) byName.set(failure.name, { ...failure, jobs: [...failure.jobs] });
++    else for (const job of failure.jobs) if (!seen.jobs.includes(job)) seen.jobs.push(job);
++  }
++  return [...byName.values()].map(failure => ({ ...failure, jobs: [...failure.jobs].sort() }));
++}
++
++/** Every failure of one night: every file of the folder parsed, deduped across jobs. */
++export function readNight(dir: string): Failure[] {
++  const groups: Failure[][] = [];
++  for (const name of readdirSync(dir).sort()) {
++    const file = join(dir, name);
++    if (!statSync(file).isFile()) continue;
++    groups.push(parseLog(readFileSync(file, 'utf8')));
++  }
++  return dedupe(groups);
++}
++
++/** Tonight's failures against the night before: the union by name, each new, still failing, or mended. */
++export function compareNights(tonight: readonly Failure[], before: readonly Failure[]): Reported[] {
++  const beforeByName = new Map(before.map(failure => [failure.name, failure]));
++  const tonightByName = new Map(tonight.map(failure => [failure.name, failure]));
++  const names = [...new Set([...tonightByName.keys(), ...beforeByName.keys()])].sort();
++  return names.map(name => {
++    const now = tonightByName.get(name), then = beforeByName.get(name);
++    const status: Status = now ? (then ? 'still failing' : 'new') : 'mended';
++    const source = now ?? then;
++    return { ...source!, status };
++  });
++}
++
++/** One printed line: name, job, the error cut at 160 characters, and the status. */
++export function formatLine(reported: Reported, nameWidth = 0): string {
++  const name = reported.name.padEnd(nameWidth || reported.name.length);
++  const jobs = `[${reported.jobs.join(', ')}]`;
++  const error = reported.error.slice(0, ERROR_CUT);
++  return `${name}  ${jobs}  ${error}  ${reported.status}`;
++}
++
++if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
++  const [tonightDir, beforeDir] = process.argv.slice(2);
++  if (!tonightDir || !beforeDir) {
++    process.stderr.write('usage: node --import tsx scripts/gate/nightlyFailures.ts <tonight-dir> <night-before-dir>\n');
++    process.exit(2);
++  }
++  const report = compareNights(readNight(tonightDir), readNight(beforeDir));
++  const width = Math.max(0, ...report.map(line => line.name.length));
++  for (const line of report) process.stdout.write(`${formatLine(line, width)}\n`);
++}
