@@ -1,0 +1,478 @@
+diff --git a/scripts/retail-bays/photo-coverage.ts b/scripts/retail-bays/photo-coverage.ts
+new file mode 100644
+index 0000000000..8a49b426fb
+--- /dev/null
++++ b/scripts/retail-bays/photo-coverage.ts
+@@ -0,0 +1,33 @@
++// How much of the shop glass seen on the street photos is covered by the shop bays the game draws: per front the
++// photo's glass spans against the live bays projected on the front line, then the totals. The measuring lives in
++// src/canalRecall/retailBays/photoCoverage.ts; this reads the photo fronts, the narrow model list and the published
++// bay table.
++//
++//   node --import tsx scripts/retail-bays/photo-coverage.ts --reads=<narrow-fronts.json> --narrow=<narrow.json> [--only=<model part>]
++import fs from 'node:fs';
++import { fileURLToPath } from 'node:url';
++import { allFronts, frontLine, listedFronts, summaryLine, type NarrowFront, type NarrowModels } from '../../src/canalRecall/retailBays/photoCoverage.ts';
++import type { RetailBaysExtract } from '../../src/canalRecall/retailBays/types.ts';
++
++const USAGE = 'usage: node --import tsx scripts/retail-bays/photo-coverage.ts --reads=<narrow-fronts.json> --narrow=<narrow.json> [--only=<model part>]';
++const arg = (name: string): string | undefined => process.argv.find(a => a.startsWith(`--${name}=`))?.slice(name.length + 3);
++
++if (process.argv[1] === fileURLToPath(import.meta.url)) {
++  const readsFile = arg('reads'), narrowFile = arg('narrow');
++  if (!readsFile || !narrowFile) {
++    console.error(USAGE);
++    process.exit(2);
++  }
++  const reads = JSON.parse(fs.readFileSync(readsFile, 'utf8')) as NarrowFront[];
++  const narrow = JSON.parse(fs.readFileSync(narrowFile, 'utf8')) as NarrowModels;
++  const extract = JSON.parse(fs.readFileSync('public/data/extracts/amsterdam/retail-bays.json', 'utf8')) as RetailBaysExtract;
++  const models = new Map(narrow.pands.map(p => [p.pand.slice(-16), p.model]));
++  const baysByPand = new Map<string, RetailBaysExtract['bays'][string]>();
++  for (const [pid, list] of Object.entries(extract.bays)) {
++    const key = pid.slice(-16);
++    baysByPand.set(key, [...(baysByPand.get(key) ?? []), ...list]);
++  }
++  const result = allFronts(reads, models, baysByPand, arg('only') ?? '');
++  for (const row of listedFronts(result)) console.log(frontLine(row));
++  console.log(summaryLine(result));
++}
+diff --git a/src/canalRecall/retailBays/photoCoverage.test.ts b/src/canalRecall/retailBays/photoCoverage.test.ts
+new file mode 100644
+index 0000000000..f9c1c31fb6
+--- /dev/null
++++ b/src/canalRecall/retailBays/photoCoverage.test.ts
+@@ -0,0 +1,199 @@
++import assert from 'node:assert/strict';
++import test from 'node:test';
++import {
++  allFronts, format0, formatPercent0, frontCoverage, frontLine, frontProjection, listedFronts,
++  rdToWgs84, round2, spanOverlapM, summaryLine, type CoverageResult, type NarrowFront, type PhotoOpening,
++} from './photoCoverage.ts';
++
++test('RD origin returns the polynomial constants exactly (dx = dy = 0 kills every term)', () => {
++  assert.deepEqual(rdToWgs84(155000, 463000), [5.38720621, 52.1551744]);
++});
++
++test('a second point agrees with the Python rd2wgs (values computed with that function; bit-for-bit here, so within 1e-9)', () => {
++  assert.deepEqual(rdToWgs84(121234.5, 487654.25), [4.891350833561217, 52.3757227088194]);
++});
++
++test('round2 ties to even on the exact binary value, like Python round(x, 2)', () => {
++  // 0.125 = 1/8 is exact in binary: a true tie between 0.12 and 0.13, even wins.
++  assert.equal(round2(0.125), 0.12);
++  assert.equal(round2(0.375), 0.38);
++  // 2.675 is stored just below the tie, so it is not a tie at all.
++  assert.equal(round2(2.675), 2.67);
++  // ties are symmetric in the sign
++  assert.equal(round2(-0.125), -0.12);
++  assert.equal(round2(0.7142857142857143), 0.71); // 5/7
++  assert.equal(round2(7 / 8), 0.88); // 0.875 is a true tie, 0.88 is even
++  // the subnormal branch, and a value whose binary exponent is positive
++  assert.equal(round2(5e-324), 0);
++  assert.equal(round2(2 ** 54), 2 ** 54);
++});
++
++test('format0 and formatPercent0 round halves to even, like Python :.0f and :.0%', () => {
++  assert.equal(format0(2.5), '2');
++  assert.equal(format0(3.5), '4');
++  assert.equal(format0(0.5), '0');
++  assert.equal(format0(-2.5), '-2');
++  assert.equal(format0(-0.4), '-0');
++  assert.equal(format0(2100), '2100');
++  assert.equal(format0(5e-324), '0');
++  assert.equal(format0(2 ** 54), '18014398509481984');
++  assert.equal(formatPercent0(0.125), '12%'); // 12.5 is a tie, even wins
++  assert.equal(formatPercent0(2100 / 3056), '69%');
++});
++
++// A front running 100 RD metres due north from the origin; bays are placed by RD through rdToWgs84.
++const A = { x: 155000, y: 463000 }, B = { x: 155000, y: 463100 };
++const bay = (ax: number, ay: number, bx: number, by: number) => ({ a: rdToWgs84(ax, ay), b: rdToWgs84(bx, by) });
++const front = (pand: string, openings: PhotoOpening[], extra?: Partial<NarrowFront>): NarrowFront =>
++  ({ pand, a: A, b: B, width: 20, openings, ...extra });
++const win = (x0: number, x1: number): PhotoOpening => ({ what: 'window', x: [x0, x1], z: [1, 3] });
++
++test('projection: a is [0, 0]; 10 m east of an east-running front is ~9.98 m along, 0 off; 10 m north is ~10 m off', () => {
++  const proj = frontProjection(A, { x: 155010, y: 463000 });
++  assert.deepEqual(proj(rdToWgs84(A.x, A.y)), [0, 0]);
++  // the linear longitude term gives 5260.52916e-4/3600 deg per 10 RD m east, times 111320*cos(52.155°) ≈ 68306 m/deg
++  const [alongB, distB] = proj(rdToWgs84(155010, 463000));
++  assert.ok(Math.abs(alongB - 9.98) < 0.01 && Math.abs(distB) < 1e-6, `${alongB} ${distB}`);
++  // 10 RD m north: the latitude term 3235.65389e-4/3600 deg times 111320 m/deg is the distance off the line
++  const [alongN, distN] = proj(rdToWgs84(155000, 463010));
++  assert.ok(Math.abs(alongN) < 0.01 && Math.abs(distN - 10.0) < 0.01, `${alongN} ${distN}`);
++});
++
++test('spanOverlapM sums each pair intersection, floored at 0', () => {
++  assert.equal(spanOverlapM([[0, 4], [6, 10]], [[2, 8]]), 4); // 2 + 2
++  assert.equal(spanOverlapM([[0, 1]], [[2, 3]]), 0);
++  assert.equal(spanOverlapM([[0, 10]], [[3, 4]]), 1);
++  assert.equal(spanOverlapM([[0, 5]], [[1, 2], [3, 4]]), 2);
++});
++
++test('one front: glass is window/shop-door under 1.6 m, bays count when both ends are under 6 m off the line', () => {
++  const openings: PhotoOpening[] = [
++    { what: 'window', x: [0, 4], z: [1.19, 4.66] },
++    { what: 'shop-door', x: [4, 7], z: [0.5, 2.8] },
++    { what: 'window', x: [7, 9], z: [1.6, 3.0] }, // starts at exactly 1.6 m: not shop glass
++    { what: 'home-door', x: [9, 10], z: [0.9, 2.5] },
++    { what: 'other', x: [10, 11], z: [0.2, 2.0] },
++  ];
++  const row = frontCoverage(front('NL.IMBAG.Pand.0363100012137280', openings), 'm', [
++    bay(155000, 463000, 155000, 463002), // on the line, span [0, ~2]
++    bay(155005, 463000, 155005, 463003), // ~5 m off the line, span [~0, ~3]
++    bay(155007, 463000, 155007, 463003), // ~7 m off: excluded
++    bay(155000, 463000, 155008, 463000), // one end ~8 m off: excluded
++  ]);
++  assert.deepEqual(row.glass, [[0, 4], [4, 7]]);
++  assert.deepEqual(row.homeDoors, [['home-door', [9, 10]]]);
++  assert.equal(row.glassM, 7);
++  assert.equal(row.bays.length, 2);
++  assert.ok(Math.abs(row.bays[0][1] - 2) < 1e-9 && Math.abs(row.bays[1][1] - 3) < 1e-9, JSON.stringify(row.bays));
++  assert.equal(row.coveredM, 5); // [0,4] meets [0,2] and [0,3]: 2 + 3
++  assert.equal(row.share, 0.71); // round2(5/7)
++  assert.equal(row.pand, '0363100012137280'); // last 16 characters
++  assert.equal(row.id6, '137280'); // last 6
++  // the same bays drawn from b to a (right to left, as some bays in the data are) give the same spans and covered metres
++  const flipped = frontCoverage(front('NL.IMBAG.Pand.0363100012137280', openings), 'm', [
++    bay(155000, 463002, 155000, 463000),
++    bay(155005, 463003, 155005, 463000),
++    bay(155007, 463003, 155007, 463000),
++    bay(155008, 463000, 155000, 463000),
++  ]);
++  assert.deepEqual(flipped.bays, row.bays);
++  assert.equal(flipped.coveredM, row.coveredM);
++});
++
++test('a bay end at exactly 6 m from the front line does not count: the 6 m limit is strict', () => {
++  // front 20 RD m due north from the origin; [5.38720621, 75.86274987415185] projects to exactly 6 m off its line
++  const f = front('NL.IMBAG.Pand.0363100012137280', [win(0, 4)], { b: { x: 155000, y: 463020 } });
++  const row = frontCoverage(f, 'm', [{ a: [5.38720621, 75.86274987415185], b: rdToWgs84(A.x, A.y) }]);
++  assert.equal(row.bays.length, 0);
++  assert.equal(row.coveredM, 0);
++});
++
++test('a front without glass counts as share 1', () => {
++  const row = frontCoverage(front('NL.IMBAG.Pand.0363100012137280', [{ what: 'home-door', x: [9, 10], z: [0.9, 2.5] }]), 'm', []);
++  assert.equal(row.glassM, 0);
++  assert.equal(row.share, 1);
++});
++
++test('all fronts: blocked left out, unknown model is "?", rows sorted by the whole row, listed fronts and summary', () => {
++  const P = (n: string) => `NL.IMBAG.Pand.${n}`;
++  const reads: NarrowFront[] = [
++    front(P('7777777777777777'), [win(0, 8)], { width: 21 }), // a-model, share 0.5
++    front(P('5555555555111111'), [win(0, 4), win(3, 4)], { width: 11 }), // glass [[0,4],[3,4]], share 0
++    front(P('6666666666666666'), [win(0, 8)], { width: 22 }), // m-model, share 0.25
++    front(P('2222222222111111'), [win(0, 4), win(1, 2), { what: 'home-door', x: [5, 6], z: [0.9, 2.5] }], { width: 11 }), // one home-door
++    front(P('1111111111111111'), [win(0, 4), win(1, 2)], { width: 11 }), // glass [[0,4],[1,2]], no bays, no doors
++    front(P('4444444444111111'), [win(0, 4), win(1, 2)], { width: 11 }), // same, one bay off the glass
++    front(P('3333333333333330'), [win(0, 8)], { width: 23 }), // m-model, share 0.5
++    front(P('8888888888888888'), [win(0, 8)], { width: 24 }), // share 0.75, not listed
++    front(P('9999999999999999'), [win(0, 8)], { width: 25 }), // share 0.88, not listed
++    front(P('6666666666111111'), [win(0, 4), win(2, 3)], { width: 11 }), // glass [[0,4],[2,3]], share 0
++    front(P('7777777777111111'), [win(0, 4), win(10, 11)], { width: 11 }), // glass [[0,4],[10,11]], share 0
++    front(P('1212121212121212'), [win(0, 8)], { width: 26, blocked: true }), // left out
++    front(P('3434343434343434'), [win(0, 4)], { width: 27 }), // no model: '?', share 0
++    front(P('7878787878787878'), [{ what: 'home-door', x: [0, 2], z: [0.9, 2.5] }], { width: 28 }), // no glass: share 1
++  ];
++  const g = ['1111111111111111', '2222222222111111', '4444444444111111', '5555555555111111', '6666666666111111', '7777777777111111', '8888888888888888', '9999999999999999', '7878787878787878'];
++  const models = new Map<string, string>([
++    ...g.map((p): [string, string] => [p, 'g-model']),
++    ['7777777777777777', 'a-model'], ['6666666666666666', 'm-model'], ['3333333333333330', 'm-model'],
++  ]);
++  const line = (n: number) => bay(155000, 463000, 155000, 463000 + n); // on the front line: span [0, n]
++  const bays = new Map([
++    ['4444444444111111', [bay(154998, 463010, 154998, 463011)]], // 2 m west of the line, span off the glass
++    ['7777777777777777', [line(4)]], // covers 4 of 8 m
++    ['6666666666666666', [line(2)]], // covers 2 of 8 m
++    ['3333333333333330', [line(4)]],
++    ['8888888888888888', [line(6)]], // 6 of 8 m = share 0.75
++    ['9999999999999999', [line(7)]], // 7 of 8 m = 0.875, a tie to even: share 0.88
++  ]);
++  const result = allFronts(reads, models, bays);
++  // sorted by share, then model, id, width, then the glass, bay and door lists
++  assert.deepEqual(result.rows.map(r => `${r.pand}:${r.bays.length}:${r.homeDoors.length}`), [
++    '3434343434343434:0:0', // share 0, model '?'
++    '1111111111111111:0:0', // share 0, glass [[0,4],[1,2]], no bays, no doors
++    '2222222222111111:0:1', // same glass and bays, one home-door
++    '4444444444111111:1:0', // same glass, one bay
++    '6666666666111111:0:0', // glass [[0,4],[2,3]]
++    '5555555555111111:0:0', // glass [[0,4],[3,4]]
++    '7777777777111111:0:0', // glass [[0,4],[10,11]] sorts after [[0,4],[3,4]] (10 > 3, not "10" < "3")
++    '6666666666666666:1:0', // share 0.25
++    '7777777777777777:1:0', // share 0.5, a-model before m-model
++    '3333333333333330:1:0', // share 0.5, m-model
++    '8888888888888888:1:0', // share 0.75
++    '9999999999999999:1:0', // share 0.88
++    '7878787878787878:0:1', // share 1
++  ]);
++  assert.equal(result.rows[0].model, '?');
++  assert.equal(result.totalGlassM, 74); // 5 * 6 + 8 * 5 + 4 + 0
++  assert.equal(result.totalCoveredM, 23); // 4 + 2 + 4 + 6 + 7
++  // share 0.75 and 0.88 are not under 75 %, so 10 of 13 fronts are listed
++  assert.deepEqual(listedFronts(result).map(r => r.pand), [
++    '3434343434343434', '1111111111111111', '2222222222111111', '4444444444111111', '6666666666111111',
++    '5555555555111111', '7777777777111111', '6666666666666666', '7777777777777777', '3333333333333330',
++  ]);
++  assert.equal(summaryLine(result), 'photo shop glass covered by live bays: 23 of 74 m (31%); fronts under 75 %: 10 of 13');
++  // --only narrows by a substring of the model name
++  assert.deepEqual(allFronts(reads, models, bays, 'g-model').rows.map(r => r.pand), [
++    '1111111111111111', '2222222222111111', '4444444444111111', '6666666666111111', '5555555555111111', '7777777777111111', '8888888888888888', '9999999999999999', '7878787878787878',
++  ]);
++  assert.deepEqual(allFronts(reads, models, bays, 'a-model').rows.map(r => r.pand), ['7777777777777777']);
++});
++
++test('summaryLine over one fully covered metre: the percentage divides by max(glass, 1)', () => {
++  const result: CoverageResult = {
++    rows: [{ pand: '1', model: 'm', id6: '000001', width: 1, share: 1, glassM: 1, coveredM: 1, glass: [[0, 1]], bays: [[0, 1]], homeDoors: [] }],
++    totalGlassM: 1, totalCoveredM: 1,
++  };
++  assert.equal(summaryLine(result), 'photo shop glass covered by live bays: 1 of 1 m (100%); fronts under 75 %: 0 of 1');
++});
++
++test('frontLine prints the row as the photo script does (float share and rounded bay ends keep their .0)', () => {
++  const row = frontCoverage(front('NL.IMBAG.Pand.0363100012137280', [
++    { what: 'window', x: [0, 4], z: [1.19, 4.66] },
++    { what: 'shop-door', x: [4, 7], z: [0.5, 2.8] },
++    { what: 'home-door', x: [9, 10], z: [0.9, 2.5] },
++  ]), 'm', [bay(155000, 463000, 155000, 463002), bay(155005, 463000, 155005, 463003)]);
++  assert.equal(frontLine(row), '0.71 m 137280 20 [[0, 4], [4, 7]] [[0.0, 2.0], [-0.0, 3.0]] [(\'home-door\', [9, 10])]');
++  const bare = frontCoverage(front('NL.IMBAG.Pand.0363100012137280', [{ what: 'home-door', x: [9, 10], z: [0.9, 2.5] }]), 'm', []);
++  assert.equal(frontLine(bare).split(' ')[0], '1'); // the no-glass front's Python row holds the int 1
++});
+diff --git a/src/canalRecall/retailBays/photoCoverage.ts b/src/canalRecall/retailBays/photoCoverage.ts
+new file mode 100644
+index 0000000000..c58aac207b
+--- /dev/null
++++ b/src/canalRecall/retailBays/photoCoverage.ts
+@@ -0,0 +1,228 @@
++// How much of the shop glass read off the street photos is covered by the shop bays the game draws: per front the
++// photo's glass spans (window / shop-door openings that start under 1.6 m) against the live bays projected onto the
++// front line, then the totals over all fronts. Pure functions; scripts/retail-bays/photo-coverage.ts feeds them.
++
++import type { LngLat, RetailBay } from './types.ts';
++
++export interface RdPoint { x: number; y: number }
++
++/** One opening read off a photo, metres along the front (`x`) and above the pavement (`z`). */
++export interface PhotoOpening { what: string; x: [number, number]; z: [number, number] }
++
++/** One front of a pand as the photo read it — the `--reads` file (a photo-task dump kept outside the repo) holds one record per front: the wall from `a` to `b` in RD metres, the width and the openings. */
++export interface NarrowFront {
++  pand: string;
++  a: RdPoint;
++  b: RdPoint;
++  width: number;
++  openings: PhotoOpening[];
++  blocked?: boolean;
++}
++
++/** The `--narrow` file from the same outside-the-repo dump: the pands and the model that owns each shop pand. */
++export interface NarrowModels { pands: Array<{ pand: string; model: string }> }
++
++/** A span of metres along a front. */
++export type Span = [number, number];
++
++// The photo script converts RD with the plain Schreutelkamp & Strang van Hees polynomials (last longitude term
++// 2.6e-4 * dx^5). rdCoordinates.ts cannot be reused here: its polynomials carry a different final term and subtract
++// the measured NSGI alignment constant, so it returns different degrees (about 2e-6 off at the origin) and the
++// projected spans would drift from the photo measurements.
++const RD_LAT_TERMS: ReadonlyArray<readonly [number, number, number]> = [
++  [0, 1, 3235.65389], [2, 0, -32.58297], [0, 2, -0.2475], [2, 1, -0.84978], [0, 3, -0.0665],
++  [2, 2, -0.01709], [1, 0, -0.00738], [4, 0, 0.0053], [2, 3, -3.9e-4], [4, 1, 3.3e-4], [1, 1, -1.2e-4],
++];
++const RD_LNG_TERMS: ReadonlyArray<readonly [number, number, number]> = [
++  [1, 0, 5260.52916], [1, 1, 105.94684], [1, 2, 2.45656], [3, 0, -0.81885], [1, 3, 0.05594],
++  [3, 1, -0.05607], [0, 1, 0.01199], [3, 2, -0.00256], [1, 4, 0.00128], [0, 2, 2.2e-4], [2, 0, -2.2e-4], [5, 0, 2.6e-4],
++];
++
++/** RD New metres to WGS84 degrees, as `[lng, lat]` — the same polynomial the photo script uses. */
++export function rdToWgs84(x: number, y: number): LngLat {
++  const dx = (x - 155000) * 1e-5, dy = (y - 463000) * 1e-5;
++  const lat = 52.15517440 + RD_LAT_TERMS.reduce((s, [p, q, c]) => s + c * dx ** p * dy ** q, 0) / 3600;
++  const lng = 5.38720621 + RD_LNG_TERMS.reduce((s, [p, q, c]) => s + c * dx ** p * dy ** q, 0) / 3600;
++  return [lng, lat];
++}
++
++/**
++ * Projects a WGS84 point on the front line `a` -> `b` (RD metres): metres along the front from `a`, and the
++ * distance from its line. The front's own length unit is 111320 m per degree, longitude scaled by cos(latitude of a).
++ */
++export function frontProjection(a: RdPoint, b: RdPoint): (p: LngLat) => [number, number] {
++  const [aLng, aLat] = rdToWgs84(a.x, a.y), [bLng, bLat] = rdToWgs84(b.x, b.y);
++  const kx = 111320 * Math.cos(aLat * (Math.PI / 180)), ky = 111320;
++  let ux = (bLng - aLng) * kx, uy = (bLat - aLat) * ky;
++  const len = Math.hypot(ux, uy);
++  ux /= len; uy /= len;
++  return (p) => {
++    const px = (p[0] - aLng) * kx, py = (p[1] - aLat) * ky;
++    return [px * ux + py * uy, Math.abs(-px * uy + py * ux)];
++  };
++}
++
++/** The overlap in metres of two lists of spans: each pair contributes its intersection, floored at 0. */
++export function spanOverlapM(spans: readonly Span[], by: readonly Span[]): number {
++  let total = 0;
++  for (const [x0, x1] of spans) for (const [y0, y1] of by) total += Math.max(0, Math.min(x1, y1) - Math.max(x0, y0));
++  return total;
++}
++
++/**
++ * Python's `round(x, 10^-shift)`: nearest multiple of 10^-shift on the exact binary value of x, ties to even
++ * (round2(0.125) = 0.12, round2(2.675) = 2.67, format0(2.5) = 2). The double is split into its exact
++ * mantissa * 2^e with BigInt arithmetic, so a tie is a real tie in the binary value, not in a decimal guess.
++ */
++function exactRoundShift(x: number, shift: number): number {
++  const buf = new DataView(new ArrayBuffer(8));
++  buf.setFloat64(0, x);
++  const bits = buf.getBigUint64(0);
++  const negative = (bits >> 63n) === 1n;
++  // The implicit bit is OR-ed in unconditionally: subnormals and zero have none, but their value is below 2^-1022,
++  // which rounds to 0 at every shift used here (0 and 2), so the plain formula stays exact for them too.
++  const mantissa = (bits & 0xfffffffffffffn) | 0x10000000000000n;
++  const e = Number((bits >> 52n) & 0x7ffn) - 1075;
++  let num = mantissa * 10n ** BigInt(shift), den = 1n;
++  if (e >= 0) num <<= BigInt(e); else den <<= BigInt(-e);
++  let q = num / den;
++  const twiceRemainder = (num % den) * 2n;
++  if (twiceRemainder > den || (twiceRemainder === den && (q & 1n) === 1n)) q += 1n;
++  const value = Number(q) / 10 ** shift;
++  return negative ? -value : value;
++}
++
++/** Python's `round(x, 2)`: nearest multiple of 0.01 on the exact binary value, ties to even (0.125 -> 0.12, 2.675 -> 2.67). */
++export function round2(x: number): number {
++  return exactRoundShift(x, 2);
++}
++
++/** Python's `f'{x:.0f}'`: round to an integer on the exact binary value, ties to even (2.5 -> '2', 3.5 -> '4', -0.4 -> '-0'). */
++export function format0(x: number): string {
++  const r = exactRoundShift(x, 0);
++  return Object.is(r, -0) ? '-0' : String(r);
++}
++
++/** Python's `f'{p:.0%}'`: `p * 100` formatted as `:.0f`, then a percent sign. */
++export function formatPercent0(p: number): string {
++  return `${format0(p * 100)}%`;
++}
++
++/** One front's result: the photo glass, the bays that count on it, and how much of the glass they cover. */
++export interface FrontCoverage {
++  /** The pand id without prefix (last 16 characters). */
++  pand: string;
++  model: string;
++  /** The last 6 characters of the pand id. */
++  id6: string;
++  width: number;
++  /** Covered metres divided by glass metres, rounded to 2; a front without glass counts as 1. */
++  share: number;
++  glassM: number;
++  coveredM: number;
++  glass: Span[];
++  bays: Span[];
++  homeDoors: Array<[string, Span]>;
++}
++
++/**
++ * One front against its model's live bays. Only window / shop-door openings that start under 1.6 m are shop glass;
++ * a bay counts when both its ends stand under 6 m from the front line, and is kept as its rounded span.
++ */
++export function frontCoverage(read: NarrowFront, model: string, bays: readonly Pick<RetailBay, 'a' | 'b'>[]): FrontCoverage {
++  const glass = read.openings.filter(o => (o.what === 'window' || o.what === 'shop-door') && o.z[0] < 1.6).map(o => o.x as Span);
++  const proj = frontProjection(read.a, read.b);
++  const baySpans: Span[] = [];
++  for (const b of bays) {
++    const [sa, da] = proj(b.a), [sb, db] = proj(b.b);
++    if (Math.max(da, db) < 6) {
++      const ra = round2(sa), rb = round2(sb);
++      baySpans.push([Math.min(ra, rb), Math.max(ra, rb)]);
++    }
++  }
++  const glassM = glass.reduce((s, [x0, x1]) => s + (x1 - x0), 0);
++  const coveredM = spanOverlapM(glass, baySpans);
++  return {
++    pand: read.pand.slice(-16), model, id6: read.pand.slice(-6), width: read.width,
++    share: glassM ? round2(coveredM / glassM) : 1,
++    glassM, coveredM, glass, bays: baySpans,
++    homeDoors: read.openings.filter(o => o.what === 'home-door').map(o => [o.what, o.x as Span] as [string, Span]),
++  };
++}
++
++/** All fronts with the totals: rows in the sorted order, total glass metres and total covered metres. */
++export interface CoverageResult {
++  rows: FrontCoverage[];
++  totalGlassM: number;
++  totalCoveredM: number;
++}
++
++// Python sorts the whole row: share, then model, id, width, then the span and door lists, each lexicographically.
++function compareAny(a: unknown, b: unknown): number {
++  if (Array.isArray(a) && Array.isArray(b)) {
++    const n = Math.min(a.length, b.length);
++    for (let i = 0; i < n; i++) { const c = compareAny(a[i], b[i]); if (c !== 0) return c; }
++    return a.length - b.length;
++  }
++  // rows only ever compare a number with a number and a string with a string, so < orders both kinds
++  return (a as string) < (b as string) ? -1 : (a as string) > (b as string) ? 1 : 0;
++}
++
++function compareRows(a: FrontCoverage, b: FrontCoverage): number {
++  return compareAny([a.share, a.model, a.id6, a.width, a.glass, a.bays, a.homeDoors], [b.share, b.model, b.id6, b.width, b.glass, b.bays, b.homeDoors]);
++}
++
++/**
++ * Every read front (blocked ones left out, `--only` narrows by model name) against the bays keyed by the last 16
++ * characters of the pand id; models come from the same key. Returns the sorted rows and the two totals.
++ */
++export function allFronts(
++  reads: readonly NarrowFront[],
++  models: ReadonlyMap<string, string>,
++  baysByPand: ReadonlyMap<string, readonly Pick<RetailBay, 'a' | 'b'>[]>,
++  only = '',
++): CoverageResult {
++  let totalGlassM = 0, totalCoveredM = 0;
++  const rows: FrontCoverage[] = [];
++  for (const r of reads) {
++    const pid = r.pand.slice(-16);
++    const model = models.get(pid) ?? '?';
++    if (only && !model.includes(only)) continue;
++    if (r.blocked) continue;
++    const row = frontCoverage(r, model, baysByPand.get(pid) ?? []);
++    totalGlassM += row.glassM;
++    totalCoveredM += row.coveredM;
++    rows.push(row);
++  }
++  rows.sort(compareRows);
++  return { rows, totalGlassM, totalCoveredM };
++}
++
++/** The fronts under 75 % coverage, in the sorted row order. */
++export function listedFronts(result: CoverageResult): FrontCoverage[] {
++  return result.rows.filter(r => r.share < 0.75);
++}
++
++/** A float the way Python's repr prints it: integral values keep a '.0' (2 -> '2.0'), negative zero '-0.0'. */
++function pyFloat(x: number): string {
++  return Object.is(x, -0) ? '-0.0' : Number.isInteger(x) ? `${x}.0` : String(x);
++}
++
++/** One listed front as the photo script prints its row: share model id width glass bays home-doors. The share and the
++ *  rounded bay ends print as floats ('0.0'), except the no-glass front whose Python row holds the int 1 (never listed). */
++export function frontLine(row: FrontCoverage): string {
++  const span = (s: Span, rounded: boolean) => `[${rounded ? pyFloat(s[0]) : s[0]}, ${rounded ? pyFloat(s[1]) : s[1]}]`;
++  const share = row.glassM === 0 ? '1' : pyFloat(row.share);
++  return [
++    share, row.model, row.id6, String(row.width),
++    `[${row.glass.map(s => span(s, false)).join(', ')}]`,
++    `[${row.bays.map(s => span(s, true)).join(', ')}]`,
++    `[${row.homeDoors.map(([w, s]) => `('${w}', ${span(s, false)})`).join(', ')}]`,
++  ].join(' ');
++}
++
++/** The closing totals line: covered of total glass metres, the percentage, and how many fronts fall under 75 %. */
++export function summaryLine(result: CoverageResult): string {
++  const under = listedFronts(result).length;
++  return `photo shop glass covered by live bays: ${format0(result.totalCoveredM)} of ${format0(result.totalGlassM)} m (${formatPercent0(result.totalCoveredM / Math.max(result.totalGlassM, 1))}); fronts under 75 %: ${under} of ${result.rows.length}`;
++}
