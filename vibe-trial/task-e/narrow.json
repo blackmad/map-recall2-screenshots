@@ -1,0 +1,4403 @@
+{
+"about": "Shop pands whose live-front bays cover <70% of the BAG street front with >1.6 m left (2026-12-25, live retail thread). Read: shop glass+door span and stair-door spans, metres from the left of the front as seen from the street.",
+"pands": [
+{
+"pand": "NL.IMBAG.Pand.0363100012080336",
+"model": "chunk-face-bilder-080336-090492",
+"frontM": 5.56,
+"bayM": 2.92
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012092394",
+"model": "chunk-face-bilder-080336-090492",
+"frontM": 5.43,
+"bayM": 3.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012081118",
+"model": "chunk-face-bilder-081118-155417",
+"frontM": 6.88,
+"bayM": 4.33
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157650",
+"model": "chunk-face-bilder-081118-155417",
+"frontM": 6.65,
+"bayM": 3.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156287",
+"model": "chunk-face-bilder-081118-155417",
+"frontM": 6.03,
+"bayM": 3.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155418",
+"model": "chunk-face-bilder-081118-155417",
+"frontM": 5.67,
+"bayM": 3.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155417",
+"model": "chunk-face-bilder-081118-155417",
+"frontM": 6.16,
+"bayM": 3.84
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153782",
+"model": "chunk-face-bilder-133467-159649",
+"frontM": 5.67,
+"bayM": 2.99
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159649",
+"model": "chunk-face-bilder-133467-159649",
+"frontM": 6.18,
+"bayM": 3.34
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153622",
+"model": "chunk-face-bilder-153622-156732",
+"frontM": 5.43,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161613",
+"model": "chunk-face-bilder-153622-156732",
+"frontM": 5.33,
+"bayM": 2.78
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152363",
+"model": "chunk-face-bilder-153622-156732",
+"frontM": 6.41,
+"bayM": 3.51
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157757",
+"model": "chunk-face-bilder-157757-164549",
+"frontM": 5.92,
+"bayM": 3.19
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164549",
+"model": "chunk-face-bilder-157757-164549",
+"frontM": 5.9,
+"bayM": 3.19
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161259",
+"model": "chunk-face-bilder-161259-236206",
+"frontM": 5.95,
+"bayM": 3.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161260",
+"model": "chunk-face-bilder-161259-236206",
+"frontM": 5.9,
+"bayM": 3.16
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157154",
+"model": "chunk-face-bilder-161259-236206",
+"frontM": 6.28,
+"bayM": 3.42
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160212",
+"model": "chunk-face-bilder-161259-236206",
+"frontM": 5.92,
+"bayM": 3.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236206",
+"model": "chunk-face-bilder-161259-236206",
+"frontM": 10.41,
+"bayM": 5.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161281",
+"model": "chunk-face-bilder-161281-157756",
+"frontM": 14.01,
+"bayM": 5.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164451",
+"model": "chunk-face-bilder-164451-156126",
+"frontM": 6.24,
+"bayM": 3.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165444",
+"model": "chunk-face-bilder-164451-156126",
+"frontM": 6.23,
+"bayM": 3.39
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012064444",
+"model": "chunk-face-bilder-164451-156126",
+"frontM": 6.23,
+"bayM": 1.53
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157866",
+"model": "chunk-face-bilder-164451-156126",
+"frontM": 6.23,
+"bayM": 3.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156126",
+"model": "chunk-face-bilder-164451-156126",
+"frontM": 6.05,
+"bayM": 3.28
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166801",
+"model": "chunk-face-bilder-166802-235892",
+"frontM": 6.95,
+"bayM": 4.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162444",
+"model": "chunk-face-bilder-233580-162444",
+"frontM": 5.92,
+"bayM": 3.13
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012233645",
+"model": "chunk-face-bilder-233645-236975",
+"frontM": 7.13,
+"bayM": 4.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236881",
+"model": "chunk-face-bilder-233645-236975",
+"frontM": 7.37,
+"bayM": 4.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236975",
+"model": "chunk-face-bilder-233645-236975",
+"frontM": 7.01,
+"bayM": 4.42
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159868",
+"model": "chunk-face-bilder-236022-167243",
+"frontM": 5.92,
+"bayM": 3.19
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236711",
+"model": "chunk-face-bilder-236022-167243",
+"frontM": 5.92,
+"bayM": 3.18
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162572",
+"model": "chunk-face-bilder-236022-167243",
+"frontM": 5.9,
+"bayM": 3.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237294",
+"model": "chunk-face-bilder-236022-167243",
+"frontM": 5.92,
+"bayM": 3.19
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167243",
+"model": "chunk-face-bilder-236022-167243",
+"frontM": 5.92,
+"bayM": 3.89
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164665",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 6.55,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163931",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.42,
+"bayM": 3.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166861",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 6,
+"bayM": 3.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164424",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.84,
+"bayM": 3.64
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164182",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 4.66,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166100",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.97,
+"bayM": 3.72
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155952",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.77,
+"bayM": 3.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166842",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.31,
+"bayM": 3.27
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162740",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.84,
+"bayM": 3.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164203",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.48,
+"bayM": 3.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166935",
+"model": "chunk-face-ceintuurbaan-105-153",
+"frontM": 5.86,
+"bayM": 3.63
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156313",
+"model": "chunk-face-ceintuurbaan-93-101",
+"frontM": 5.97,
+"bayM": 3.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163640",
+"model": "chunk-face-ceintuurbaan-93-101",
+"frontM": 5.64,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153066",
+"model": "chunk-face-clercq-236681",
+"frontM": 14,
+"bayM": 6.78
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178317",
+"model": "chunk-face-damrak-21-27",
+"frontM": 9.87,
+"bayM": 5.12
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178242",
+"model": "chunk-face-damrak-21-27",
+"frontM": 6.46,
+"bayM": 3.69
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178244",
+"model": "chunk-face-damrak-21-27",
+"frontM": 4.87,
+"bayM": 1.86
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012131504",
+"model": "chunk-face-evertsen-145-155",
+"frontM": 8.26,
+"bayM": 5.54
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012131498",
+"model": "chunk-face-evertsen-52-66",
+"frontM": 7.57,
+"bayM": 3.96
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012134746",
+"model": "chunk-face-evertsen-68-92",
+"frontM": 8.59,
+"bayM": 4.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012101228",
+"model": "chunk-face-evertsen-68-92",
+"frontM": 12.84,
+"bayM": 8.29
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012107849",
+"model": "chunk-face-evertsen-94-142",
+"frontM": 9,
+"bayM": 6.24
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167808",
+"model": "chunk-face-haarlemmerdijk-67-91",
+"frontM": 12.73,
+"bayM": 6.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163628",
+"model": "chunk-face-heije-115-119",
+"frontM": 14.01,
+"bayM": 9.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161873",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.89,
+"bayM": 3.28
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161535",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.92,
+"bayM": 3.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012099777",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.89,
+"bayM": 2.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012113896",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.89,
+"bayM": 2.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159595",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.92,
+"bayM": 2.99
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167116",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.89,
+"bayM": 2.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156137",
+"model": "chunk-face-heije-115-119",
+"frontM": 4.33,
+"bayM": 2.67
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153354",
+"model": "chunk-face-heije-123-131",
+"frontM": 6.54,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159620",
+"model": "chunk-face-heije-123-131",
+"frontM": 5.02,
+"bayM": 3.07
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166132",
+"model": "chunk-face-heije-123-131",
+"frontM": 4.89,
+"bayM": 3.12
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162958",
+"model": "chunk-face-heije-123-131",
+"frontM": 4.69,
+"bayM": 3.02
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156754",
+"model": "chunk-face-heije-123-131",
+"frontM": 5.36,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166256",
+"model": "chunk-face-heije-123-131",
+"frontM": 5,
+"bayM": 2.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166730",
+"model": "chunk-face-heije-123-131",
+"frontM": 4.3,
+"bayM": 2.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161014",
+"model": "chunk-face-heije-133-143",
+"frontM": 5.02,
+"bayM": 3.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161300",
+"model": "chunk-face-heije-133-143",
+"frontM": 5.02,
+"bayM": 3.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162048",
+"model": "chunk-face-heije-143-151",
+"frontM": 5.64,
+"bayM": 3.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160566",
+"model": "chunk-face-heije-143-151",
+"frontM": 4.92,
+"bayM": 2.99
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166333",
+"model": "chunk-face-heije-143-151",
+"frontM": 5.49,
+"bayM": 3.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159137",
+"model": "chunk-face-heije-153-155",
+"frontM": 5.02,
+"bayM": 3.03
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153827",
+"model": "chunk-face-heije-153-155",
+"frontM": 5.05,
+"bayM": 3.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162489",
+"model": "chunk-face-heije-40-56",
+"frontM": 4.07,
+"bayM": 1.96
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012154391",
+"model": "chunk-face-heije-76-94",
+"frontM": 31.97,
+"bayM": 19.19
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157641",
+"model": "chunk-face-heije-76-94",
+"frontM": 4.2,
+"bayM": 2.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012233558",
+"model": "chunk-face-heije-76-94",
+"frontM": 10.05,
+"bayM": 6.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237320",
+"model": "chunk-face-heije-94-106",
+"frontM": 4.17,
+"bayM": 2.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237175",
+"model": "chunk-face-heije-94-106",
+"frontM": 4.07,
+"bayM": 2.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236700",
+"model": "chunk-face-heije-94-106",
+"frontM": 8.45,
+"bayM": 4.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152677",
+"model": "chunk-face-heije-97-107",
+"frontM": 18.98,
+"bayM": 11.67
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166656",
+"model": "chunk-face-heije-97-107",
+"frontM": 12.42,
+"bayM": 8.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236097",
+"model": "chunk-face-hooft-80-112",
+"frontM": 6.51,
+"bayM": 4.34
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164089",
+"model": "chunk-face-hooft-80-112",
+"frontM": 6.74,
+"bayM": 3.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012112463",
+"model": "chunk-face-linnaeus-23-35",
+"frontM": 6.29,
+"bayM": 3.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012173530",
+"model": "chunk-face-marnix-124-138",
+"frontM": 13.27,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153750",
+"model": "chunk-face-middenweg-23-45",
+"frontM": 4.97,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159689",
+"model": "chunk-face-middenweg-23-45",
+"frontM": 4.92,
+"bayM": 3.03
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152998",
+"model": "chunk-face-middenweg-23-45",
+"frontM": 5.32,
+"bayM": 2.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162639",
+"model": "chunk-face-middenweg-23-45",
+"frontM": 6.27,
+"bayM": 3.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158535",
+"model": "chunk-face-middenweg-23-45",
+"frontM": 6.27,
+"bayM": 3.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012076072",
+"model": "chunk-face-middenweg-32-38",
+"frontM": 11.6,
+"bayM": 4.07
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236582",
+"model": "chunk-face-middenweg-32-38",
+"frontM": 6.47,
+"bayM": 4.07
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165263",
+"model": "chunk-face-middenweg-32-38",
+"frontM": 6.39,
+"bayM": 3.99
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165971",
+"model": "chunk-face-middenweg-32-38",
+"frontM": 6.34,
+"bayM": 3.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168057",
+"model": "chunk-face-rokin-118-122",
+"frontM": 7.21,
+"bayM": 3.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168058",
+"model": "chunk-face-rokin-118-122",
+"frontM": 4.74,
+"bayM": 1.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168059",
+"model": "chunk-face-rokin-118-122",
+"frontM": 5.59,
+"bayM": 3.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012253931",
+"model": "chunk-face-rokin-22-28",
+"frontM": 6.03,
+"bayM": 3.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175351",
+"model": "chunk-face-rokin-22-28",
+"frontM": 4.68,
+"bayM": 2.38
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158893",
+"model": "chunk-face-schuyt-18-34",
+"frontM": 5.8,
+"bayM": 3.58
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161671",
+"model": "chunk-face-swinden-383-581-r1",
+"frontM": 5.21,
+"bayM": 3.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178849",
+"model": "chunk-face-utrechtse-4-18",
+"frontM": 4.8,
+"bayM": 2.51
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178844",
+"model": "chunk-face-utrechtse-4-18",
+"frontM": 4.8,
+"bayM": 2.49
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178704",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 4.21,
+"bayM": 2.44
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178707",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 3.89,
+"bayM": 1.84
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169207",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 4.44,
+"bayM": 2.21
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178875",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 21.01,
+"bayM": 14.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178876",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 5.02,
+"bayM": 3.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178874",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 5.25,
+"bayM": 3.23
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178865",
+"model": "chunk-face-utrechtse-48-76",
+"frontM": 5.73,
+"bayM": 3.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179387",
+"model": "chunk-face-vijzel-39-59",
+"frontM": 4.35,
+"bayM": 2.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168180",
+"model": "chunk-face-vijzel-39-59",
+"frontM": 6.24,
+"bayM": 3.94
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012080943",
+"model": "ordinary-0363100012080943",
+"frontM": 60.36,
+"bayM": 8.39
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012240261",
+"model": "ordinary-0363100012240261",
+"frontM": 115.87,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012250971",
+"model": "ordinary-0363100012250971",
+"frontM": 21.76,
+"bayM": 11.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012238346",
+"model": "ordinary-0363100012238346",
+"frontM": 16.58,
+"bayM": 9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170932",
+"model": "ordinary-0363100012170932",
+"frontM": 4.66,
+"bayM": 2.47
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170933",
+"model": "ordinary-0363100012170933",
+"frontM": 4.05,
+"bayM": 2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170935",
+"model": "ordinary-0363100012170935",
+"frontM": 5.26,
+"bayM": 3.32
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171324",
+"model": "ordinary-0363100012171324",
+"frontM": 6.14,
+"bayM": 3.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171491",
+"model": "ordinary-0363100012171491",
+"frontM": 5.48,
+"bayM": 3.44
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171641",
+"model": "ordinary-0363100012171641",
+"frontM": 4.21,
+"bayM": 2.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171644",
+"model": "ordinary-0363100012171644",
+"frontM": 4.5,
+"bayM": 2.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171645",
+"model": "ordinary-0363100012171645",
+"frontM": 6.11,
+"bayM": 3.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171702",
+"model": "ordinary-0363100012171702",
+"frontM": 5.74,
+"bayM": 3.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171705",
+"model": "ordinary-0363100012171705",
+"frontM": 3.65,
+"bayM": 1.79
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171710",
+"model": "ordinary-0363100012171710",
+"frontM": 4.14,
+"bayM": 1.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171761",
+"model": "ordinary-0363100012171761",
+"frontM": 5.33,
+"bayM": 3.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171851",
+"model": "ordinary-0363100012171851",
+"frontM": 5.82,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172000",
+"model": "ordinary-0363100012172000",
+"frontM": 4.45,
+"bayM": 2.68
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172012",
+"model": "ordinary-0363100012172012",
+"frontM": 4.95,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177877",
+"model": "ordinary-0363100012177877",
+"frontM": 4.12,
+"bayM": 2.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177909",
+"model": "ordinary-0363100012177909",
+"frontM": 4.92,
+"bayM": 3.14
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177932",
+"model": "ordinary-0363100012177932",
+"frontM": 4.79,
+"bayM": 2.89
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177933",
+"model": "ordinary-0363100012177933",
+"frontM": 4.68,
+"bayM": 2.89
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177934",
+"model": "ordinary-0363100012177934",
+"frontM": 4.58,
+"bayM": 2.84
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177978",
+"model": "ordinary-0363100012177978",
+"frontM": 4.79,
+"bayM": 2.92
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177979",
+"model": "ordinary-0363100012177979",
+"frontM": 4.45,
+"bayM": 2.68
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178198",
+"model": "ordinary-0363100012178198",
+"frontM": 4.79,
+"bayM": 2.83
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178199",
+"model": "ordinary-0363100012178199",
+"frontM": 6.74,
+"bayM": 4.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178200",
+"model": "ordinary-0363100012178200",
+"frontM": 3.32,
+"bayM": 1.51
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178295",
+"model": "ordinary-0363100012178295",
+"frontM": 4.75,
+"bayM": 2.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178305",
+"model": "ordinary-0363100012178305",
+"frontM": 5.57,
+"bayM": 3.44
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178393",
+"model": "ordinary-0363100012178393",
+"frontM": 3.71,
+"bayM": 1.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182302",
+"model": "ordinary-0363100012182302",
+"frontM": 5.87,
+"bayM": 3.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182304",
+"model": "ordinary-0363100012182304",
+"frontM": 4.28,
+"bayM": 2.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182308",
+"model": "ordinary-0363100012182308",
+"frontM": 4.73,
+"bayM": 2.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182378",
+"model": "ordinary-0363100012182378",
+"frontM": 4.66,
+"bayM": 2.35
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182379",
+"model": "ordinary-0363100012182379",
+"frontM": 4.32,
+"bayM": 2.61
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182400",
+"model": "ordinary-0363100012182400",
+"frontM": 4.01,
+"bayM": 2.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182403",
+"model": "ordinary-0363100012182403",
+"frontM": 4.62,
+"bayM": 2.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182545",
+"model": "ordinary-0363100012182545",
+"frontM": 5.22,
+"bayM": 2.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182549",
+"model": "ordinary-0363100012182549",
+"frontM": 4.55,
+"bayM": 2.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182582",
+"model": "ordinary-0363100012182582",
+"frontM": 4.59,
+"bayM": 2.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182710",
+"model": "ordinary-0363100012182710",
+"frontM": 5.48,
+"bayM": 3.34
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182712",
+"model": "ordinary-0363100012182712",
+"frontM": 4.95,
+"bayM": 3.03
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182778",
+"model": "ordinary-0363100012182778",
+"frontM": 5.77,
+"bayM": 3.52
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182848",
+"model": "ordinary-0363100012182848",
+"frontM": 4.22,
+"bayM": 2.13
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182850",
+"model": "ordinary-0363100012182850",
+"frontM": 6.73,
+"bayM": 4.52
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182852",
+"model": "ordinary-0363100012182852",
+"frontM": 7.62,
+"bayM": 3.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182854",
+"model": "ordinary-0363100012182854",
+"frontM": 5.49,
+"bayM": 3.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182855",
+"model": "ordinary-0363100012182855",
+"frontM": 4.02,
+"bayM": 1.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182856",
+"model": "ordinary-0363100012182856",
+"frontM": 5.78,
+"bayM": 3.68
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182858",
+"model": "ordinary-0363100012182858",
+"frontM": 6.5,
+"bayM": 4.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012571534",
+"model": "ordinary-0363100012571534",
+"frontM": 5.12,
+"bayM": 3.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012145730",
+"model": "ordinary-0363100012145730",
+"frontM": 47.17,
+"bayM": 24.87
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012253645",
+"model": "ordinary-0363100012253645",
+"frontM": 24.16,
+"bayM": 9.17
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165490",
+"model": "ordinary-0363100012165490",
+"frontM": 86.25,
+"bayM": 4.49
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158456",
+"model": "adr-111-125",
+"frontM": 8.38,
+"bayM": 4.29
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158914",
+"model": "adr-111-125",
+"frontM": 8.28,
+"bayM": 2.03
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165302",
+"model": "adr-127-137",
+"frontM": 8.62,
+"bayM": 4.33
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153515",
+"model": "adr-127-137",
+"frontM": 8.83,
+"bayM": 5.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167095",
+"model": "adr-127-137",
+"frontM": 8.49,
+"bayM": 4.58
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157432",
+"model": "adr-127-137",
+"frontM": 8.49,
+"bayM": 5.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159145",
+"model": "adr-139-149",
+"frontM": 8.51,
+"bayM": 2.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158783",
+"model": "adr-139-149",
+"frontM": 8.49,
+"bayM": 3.63
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159539",
+"model": "adr-151-161",
+"frontM": 11.78,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161730",
+"model": "adr-154-160",
+"frontM": 8.15,
+"bayM": 3.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165147",
+"model": "adr-167-177",
+"frontM": 8.26,
+"bayM": 4.99
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156738",
+"model": "adr-167-177",
+"frontM": 8.28,
+"bayM": 4.44
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157330",
+"model": "adr-179-189",
+"frontM": 8.28,
+"bayM": 4.59
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161773",
+"model": "adr-179-189",
+"frontM": 8.28,
+"bayM": 4.89
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012125845",
+"model": "adr-179-189",
+"frontM": 8.26,
+"bayM": 4.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165577",
+"model": "adr-179-189",
+"frontM": 8.28,
+"bayM": 5.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157761",
+"model": "adr-179-189",
+"frontM": 8.26,
+"bayM": 4.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165993",
+"model": "adr-179-189",
+"frontM": 8.28,
+"bayM": 4.54
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163283",
+"model": "adr-221-227",
+"frontM": 9.08,
+"bayM": 2.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162223",
+"model": "adr-251-261",
+"frontM": 6.52,
+"bayM": 2.73
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166593",
+"model": "adr-262-268",
+"frontM": 7.2,
+"bayM": 3.15
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162244",
+"model": "adr-275-281",
+"frontM": 5.87,
+"bayM": 2.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012119810",
+"model": "adr-29-43",
+"frontM": 5.98,
+"bayM": 4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162275",
+"model": "adr-29-43",
+"frontM": 5.98,
+"bayM": 3.03
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160600",
+"model": "adr-29-43",
+"frontM": 6.01,
+"bayM": 2.53
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012095572",
+"model": "adr-29-43",
+"frontM": 6.05,
+"bayM": 2.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158880",
+"model": "adr-385-389",
+"frontM": 8.05,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161574",
+"model": "adr-45-55",
+"frontM": 8.13,
+"bayM": 4.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159937",
+"model": "adr-45-55",
+"frontM": 8.13,
+"bayM": 4.23
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153612",
+"model": "adr-57-63",
+"frontM": 8.29,
+"bayM": 4.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157991",
+"model": "adr-57-63",
+"frontM": 8.19,
+"bayM": 4.34
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157109",
+"model": "adr-57-63",
+"frontM": 8.74,
+"bayM": 6.02
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164435",
+"model": "adr-57-63",
+"frontM": 8.26,
+"bayM": 4.39
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160579",
+"model": "adr-65-71",
+"frontM": 8.19,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160841",
+"model": "adr-65-71",
+"frontM": 8.29,
+"bayM": 4.26
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156455",
+"model": "adr-74-82",
+"frontM": 8,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153250",
+"model": "adr-85-91",
+"frontM": 6.11,
+"bayM": 4.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157646",
+"model": "adr-85-91",
+"frontM": 4.87,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163410",
+"model": "adr-85-91",
+"frontM": 6.01,
+"bayM": 3.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160851",
+"model": "adr-98-116",
+"frontM": 6.46,
+"bayM": 3.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158688",
+"model": "adr-99-109",
+"frontM": 8.38,
+"bayM": 4.63
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165566",
+"model": "adr-99-109",
+"frontM": 8.26,
+"bayM": 4.78
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153020",
+"model": "adr-99-109",
+"frontM": 16.2,
+"bayM": 9.17
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182167",
+"model": "amstel-127-135",
+"frontM": 22.92,
+"bayM": 15.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012151953",
+"model": "bee-105-119",
+"frontM": 23.93,
+"bayM": 10.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012065001",
+"model": "bee-105-119",
+"frontM": 14.43,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012097214",
+"model": "bee-11-13",
+"frontM": 11.51,
+"bayM": 6.53
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012140839",
+"model": "bee-110-106",
+"frontM": 22.01,
+"bayM": 12.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012130614",
+"model": "bee-23-27",
+"frontM": 11.21,
+"bayM": 6.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012078513",
+"model": "bee-3-9",
+"frontM": 11.85,
+"bayM": 7.23
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012103663",
+"model": "bee-81-91",
+"frontM": 19.32,
+"bayM": 9.72
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012070836",
+"model": "bee-81-91",
+"frontM": 23.82,
+"bayM": 9.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012136589",
+"model": "bee-81-91",
+"frontM": 23.82,
+"bayM": 4.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012085412",
+"model": "bee-93-103",
+"frontM": 23.71,
+"bayM": 9.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012115027",
+"model": "bee-96-86",
+"frontM": 11.29,
+"bayM": 3.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012149431",
+"model": "berlage-nachtegaalstraat",
+"frontM": 15.37,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012233514",
+"model": "bilderdijkstraat-91",
+"frontM": 32.91,
+"bayM": 12.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171765",
+"model": "binnen-bantammerstraat-3-27",
+"frontM": 5.69,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171763",
+"model": "binnen-bantammerstraat-3-27",
+"frontM": 5.58,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171755",
+"model": "binnen-bantammerstraat-3-27",
+"frontM": 5.81,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012183108",
+"model": "binnen-bantammerstraat-3-27",
+"frontM": 5.63,
+"bayM": 2.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161978",
+"model": "bol-13-19",
+"frontM": 5.93,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236388",
+"model": "bol-13-19",
+"frontM": 13.66,
+"bayM": 6.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236110",
+"model": "bol-13-19",
+"frontM": 6.82,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165185",
+"model": "bol-132-134",
+"frontM": 9.83,
+"bayM": 5.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153323",
+"model": "bol-140-142",
+"frontM": 5.06,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159231",
+"model": "bol-16-18",
+"frontM": 6.82,
+"bayM": 4.51
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156424",
+"model": "bol-16-18",
+"frontM": 7.72,
+"bayM": 4.51
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165567",
+"model": "bol-166-168",
+"frontM": 9.47,
+"bayM": 5.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166420",
+"model": "bol-2-8",
+"frontM": 5.93,
+"bayM": 3.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163371",
+"model": "bol-2-8",
+"frontM": 7.27,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152738",
+"model": "bol-23-29",
+"frontM": 5.92,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012154150",
+"model": "bol-23-29",
+"frontM": 5.48,
+"bayM": 3.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012140727",
+"model": "bol-28-38",
+"frontM": 16.72,
+"bayM": 9.24
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165314",
+"model": "bol-28-38",
+"frontM": 5.92,
+"bayM": 4.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237023",
+"model": "bol-46-48",
+"frontM": 5.93,
+"bayM": 4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155925",
+"model": "bol-58-60",
+"frontM": 11.52,
+"bayM": 4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155856",
+"model": "bol-7-9",
+"frontM": 6.15,
+"bayM": 4.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236688",
+"model": "bol-7-9",
+"frontM": 6.26,
+"bayM": 4.26
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012095582",
+"model": "bos-en-lommerplein-1",
+"frontM": 17.6,
+"bayM": 6.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012078174",
+"model": "bos-en-lommerweg-357",
+"frontM": 105.36,
+"bayM": 50.87
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165505",
+"model": "clercq-1-15",
+"frontM": 12.15,
+"bayM": 7.26
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162190",
+"model": "clercq-1-15",
+"frontM": 5.77,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164219",
+"model": "clercq-1-15",
+"frontM": 5.86,
+"bayM": 2.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012087264",
+"model": "clercq-110-122",
+"frontM": 7.36,
+"bayM": 4.28
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012081422",
+"model": "clercq-111-129",
+"frontM": 7.37,
+"bayM": 4.72
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012083175",
+"model": "clercq-111-129",
+"frontM": 6.33,
+"bayM": 3.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012104333",
+"model": "clercq-111-129",
+"frontM": 8.08,
+"bayM": 4.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012100310",
+"model": "clercq-111-129",
+"frontM": 6.27,
+"bayM": 3.27
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152830",
+"model": "clercq-17-27",
+"frontM": 9.7,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166189",
+"model": "clercq-17-27",
+"frontM": 6.02,
+"bayM": 2.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157746",
+"model": "clercq-17-27",
+"frontM": 6.15,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012571959",
+"model": "clercq-17-27",
+"frontM": 6.02,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158909",
+"model": "clercq-17-27",
+"frontM": 5.99,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153203",
+"model": "clercq-24-40",
+"frontM": 8.04,
+"bayM": 5.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012081167",
+"model": "clercq-24-40",
+"frontM": 16.36,
+"bayM": 5.66
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166409",
+"model": "clercq-24-40",
+"frontM": 5.96,
+"bayM": 3.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156157",
+"model": "clercq-24-40",
+"frontM": 5.96,
+"bayM": 3.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156077",
+"model": "clercq-24-40",
+"frontM": 5.99,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156993",
+"model": "clercq-24-40",
+"frontM": 5.96,
+"bayM": 3.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162674",
+"model": "clercq-24-40",
+"frontM": 5.92,
+"bayM": 3.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156758",
+"model": "clercq-24-40",
+"frontM": 6.09,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155538",
+"model": "clercq-24-40",
+"frontM": 6.02,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166375",
+"model": "clercq-24-40",
+"frontM": 6.02,
+"bayM": 2.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166685",
+"model": "clercq-29-41",
+"frontM": 7.34,
+"bayM": 5.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237291",
+"model": "clercq-29-41",
+"frontM": 6.22,
+"bayM": 4.26
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236836",
+"model": "clercq-29-41",
+"frontM": 5.73,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236194",
+"model": "clercq-29-41",
+"frontM": 6.32,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159268",
+"model": "clercq-42-50",
+"frontM": 16.36,
+"bayM": 9.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237236",
+"model": "clercq-42-50",
+"frontM": 20.23,
+"bayM": 4.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153283",
+"model": "clercq-42-50",
+"frontM": 6.51,
+"bayM": 4.35
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165919",
+"model": "clercq-42-50",
+"frontM": 6.51,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152349",
+"model": "clercq-43-51",
+"frontM": 5.73,
+"bayM": 3.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161830",
+"model": "clercq-43-51",
+"frontM": 5.73,
+"bayM": 3.34
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012068916",
+"model": "clercq-52-66",
+"frontM": 7.88,
+"bayM": 4.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237383",
+"model": "clercq-52-66",
+"frontM": 7.94,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012088573",
+"model": "clercq-52-66",
+"frontM": 6.02,
+"bayM": 3.42
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012109388",
+"model": "clercq-59-77",
+"frontM": 4.43,
+"bayM": 2.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236432",
+"model": "clercq-59-77",
+"frontM": 6.02,
+"bayM": 4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236003",
+"model": "clercq-59-77",
+"frontM": 6.02,
+"bayM": 3.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012103503",
+"model": "clercq-59-77",
+"frontM": 5.99,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236121",
+"model": "clercq-59-77",
+"frontM": 6.02,
+"bayM": 3.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012109420",
+"model": "clercq-59-77",
+"frontM": 5.92,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236418",
+"model": "clercq-59-77",
+"frontM": 5.92,
+"bayM": 3.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236266",
+"model": "clercq-59-77",
+"frontM": 6.15,
+"bayM": 3.32
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012132271",
+"model": "clercq-68-82",
+"frontM": 11.64,
+"bayM": 3.95
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012076749",
+"model": "clercq-68-82",
+"frontM": 5.92,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012077995",
+"model": "clercq-68-82",
+"frontM": 5.99,
+"bayM": 3.02
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012096164",
+"model": "clercq-68-82",
+"frontM": 6.09,
+"bayM": 2.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012086076",
+"model": "clercq-79-93",
+"frontM": 20.37,
+"bayM": 4.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012114631",
+"model": "clercq-79-93",
+"frontM": 5.92,
+"bayM": 3.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012083793",
+"model": "clercq-79-93",
+"frontM": 5.86,
+"bayM": 3.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012141698",
+"model": "clercq-79-93",
+"frontM": 5.73,
+"bayM": 3.15
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012124211",
+"model": "clercq-79-93",
+"frontM": 6.12,
+"bayM": 4.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012148915",
+"model": "clercq-79-93",
+"frontM": 5.86,
+"bayM": 3.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012138402",
+"model": "clercq-79-93",
+"frontM": 5.96,
+"bayM": 3.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012107399",
+"model": "clercq-84-94",
+"frontM": 12.31,
+"bayM": 7.61
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012113152",
+"model": "clercq-84-94",
+"frontM": 14.73,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012107485",
+"model": "clercq-84-94",
+"frontM": 8.08,
+"bayM": 4.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012066507",
+"model": "clercq-84-94",
+"frontM": 8.04,
+"bayM": 5.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012088920",
+"model": "clercq-95-109",
+"frontM": 23.13,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012118921",
+"model": "clercq-95-109",
+"frontM": 6.02,
+"bayM": 2.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012063125",
+"model": "clercq-95-109",
+"frontM": 6.02,
+"bayM": 3.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012133005",
+"model": "clercq-95-109",
+"frontM": 6.09,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012134676",
+"model": "clercq-95-109",
+"frontM": 4.72,
+"bayM": 2.07
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012088314",
+"model": "clercq-95-109",
+"frontM": 5.92,
+"bayM": 2.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012125629",
+"model": "clercq-95-109",
+"frontM": 5.92,
+"bayM": 2.57
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012085453",
+"model": "clercq-96-108",
+"frontM": 13.21,
+"bayM": 3.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237249",
+"model": "clercq-96-108",
+"frontM": 14.39,
+"bayM": 8.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012147482",
+"model": "clercq-96-108",
+"frontM": 6.51,
+"bayM": 4.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012085495",
+"model": "clercq-96-108",
+"frontM": 6.51,
+"bayM": 3.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156172",
+"model": "dac-67-81",
+"frontM": 14.84,
+"bayM": 3.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166397",
+"model": "dac-91-95",
+"frontM": 17.59,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180386",
+"model": "damstraat-1-7",
+"frontM": 11.68,
+"bayM": 7.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179141",
+"model": "damstraat-1-7",
+"frontM": 11.26,
+"bayM": 6.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167912",
+"model": "damstraat-1-7",
+"frontM": 14.68,
+"bayM": 9.61
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179177",
+"model": "damstraat-2-16",
+"frontM": 3.84,
+"bayM": 2.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179179",
+"model": "damstraat-2-16",
+"frontM": 3.85,
+"bayM": 2.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179180",
+"model": "damstraat-2-16",
+"frontM": 3.84,
+"bayM": 2.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179176",
+"model": "damstraat-2-16",
+"frontM": 9.36,
+"bayM": 6.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179178",
+"model": "damstraat-2-16",
+"frontM": 4.3,
+"bayM": 2.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167911",
+"model": "damstraat-2-16",
+"frontM": 5.75,
+"bayM": 3.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180315",
+"model": "damstraat-22-34",
+"frontM": 5.06,
+"bayM": 3.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167915",
+"model": "damstraat-22-34",
+"frontM": 13.25,
+"bayM": 7.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180035",
+"model": "damstraat-22-34",
+"frontM": 4.99,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180221",
+"model": "damstraat-22-34",
+"frontM": 4.95,
+"bayM": 1.95
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180213",
+"model": "damstraat-36-44",
+"frontM": 3.78,
+"bayM": 2.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012124847",
+"model": "draaierweg-9",
+"frontM": 38.89,
+"bayM": 10.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012086372",
+"model": "epen-havikslaan",
+"frontM": 15.27,
+"bayM": 2.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012184743",
+"model": "funenpark-427",
+"frontM": 239.12,
+"bayM": 14.02
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182361",
+"model": "geldersekade-3-55",
+"frontM": 4.98,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182264",
+"model": "geldersekade-3-55",
+"frontM": 5.84,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182259",
+"model": "geldersekade-3-55",
+"frontM": 4.21,
+"bayM": 1.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182260",
+"model": "geldersekade-3-55",
+"frontM": 4.19,
+"bayM": 1.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176696",
+"model": "haarlemmerdijk-104-118",
+"frontM": 13.63,
+"bayM": 8.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176655",
+"model": "haarlemmerdijk-104-118",
+"frontM": 10.03,
+"bayM": 5.13
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176698",
+"model": "haarlemmerdijk-104-118",
+"frontM": 4.19,
+"bayM": 2.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176577",
+"model": "haarlemmerdijk-104-118",
+"frontM": 4.31,
+"bayM": 1.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176570",
+"model": "haarlemmerdijk-104-118",
+"frontM": 3.91,
+"bayM": 1.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176701",
+"model": "haarlemmerdijk-115-121",
+"frontM": 4.69,
+"bayM": 2.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165074",
+"model": "haarlemmerdijk-115-121",
+"frontM": 3.76,
+"bayM": 1.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165102",
+"model": "haarlemmerdijk-115-121",
+"frontM": 4.66,
+"bayM": 1.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176569",
+"model": "haarlemmerdijk-120-122",
+"frontM": 4.04,
+"bayM": 2.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176572",
+"model": "haarlemmerdijk-124-128",
+"frontM": 3.83,
+"bayM": 1.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176574",
+"model": "haarlemmerdijk-124-128",
+"frontM": 6.29,
+"bayM": 2.24
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171346",
+"model": "haarlemmerdijk-125-131",
+"frontM": 4.39,
+"bayM": 1.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012173479",
+"model": "haarlemmerdijk-125-131",
+"frontM": 5.34,
+"bayM": 2.18
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171347",
+"model": "haarlemmerdijk-125-131",
+"frontM": 4.96,
+"bayM": 3.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012173469",
+"model": "haarlemmerdijk-125-131",
+"frontM": 3.38,
+"bayM": 1.72
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167796",
+"model": "haarlemmerdijk-13-19",
+"frontM": 17.19,
+"bayM": 9.47
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176633",
+"model": "haarlemmerdijk-132-134",
+"frontM": 8.7,
+"bayM": 4.17
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012173482",
+"model": "haarlemmerdijk-135",
+"frontM": 6.17,
+"bayM": 2.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171359",
+"model": "haarlemmerdijk-136-142",
+"frontM": 4.26,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176636",
+"model": "haarlemmerdijk-136-142",
+"frontM": 4.49,
+"bayM": 1.52
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171357",
+"model": "haarlemmerdijk-136-142",
+"frontM": 4.09,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176637",
+"model": "haarlemmerdijk-136-142",
+"frontM": 4.26,
+"bayM": 1.68
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171351",
+"model": "haarlemmerdijk-144-150",
+"frontM": 7.62,
+"bayM": 2.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169540",
+"model": "haarlemmerdijk-145",
+"frontM": 5.74,
+"bayM": 2.72
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171352",
+"model": "haarlemmerdijk-147-155",
+"frontM": 5.66,
+"bayM": 2.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171353",
+"model": "haarlemmerdijk-147-155",
+"frontM": 5.74,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012173015",
+"model": "haarlemmerdijk-147-155",
+"frontM": 11.1,
+"bayM": 4.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171354",
+"model": "haarlemmerdijk-152-162",
+"frontM": 8.09,
+"bayM": 3.35
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172945",
+"model": "haarlemmerdijk-152-162",
+"frontM": 4.44,
+"bayM": 2.02
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172946",
+"model": "haarlemmerdijk-152-162",
+"frontM": 3.96,
+"bayM": 1.84
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172948",
+"model": "haarlemmerdijk-163-175",
+"frontM": 9.78,
+"bayM": 5.49
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172949",
+"model": "haarlemmerdijk-163-175",
+"frontM": 3.83,
+"bayM": 2.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172660",
+"model": "haarlemmerdijk-164-168",
+"frontM": 27.93,
+"bayM": 13.16
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172847",
+"model": "haarlemmerdijk-172-180",
+"frontM": 4.26,
+"bayM": 1.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172754",
+"model": "haarlemmerdijk-172-180",
+"frontM": 4.14,
+"bayM": 2.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012173014",
+"model": "haarlemmerdijk-172-180",
+"frontM": 5.56,
+"bayM": 2.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172845",
+"model": "haarlemmerdijk-172-180",
+"frontM": 3.96,
+"bayM": 1.96
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172848",
+"model": "haarlemmerdijk-172-180",
+"frontM": 3.83,
+"bayM": 1.64
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167817",
+"model": "haarlemmerdijk-18",
+"frontM": 3.86,
+"bayM": 1.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172841",
+"model": "haarlemmerdijk-186-188",
+"frontM": 4.09,
+"bayM": 2.18
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172757",
+"model": "haarlemmerdijk-186-188",
+"frontM": 3.91,
+"bayM": 1.58
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167795",
+"model": "haarlemmerdijk-21-29",
+"frontM": 3.8,
+"bayM": 2.04
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177503",
+"model": "haarlemmerdijk-21-29",
+"frontM": 3.83,
+"bayM": 1.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177504",
+"model": "haarlemmerdijk-21-29",
+"frontM": 5.84,
+"bayM": 2.27
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177501",
+"model": "haarlemmerdijk-21-29",
+"frontM": 5.51,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167821",
+"model": "haarlemmerdijk-22-30",
+"frontM": 7.69,
+"bayM": 3.24
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167819",
+"model": "haarlemmerdijk-22-30",
+"frontM": 7.69,
+"bayM": 3.82
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167820",
+"model": "haarlemmerdijk-22-30",
+"frontM": 3.78,
+"bayM": 1.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167801",
+"model": "haarlemmerdijk-32-36",
+"frontM": 15.19,
+"bayM": 10.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012253818",
+"model": "haarlemmerdijk-35-39",
+"frontM": 4.16,
+"bayM": 1.87
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167804",
+"model": "haarlemmerdijk-35-39",
+"frontM": 4.06,
+"bayM": 2.42
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167805",
+"model": "haarlemmerdijk-35-39",
+"frontM": 4.09,
+"bayM": 1.82
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176279",
+"model": "haarlemmerdijk-40-48",
+"frontM": 5.19,
+"bayM": 2.95
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177674",
+"model": "haarlemmerdijk-40-48",
+"frontM": 5.32,
+"bayM": 3.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176278",
+"model": "haarlemmerdijk-40-48",
+"frontM": 5.61,
+"bayM": 3.15
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177657",
+"model": "haarlemmerdijk-40-48",
+"frontM": 7.62,
+"bayM": 3.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176277",
+"model": "haarlemmerdijk-43",
+"frontM": 4.01,
+"bayM": 2.18
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177583",
+"model": "haarlemmerdijk-49-53",
+"frontM": 12.88,
+"bayM": 4.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177585",
+"model": "haarlemmerdijk-52-58",
+"frontM": 9.52,
+"bayM": 6.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177584",
+"model": "haarlemmerdijk-52-58",
+"frontM": 5.56,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177590",
+"model": "haarlemmerdijk-52-58",
+"frontM": 5.82,
+"bayM": 3.35
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177669",
+"model": "haarlemmerdijk-55-61",
+"frontM": 5.09,
+"bayM": 3.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177588",
+"model": "haarlemmerdijk-55-61",
+"frontM": 5.14,
+"bayM": 3.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177587",
+"model": "haarlemmerdijk-55-61",
+"frontM": 5.61,
+"bayM": 2.98
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176172",
+"model": "haarlemmerdijk-6-14",
+"frontM": 4.26,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176104",
+"model": "haarlemmerdijk-6-14",
+"frontM": 3.99,
+"bayM": 2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176101",
+"model": "haarlemmerdijk-6-14",
+"frontM": 4.44,
+"bayM": 1.82
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176283",
+"model": "haarlemmerdijk-63-65",
+"frontM": 6.89,
+"bayM": 4.79
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177675",
+"model": "haarlemmerdijk-64-78",
+"frontM": 4.39,
+"bayM": 2.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177586",
+"model": "haarlemmerdijk-64-78",
+"frontM": 7.09,
+"bayM": 4.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177671",
+"model": "haarlemmerdijk-64-78",
+"frontM": 4.44,
+"bayM": 2.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167807",
+"model": "haarlemmerdijk-64-78",
+"frontM": 8.45,
+"bayM": 5.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167812",
+"model": "haarlemmerdijk-80-86",
+"frontM": 19.45,
+"bayM": 9.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176568",
+"model": "haarlemmerdijk-90-102",
+"frontM": 11.38,
+"bayM": 5.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176697",
+"model": "haarlemmerdijk-90-102",
+"frontM": 4.39,
+"bayM": 2.38
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167793",
+"model": "haarlemmerdijk-90-102",
+"frontM": 8.7,
+"bayM": 5.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176580",
+"model": "haarlemmerdijk-90-102",
+"frontM": 5.66,
+"bayM": 3.86
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165105",
+"model": "haarlemmerdijk-93",
+"frontM": 6.32,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179724",
+"model": "haarlemmerstraat-100-122",
+"frontM": 4.79,
+"bayM": 2.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179735",
+"model": "haarlemmerstraat-100-122",
+"frontM": 6.87,
+"bayM": 4.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179725",
+"model": "haarlemmerstraat-100-122",
+"frontM": 4.96,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168486",
+"model": "haarlemmerstraat-100-122",
+"frontM": 5.06,
+"bayM": 3.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167540",
+"model": "haarlemmerstraat-100-122",
+"frontM": 14.54,
+"bayM": 5.61
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168274",
+"model": "haarlemmerstraat-128-148",
+"frontM": 6.92,
+"bayM": 3.13
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176176",
+"model": "haarlemmerstraat-128-148",
+"frontM": 7.52,
+"bayM": 5.21
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176105",
+"model": "haarlemmerstraat-128-148",
+"frontM": 7.09,
+"bayM": 1.27
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180345",
+"model": "haarlemmerstraat-128-148",
+"frontM": 7.2,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176125",
+"model": "haarlemmerstraat-131-139",
+"frontM": 5.79,
+"bayM": 3.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179551",
+"model": "haarlemmerstraat-20-32",
+"frontM": 4.81,
+"bayM": 2.78
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179493",
+"model": "haarlemmerstraat-20-32",
+"frontM": 9.46,
+"bayM": 4.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179553",
+"model": "haarlemmerstraat-20-32",
+"frontM": 4.41,
+"bayM": 2.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179552",
+"model": "haarlemmerstraat-20-32",
+"frontM": 4.46,
+"bayM": 2.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179555",
+"model": "haarlemmerstraat-20-32",
+"frontM": 4.41,
+"bayM": 1.33
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178177",
+"model": "haarlemmerstraat-34-44",
+"frontM": 4.97,
+"bayM": 2.54
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178172",
+"model": "haarlemmerstraat-34-44",
+"frontM": 5.16,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171153",
+"model": "haarlemmerstraat-34-44",
+"frontM": 3.91,
+"bayM": 2.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179143",
+"model": "haarlemmerstraat-34-44",
+"frontM": 7.6,
+"bayM": 4.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171154",
+"model": "haarlemmerstraat-34-44",
+"frontM": 4.09,
+"bayM": 1.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178174",
+"model": "haarlemmerstraat-4-18",
+"frontM": 6.19,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179491",
+"model": "haarlemmerstraat-4-18",
+"frontM": 8.65,
+"bayM": 5.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012253820",
+"model": "haarlemmerstraat-4-18",
+"frontM": 5.46,
+"bayM": 2.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171140",
+"model": "haarlemmerstraat-46-56",
+"frontM": 4.68,
+"bayM": 1.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171141",
+"model": "haarlemmerstraat-46-56",
+"frontM": 4.57,
+"bayM": 1.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175208",
+"model": "haarlemmerstraat-46-56",
+"frontM": 5.52,
+"bayM": 3.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171148",
+"model": "haarlemmerstraat-46-56",
+"frontM": 4.64,
+"bayM": 2.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171144",
+"model": "haarlemmerstraat-46-56",
+"frontM": 4.81,
+"bayM": 1.82
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179578",
+"model": "haarlemmerstraat-57-59",
+"frontM": 5.51,
+"bayM": 3.73
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175139",
+"model": "haarlemmerstraat-58-82",
+"frontM": 4.22,
+"bayM": 2.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175207",
+"model": "haarlemmerstraat-58-82",
+"frontM": 5.69,
+"bayM": 3.63
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175206",
+"model": "haarlemmerstraat-58-82",
+"frontM": 6.06,
+"bayM": 3.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175205",
+"model": "haarlemmerstraat-58-82",
+"frontM": 6.86,
+"bayM": 4.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175141",
+"model": "haarlemmerstraat-58-82",
+"frontM": 4.16,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175204",
+"model": "haarlemmerstraat-58-82",
+"frontM": 5.79,
+"bayM": 3.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175442",
+"model": "haarlemmerstraat-69-71",
+"frontM": 11.06,
+"bayM": 5.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168425",
+"model": "haarlemmerstraat-81-91",
+"frontM": 5.56,
+"bayM": 3.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180013",
+"model": "haarlemmerstraat-81-91",
+"frontM": 5.33,
+"bayM": 2.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180016",
+"model": "haarlemmerstraat-81-91",
+"frontM": 5.33,
+"bayM": 3.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180006",
+"model": "haarlemmerstraat-84-96",
+"frontM": 4.74,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168428",
+"model": "haarlemmerstraat-84-96",
+"frontM": 5.56,
+"bayM": 3.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168427",
+"model": "haarlemmerstraat-84-96",
+"frontM": 5.9,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179658",
+"model": "haarlemmerstraat-84-96",
+"frontM": 4.85,
+"bayM": 2.95
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180022",
+"model": "haarlemmerstraat-95-119",
+"frontM": 8.57,
+"bayM": 5.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180104",
+"model": "haarlemmerstraat-95-119",
+"frontM": 3.99,
+"bayM": 2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179661",
+"model": "haarlemmerstraat-95-119",
+"frontM": 11.31,
+"bayM": 6.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180020",
+"model": "haarlemmerstraat-95-119",
+"frontM": 4.39,
+"bayM": 2.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167663",
+"model": "herengracht-155-165",
+"frontM": 4.16,
+"bayM": 1.15
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167673",
+"model": "herengracht-155-165",
+"frontM": 4.28,
+"bayM": 1.95
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167674",
+"model": "herengracht-155-165",
+"frontM": 3.92,
+"bayM": 1.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167669",
+"model": "herengracht-169-177",
+"frontM": 7.28,
+"bayM": 4.21
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177608",
+"model": "herengracht-411-435",
+"frontM": 6.42,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176763",
+"model": "herengracht-464-474",
+"frontM": 17.13,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012253826",
+"model": "hotel-v-frederiksplein",
+"frontM": 21.08,
+"bayM": 6.07
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236745",
+"model": "hugo-de-groot-68",
+"frontM": 15.38,
+"bayM": 2.47
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012070659",
+"model": "jan-van-galenstraat-168",
+"frontM": 3.54,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012141954",
+"model": "jan-van-galenstraat-168",
+"frontM": 6.01,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012066117",
+"model": "jan-van-galenstraat-168",
+"frontM": 7.54,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158478",
+"model": "kinkerstraat-1-29",
+"frontM": 5.02,
+"bayM": 2.89
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165338",
+"model": "kinkerstraat-1-29",
+"frontM": 5.29,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158003",
+"model": "kinkerstraat-1-29",
+"frontM": 5.1,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236198",
+"model": "kinkerstraat-120-138",
+"frontM": 4.93,
+"bayM": 1.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153271",
+"model": "kinkerstraat-120-138",
+"frontM": 4.98,
+"bayM": 1.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237340",
+"model": "kinkerstraat-140",
+"frontM": 7.96,
+"bayM": 5.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236491",
+"model": "kinkerstraat-142-178",
+"frontM": 23.84,
+"bayM": 16.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012148565",
+"model": "kinkerstraat-173",
+"frontM": 14.25,
+"bayM": 9.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236981",
+"model": "kinkerstraat-182-184",
+"frontM": 22.13,
+"bayM": 14.07
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159351",
+"model": "kinkerstraat-186-202",
+"frontM": 17.59,
+"bayM": 12.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012073962",
+"model": "kinkerstraat-186-202",
+"frontM": 5.83,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157476",
+"model": "kinkerstraat-2-30",
+"frontM": 11.77,
+"bayM": 3.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236471",
+"model": "kinkerstraat-2-30",
+"frontM": 6.21,
+"bayM": 3.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236379",
+"model": "kinkerstraat-2-30",
+"frontM": 4.22,
+"bayM": 2.43
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162482",
+"model": "kinkerstraat-2-30",
+"frontM": 4.16,
+"bayM": 2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237357",
+"model": "kinkerstraat-2-30",
+"frontM": 7.81,
+"bayM": 5.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236250",
+"model": "kinkerstraat-288-332",
+"frontM": 4.01,
+"bayM": 2.38
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012157926",
+"model": "kinkerstraat-31-49",
+"frontM": 5.92,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012080487",
+"model": "kinkerstraat-315-359",
+"frontM": 18.95,
+"bayM": 12.69
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155496",
+"model": "kinkerstraat-315-359",
+"frontM": 5.83,
+"bayM": 3.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012137280",
+"model": "kinkerstraat-32",
+"frontM": 59.52,
+"bayM": 34.72
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012071767",
+"model": "kinkerstraat-386-392",
+"frontM": 5.58,
+"bayM": 2.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236773",
+"model": "kinkerstraat-49-63",
+"frontM": 13.24,
+"bayM": 8.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165799",
+"model": "kinkerstraat-86-110",
+"frontM": 5.19,
+"bayM": 3.33
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177745",
+"model": "kloveniersburgwal-117-143",
+"frontM": 6.42,
+"bayM": 4.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177781",
+"model": "kloveniersburgwal-117-143",
+"frontM": 4.25,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177780",
+"model": "kloveniersburgwal-117-143",
+"frontM": 3.47,
+"bayM": 1.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182503",
+"model": "kloveniersburgwal-39-45",
+"frontM": 4.26,
+"bayM": 1.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182445",
+"model": "kromme-waal-9-38",
+"frontM": 5.16,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182254",
+"model": "kromme-waal-9-38",
+"frontM": 5.21,
+"bayM": 1.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012148524",
+"model": "loogman-maasstraat",
+"frontM": 5.03,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012069160",
+"model": "loogman-maasstraat",
+"frontM": 4.69,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012131568",
+"model": "loogman-maasstraat",
+"frontM": 9.94,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012129223",
+"model": "loogman-maasstraat",
+"frontM": 10.16,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012065792",
+"model": "loogman-maasstraat",
+"frontM": 4.8,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012134132",
+"model": "loogman-maasstraat",
+"frontM": 10.16,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170807",
+"model": "mar-182-188",
+"frontM": 5.82,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170810",
+"model": "mar-182-188",
+"frontM": 5.82,
+"bayM": 2.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169784",
+"model": "mar-319-335",
+"frontM": 7.25,
+"bayM": 4.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168434",
+"model": "mar-319-335",
+"frontM": 7.24,
+"bayM": 4.26
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170815",
+"model": "mar-319-335",
+"frontM": 6.23,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170817",
+"model": "mar-341-345",
+"frontM": 11.66,
+"bayM": 3.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012174367",
+"model": "mar-372-382",
+"frontM": 7.32,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012167460",
+"model": "mar-372-382",
+"frontM": 12.86,
+"bayM": 1.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169542",
+"model": "mar-401-403",
+"frontM": 10.78,
+"bayM": 6.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012174171",
+"model": "mar-78-82",
+"frontM": 18.14,
+"bayM": 8.37
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012148668",
+"model": "molukkenstraat-190",
+"frontM": 25.32,
+"bayM": 9.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182578",
+"model": "nieuwe-hoogstraat-1-13",
+"frontM": 10.57,
+"bayM": 3.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182329",
+"model": "nieuwe-hoogstraat-1-13",
+"frontM": 6.4,
+"bayM": 2.15
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182330",
+"model": "nieuwe-hoogstraat-1-13",
+"frontM": 6.51,
+"bayM": 4.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182509",
+"model": "nieuwe-hoogstraat-1-13",
+"frontM": 6.01,
+"bayM": 3.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182331",
+"model": "nieuwe-hoogstraat-1-13",
+"frontM": 6.57,
+"bayM": 3.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182511",
+"model": "nieuwe-hoogstraat-1-13",
+"frontM": 5.61,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182246",
+"model": "nieuwe-hoogstraat-15-23",
+"frontM": 4.57,
+"bayM": 1.52
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182332",
+"model": "nieuwe-hoogstraat-15-23",
+"frontM": 4.68,
+"bayM": 2.24
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182506",
+"model": "nieuwe-hoogstraat-15-23",
+"frontM": 4.99,
+"bayM": 2.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178157",
+"model": "nieuwe-hoogstraat-22-26",
+"frontM": 5.04,
+"bayM": 2.88
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178158",
+"model": "nieuwe-hoogstraat-22-26",
+"frontM": 4.74,
+"bayM": 2.12
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182328",
+"model": "nieuwe-hoogstraat-22-26",
+"frontM": 4.57,
+"bayM": 2.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182243",
+"model": "nieuwe-hoogstraat-27-29",
+"frontM": 4.98,
+"bayM": 2.35
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182325",
+"model": "nieuwe-hoogstraat-4-8",
+"frontM": 4.3,
+"bayM": 2.52
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182323",
+"model": "nieuwe-hoogstraat-4-8",
+"frontM": 4.68,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182324",
+"model": "nieuwe-hoogstraat-4-8",
+"frontM": 5.33,
+"bayM": 2.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176170",
+"model": "nieuwe-spiegelstraat-2-18",
+"frontM": 13.48,
+"bayM": 4.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012093610",
+"model": "nieuwen-amstel-churchill-oost",
+"frontM": 9.28,
+"bayM": 3.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012139773",
+"model": "nieuwen-amstel-churchill-west",
+"frontM": 17.04,
+"bayM": 7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012083108",
+"model": "nieuwen-amstel-churchill-west",
+"frontM": 9.21,
+"bayM": 3.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012146700",
+"model": "nieuwen-amstel-maasstraat",
+"frontM": 7.59,
+"bayM": 5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012120364",
+"model": "nieuwen-amstel-maasstraat",
+"frontM": 7.26,
+"bayM": 3.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176220",
+"model": "nieuwezijds-voorburgwal-159-177",
+"frontM": 13.3,
+"bayM": 6.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012075250",
+"model": "nobelweg-27",
+"frontM": 77.72,
+"bayM": 27.17
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178824",
+"model": "oude-doelenstraat-2-20",
+"frontM": 4.12,
+"bayM": 2.17
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178754",
+"model": "oude-doelenstraat-2-20",
+"frontM": 4.53,
+"bayM": 1.85
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178755",
+"model": "oude-doelenstraat-2-20",
+"frontM": 6.73,
+"bayM": 4.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178827",
+"model": "oude-doelenstraat-2-20",
+"frontM": 5.98,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178833",
+"model": "oude-doelenstraat-3-11",
+"frontM": 4.99,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178378",
+"model": "oudezijds-achterburgwal-133-149",
+"frontM": 4.64,
+"bayM": 2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171215",
+"model": "oudezijds-achterburgwal-133-149",
+"frontM": 4.01,
+"bayM": 1.99
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171210",
+"model": "oudezijds-achterburgwal-151-155",
+"frontM": 4.11,
+"bayM": 2.12
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178737",
+"model": "oudezijds-achterburgwal-151-155",
+"frontM": 3.76,
+"bayM": 1.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178736",
+"model": "oudezijds-achterburgwal-151-155",
+"frontM": 5.56,
+"bayM": 2.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012178297",
+"model": "oudezijds-achterburgwal-74-82",
+"frontM": 7.39,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179029",
+"model": "oudezijds-voorburgwal-92-160",
+"frontM": 5.56,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179021",
+"model": "oudezijds-voorburgwal-92-160",
+"frontM": 5.52,
+"bayM": 2.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012152553",
+"model": "ove-212-222",
+"frontM": 6.04,
+"bayM": 3.13
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012237036",
+"model": "ove-224-248",
+"frontM": 18.36,
+"bayM": 7.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012235886",
+"model": "ove-224-248",
+"frontM": 10.28,
+"bayM": 5.87
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163364",
+"model": "ove-250-262",
+"frontM": 10.18,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155872",
+"model": "ove-250-262",
+"frontM": 6.37,
+"bayM": 2.67
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156642",
+"model": "ove-250-262",
+"frontM": 6.49,
+"bayM": 2.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163426",
+"model": "ove-250-262",
+"frontM": 6.44,
+"bayM": 2.73
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163573",
+"model": "ove-250-262",
+"frontM": 4.83,
+"bayM": 2.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012154297",
+"model": "ove-264-276",
+"frontM": 4.51,
+"bayM": 2.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012094328",
+"model": "ove-264-276",
+"frontM": 5.33,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159328",
+"model": "ove-264-276",
+"frontM": 4.57,
+"bayM": 1.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012143916",
+"model": "ove-264-276",
+"frontM": 10.16,
+"bayM": 6.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164171",
+"model": "ove-264-276",
+"frontM": 5.1,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012086618",
+"model": "ove-278-298",
+"frontM": 5.52,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165851",
+"model": "ove-278-298",
+"frontM": 5.29,
+"bayM": 3.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166522",
+"model": "ove-278-298",
+"frontM": 5.69,
+"bayM": 3.39
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012154094",
+"model": "ove-306-318",
+"frontM": 5.08,
+"bayM": 2.96
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162539",
+"model": "ove-306-318",
+"frontM": 5.86,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012153329",
+"model": "ove-334-344",
+"frontM": 5.44,
+"bayM": 3.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012162973",
+"model": "ove-334-344",
+"frontM": 5.44,
+"bayM": 2.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160011",
+"model": "ove-334-344",
+"frontM": 5.37,
+"bayM": 2.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158808",
+"model": "ove-334-344",
+"frontM": 5.44,
+"bayM": 2.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160319",
+"model": "ove-334-344",
+"frontM": 5.46,
+"bayM": 3.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012155953",
+"model": "ove-346-356",
+"frontM": 4.91,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161813",
+"model": "ove-346-356",
+"frontM": 5.5,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236578",
+"model": "ove-346-356",
+"frontM": 5.44,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163885",
+"model": "ove-346-356",
+"frontM": 5.4,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158869",
+"model": "ove-346-356",
+"frontM": 5.34,
+"bayM": 3.48
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012161547",
+"model": "ove-346-356",
+"frontM": 5.96,
+"bayM": 3.59
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012094086",
+"model": "ove-390-398",
+"frontM": 7.16,
+"bayM": 4.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012089651",
+"model": "ove-390-398",
+"frontM": 7.2,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012067918",
+"model": "ove-390-398",
+"frontM": 6.8,
+"bayM": 3.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012127014",
+"model": "ove-390-398",
+"frontM": 5.92,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012125636",
+"model": "ove-400-412",
+"frontM": 6.02,
+"bayM": 3.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012086694",
+"model": "ove-400-412",
+"frontM": 6.97,
+"bayM": 4.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012118751",
+"model": "ove-400-412",
+"frontM": 6.93,
+"bayM": 3.41
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012085192",
+"model": "ove-414-426",
+"frontM": 8.9,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012065282",
+"model": "ove-414-426",
+"frontM": 6.32,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012094082",
+"model": "ove-414-426",
+"frontM": 9.03,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012092244",
+"model": "ove-428-442",
+"frontM": 6.65,
+"bayM": 4.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012074284",
+"model": "ove-428-442",
+"frontM": 6.19,
+"bayM": 3.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012148700",
+"model": "ove-428-442",
+"frontM": 9.59,
+"bayM": 6.11
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012233561",
+"model": "ove-428-442",
+"frontM": 5.35,
+"bayM": 3.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012146348",
+"model": "ove-428-442",
+"frontM": 9.3,
+"bayM": 5.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012091204",
+"model": "ove-428-442",
+"frontM": 6.06,
+"bayM": 3.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012142548",
+"model": "ove-428-442",
+"frontM": 6.11,
+"bayM": 3.22
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012148445",
+"model": "ove-428-442",
+"frontM": 6.95,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012093862",
+"model": "ove-444-458",
+"frontM": 6.06,
+"bayM": 3.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012088813",
+"model": "ove-444-458",
+"frontM": 6.13,
+"bayM": 3.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012145296",
+"model": "ove-444-458",
+"frontM": 6.17,
+"bayM": 3.95
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236598",
+"model": "ove-460-474",
+"frontM": 6.43,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165455",
+"model": "ove-460-474",
+"frontM": 6.44,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012158473",
+"model": "ove-460-474",
+"frontM": 6.44,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012159202",
+"model": "ove-460-474",
+"frontM": 6.4,
+"bayM": 4.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012164044",
+"model": "ove-460-474",
+"frontM": 6.4,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012166732",
+"model": "ove-460-474",
+"frontM": 6.4,
+"bayM": 4.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165833",
+"model": "ove-476-486",
+"frontM": 5.16,
+"bayM": 2.5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012163493",
+"model": "ove-476-486",
+"frontM": 6.38,
+"bayM": 4.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012156209",
+"model": "ove-476-486",
+"frontM": 6.21,
+"bayM": 4.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012121937",
+"model": "ove-496-498",
+"frontM": 7.79,
+"bayM": 3.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012150313",
+"model": "ove-500-522",
+"frontM": 7.56,
+"bayM": 4.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012092917",
+"model": "ove-500-522",
+"frontM": 7.39,
+"bayM": 4.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012106563",
+"model": "ove-500-522",
+"frontM": 8.86,
+"bayM": 3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012087367",
+"model": "ove-500-522",
+"frontM": 7.32,
+"bayM": 3.47
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012094204",
+"model": "ove-524-546",
+"frontM": 7.49,
+"bayM": 4.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012067234",
+"model": "ove-524-546",
+"frontM": 7.39,
+"bayM": 4.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012151368",
+"model": "ove-524-546",
+"frontM": 7.45,
+"bayM": 4.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012078451",
+"model": "ove-524-546",
+"frontM": 7.39,
+"bayM": 4.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012110516",
+"model": "ove-524-546",
+"frontM": 7.62,
+"bayM": 3.96
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012093489",
+"model": "ove-548-556",
+"frontM": 7.39,
+"bayM": 4.91
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012136969",
+"model": "ove-548-556",
+"frontM": 6.44,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012126849",
+"model": "ove-548-556",
+"frontM": 7.49,
+"bayM": 5.09
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012129125",
+"model": "ove-558-576",
+"frontM": 6.68,
+"bayM": 3.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012113645",
+"model": "ove-558-576",
+"frontM": 6.57,
+"bayM": 4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012149340",
+"model": "ove-558-576",
+"frontM": 6.63,
+"bayM": 4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012075747",
+"model": "ove-558-576",
+"frontM": 6.68,
+"bayM": 3.82
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012089314",
+"model": "overtoom-120",
+"frontM": 34.96,
+"bayM": 17.25
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012141142",
+"model": "panamalaan-10",
+"frontM": 120.01,
+"bayM": 7.61
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012125477",
+"model": "peters-amstelveenseweg",
+"frontM": 24.03,
+"bayM": 7.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182440",
+"model": "prins-hendrikkade-96-107",
+"frontM": 4.91,
+"bayM": 2.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182597",
+"model": "prins-hendrikkade-96-107",
+"frontM": 6.11,
+"bayM": 3.61
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177256",
+"model": "prinsengracht-791-807",
+"frontM": 4.17,
+"bayM": 1.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177257",
+"model": "prinsengracht-791-807",
+"frontM": 4.07,
+"bayM": 2.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177261",
+"model": "prinsengracht-791-807",
+"frontM": 4.3,
+"bayM": 2.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177262",
+"model": "prinsengracht-791-807",
+"frontM": 4.2,
+"bayM": 2.4
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169578",
+"model": "raadhuisstraat-38-50",
+"frontM": 7.17,
+"bayM": 2.93
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169577",
+"model": "raadhuisstraat-38-50",
+"frontM": 34.12,
+"bayM": 21.12
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012165616",
+"model": "rapenburgerstraat-220",
+"frontM": 64.76,
+"bayM": 4.21
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170563",
+"model": "rapenburgerstraat-4",
+"frontM": 64.66,
+"bayM": 4.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012108846",
+"model": "roodenburgh-surinamestraat",
+"frontM": 20.47,
+"bayM": 7.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012068796",
+"model": "roodenburgh-surinamestraat",
+"frontM": 25.98,
+"bayM": 12.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012181391",
+"model": "sar-183-197",
+"frontM": 6.47,
+"bayM": 3.3
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012182840",
+"model": "sarphati-plaza",
+"frontM": 39.87,
+"bayM": 5.97
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175926",
+"model": "singel-162-182",
+"frontM": 5.2,
+"bayM": 2.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012071868",
+"model": "spa-30-18",
+"frontM": 11.36,
+"bayM": 6.42
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012160377",
+"model": "spa-460",
+"frontM": 18.32,
+"bayM": 5.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012134155",
+"model": "spa-50-34",
+"frontM": 8.93,
+"bayM": 1.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012233439",
+"model": "spa-50-34",
+"frontM": 8.93,
+"bayM": 1.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012233661",
+"model": "spa-50-34",
+"frontM": 9.03,
+"bayM": 1.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012070877",
+"model": "spa-57-63",
+"frontM": 11.51,
+"bayM": 7.26
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012236461",
+"model": "spa-69-83",
+"frontM": 29.87,
+"bayM": 17.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012105975",
+"model": "spa-69-83",
+"frontM": 8.05,
+"bayM": 5.06
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012154331",
+"model": "spa-760-632",
+"frontM": 9.29,
+"bayM": 5.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012080072",
+"model": "spa-760-632",
+"frontM": 13.4,
+"bayM": 8.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012071564",
+"model": "spa-760-632",
+"frontM": 10.56,
+"bayM": 6.01
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012145777",
+"model": "spa-846-792",
+"frontM": 8.25,
+"bayM": 5.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012139630",
+"model": "spa-85-111",
+"frontM": 11.02,
+"bayM": 6.74
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012138368",
+"model": "spa-85-111",
+"frontM": 8.44,
+"bayM": 3.08
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177134",
+"model": "spiegelgracht-6-20",
+"frontM": 4.07,
+"bayM": 1.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177053",
+"model": "spiegelgracht-6-20",
+"frontM": 4.6,
+"bayM": 2.75
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012170881",
+"model": "spiegelgracht-6-20",
+"frontM": 6.22,
+"bayM": 3.57
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012088102",
+"model": "sportstraat-gratama-noord",
+"frontM": 13.41,
+"bayM": 5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012154487",
+"model": "sportstraat-gratama-noord",
+"frontM": 13.41,
+"bayM": 5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012079644",
+"model": "sportstraat-gratama-noord",
+"frontM": 13.35,
+"bayM": 5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012120106",
+"model": "sportstraat-gratama-noord",
+"frontM": 13.35,
+"bayM": 5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012130977",
+"model": "sportstraat-gratama-noord",
+"frontM": 13.41,
+"bayM": 5
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012098657",
+"model": "staalk-orteliusstraat-west-noord",
+"frontM": 13.59,
+"bayM": 5.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012137448",
+"model": "stadhouderskade-105-114",
+"frontM": 77.42,
+"bayM": 5.65
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172951",
+"model": "the-movies",
+"frontM": 3.96,
+"bayM": 1.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012172950",
+"model": "the-movies",
+"frontM": 4.29,
+"bayM": 2.42
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012062695",
+"model": "theseusstraat-gratama-zuid",
+"frontM": 20.02,
+"bayM": 7.81
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012070983",
+"model": "theseusstraat-gratama-zuid",
+"frontM": 13.41,
+"bayM": 2.6
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012064499",
+"model": "theseusstraat-gratama-zuid",
+"frontM": 13.46,
+"bayM": 5.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012125626",
+"model": "theseusstraat-gratama-zuid",
+"frontM": 13.06,
+"bayM": 5.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012185504",
+"model": "valkenburgerstraat-69",
+"frontM": 64.85,
+"bayM": 5.71
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012110408",
+"model": "van-bleiswijkstraat-10",
+"frontM": 39.84,
+"bayM": 16.15
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179914",
+"model": "vijzelgracht-1-11",
+"frontM": 5.36,
+"bayM": 3.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179999",
+"model": "vijzelgracht-1-11",
+"frontM": 6.03,
+"bayM": 3.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179998",
+"model": "vijzelgracht-1-11",
+"frontM": 6.58,
+"bayM": 3.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180079",
+"model": "vijzelgracht-13-19",
+"frontM": 4.68,
+"bayM": 2.94
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012180078",
+"model": "vijzelgracht-13-19",
+"frontM": 4.66,
+"bayM": 2.1
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168502",
+"model": "vijzelgracht-13-19",
+"frontM": 4.88,
+"bayM": 2.66
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012252762",
+"model": "vijzelgracht-21-25",
+"frontM": 18.12,
+"bayM": 3.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175542",
+"model": "vijzelgracht-27-35",
+"frontM": 8.07,
+"bayM": 3.86
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175720",
+"model": "vijzelgracht-37-49",
+"frontM": 4.43,
+"bayM": 1.86
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175480",
+"model": "vijzelgracht-37-49",
+"frontM": 4.32,
+"bayM": 1.96
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175478",
+"model": "vijzelgracht-37-49",
+"frontM": 4.34,
+"bayM": 1.46
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175796",
+"model": "vijzelgracht-37-49",
+"frontM": 4.32,
+"bayM": 2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175541",
+"model": "vijzelgracht-37-49",
+"frontM": 4.34,
+"bayM": 1.32
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168285",
+"model": "vijzelgracht-51-63",
+"frontM": 8.67,
+"bayM": 4.21
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012176743",
+"model": "vijzelgracht-51-63",
+"frontM": 4.09,
+"bayM": 1.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012184746",
+"model": "westerdok-4",
+"frontM": 77.02,
+"bayM": 9.31
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169511",
+"model": "westermarkt-1-17",
+"frontM": 4.28,
+"bayM": 1.8
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169512",
+"model": "westermarkt-1-17",
+"frontM": 4.22,
+"bayM": 1.62
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169363",
+"model": "westermarkt-1-17",
+"frontM": 4.02,
+"bayM": 1.55
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169362",
+"model": "westermarkt-1-17",
+"frontM": 5.78,
+"bayM": 2.56
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171227",
+"model": "wet-112-128",
+"frontM": 5.74,
+"bayM": 3.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175059",
+"model": "wet-113-129",
+"frontM": 6.36,
+"bayM": 4.2
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012171982",
+"model": "wet-113-129",
+"frontM": 6.94,
+"bayM": 3.35
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175064",
+"model": "wet-131-147",
+"frontM": 5.96,
+"bayM": 2.9
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175062",
+"model": "wet-131-147",
+"frontM": 5.82,
+"bayM": 2.45
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175061",
+"model": "wet-131-147",
+"frontM": 15.76,
+"bayM": 6.76
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175063",
+"model": "wet-131-147",
+"frontM": 6.66,
+"bayM": 4.21
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175057",
+"model": "wet-151-157",
+"frontM": 8.2,
+"bayM": 5.14
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012179817",
+"model": "wet-163-171",
+"frontM": 5.74,
+"bayM": 3.36
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012175055",
+"model": "wet-34-40",
+"frontM": 4.89,
+"bayM": 1.7
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012177023",
+"model": "weteringschans-113",
+"frontM": 12.32,
+"bayM": 8.05
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012168275",
+"model": "weteringschans-165",
+"frontM": 51.58,
+"bayM": 15.17
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012104696",
+"model": "willem-de-zwijgerlaan-17",
+"frontM": 12.03,
+"bayM": 7.77
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012169023",
+"model": "wolvenstraat-32",
+"frontM": 30.98,
+"bayM": 7.23
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012123330",
+"model": "zee-27-41",
+"frontM": 8.3,
+"bayM": 5.66
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012141494",
+"model": "zee-27-41",
+"frontM": 8.3,
+"bayM": 5.68
+},
+{
+"pand": "NL.IMBAG.Pand.0363100012145763",
+"model": "zeeburgerpad-94",
+"frontM": 24.6,
+"bayM": 13.77
+}
+]
+}
