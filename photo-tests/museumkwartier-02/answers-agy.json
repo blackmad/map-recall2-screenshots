@@ -1,0 +1,7087 @@
+{
+ "0363100012065680": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "curved gable with arched window on right bay; zigzag brickwork under cornice",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012065680",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e54",
+  "windows": "t-window"
+ },
+ "0363100012066812": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "curved brick bay window on first floor topped by balustrade balcony; glass porch canopy over door",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012066812",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8b6356",
+  "windows": "t-window"
+ },
+ "0363100012068485-1": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "building cut off on right; raised entrance with steps; black shutters on ground floor; copper-roofed bay window",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012068485-1",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "bell",
+  "unsure": [
+   "top",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c5afa4",
+  "windows": "t-window"
+ },
+ "0363100012068485-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "building cut off on left; black shutters on ground floor; copper-roofed bay window; large tree on right",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012068485-2",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "bell",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c5afa4",
+  "windows": "t-window"
+ },
+ "0363100012069081": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "large tree obscures much of the upper left and centre",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012069081",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9a7d6d",
+  "windows": "t-window"
+ },
+ "0363100012061747": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "left bay rises into curved gable with arched window and hoisting beam; zigzag brick frieze",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012061747",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#9a6d62",
+  "windows": "t-window"
+ },
+ "0363100012062052": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "double pointed wooden gable with hoisting beam; heavy stone bands and porch",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012062052",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a7369",
+  "windows": "t-window"
+ },
+ "0363100012062389": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "simple",
+  "different": "large tree hides right half; oval window with carved surround on ground floor; wavy white gable cap",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012062389",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "bell",
+  "unsure": [
+   "top",
+   "cornice",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#967a70",
+  "windows": "sash"
+ },
+ "0363100012062598-1": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "none",
+  "different": "modernist brick facade with glass-block bands over lower three floors; building continues to the right",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012062598-1",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e58",
+  "windows": "large-pane"
+ },
+ "0363100012062598-2": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "none",
+  "different": "right half of modernist facade with glass-block bands and garage door; large tree hides upper right",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012062598-2",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [
+   "wall_colour",
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e58",
+  "windows": "large-pane"
+ },
+ "0363100012070627": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "shipping container blocks lower floors; hoisting beam",
+  "door": null,
+  "fronts": 1,
+  "ground": null,
+  "photo": "0363100012070627",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": "cornice",
+  "unsure": [
+   "windows",
+   "balconies",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#786b62",
+  "windows": "t-window"
+ },
+ "0363100012070647": {
+  "balconies": [
+   1,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   2
+  ],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "bus shelter in front of ground floor",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012070647",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "bays",
+   "top",
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#b8aa90",
+  "windows": "t-window"
+ },
+ "0363100012071208": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   2
+  ],
+  "bays": 6,
+  "cornice": "simple",
+  "different": "raised ground floor with steps and two front doors",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012071208",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "step",
+  "unsure": [
+   "top",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#9a7265",
+  "windows": "t-window"
+ },
+ "0363100012071285": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "white rusticated ground floor; central brick dormer with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012071285",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d726a",
+  "windows": "t-window"
+ },
+ "0363100012072231": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "hoisting beam at top; wrapped pallet in front of shop entrance",
+  "door": "none",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012072231",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "bays",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#735a4c",
+  "windows": "casement"
+ },
+ "0363100012073056": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 2,
+  "cornice": null,
+  "different": "pointed arch doorway",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012073056",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": null,
+  "unsure": [
+   "windows",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a4c3e",
+  "windows": "t-window"
+ },
+ "0363100012074509": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "double gable with triangular glass in peak",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012074509",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9a8778",
+  "windows": "t-window"
+ },
+ "0363100012075157": {
+  "balconies": [
+   1,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   2
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "recessed arched porch with two doors",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012075157",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#b5a48b",
+  "windows": "t-window"
+ },
+ "0363100012075246": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [
+   0
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "asymmetric gable on left, eaves on right",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012075246",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "top",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#a89680",
+  "windows": "t-window"
+ },
+ "0363100012075909": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   0,
+   1
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "set-back roof extension above mansard",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012075909",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "eaves",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#825a4b",
+  "windows": "t-window"
+ },
+ "0363100012076024": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 5,
+  "cornice": "simple",
+  "different": "central cream stucco surround on lower floors, oval window in curved top, flagpole",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012076024",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "bell",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6e66",
+  "windows": "t-window"
+ },
+ "0363100012076037": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 5,
+  "cornice": "none",
+  "different": "stone pilasters at top corners, hoisting beam in gable",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012076037",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b635b",
+  "windows": "t-window"
+ },
+ "0363100012076155": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 4,
+  "cornice": "simple",
+  "different": "large tree obscures centre, crenellated brick parapet over left bay",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012076155",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "bays",
+   "top",
+   "cornice",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a796b",
+  "windows": "t-window"
+ },
+ "0363100012076752": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "white painted dormer gable with hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012076752",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c8177",
+  "windows": "t-window"
+ },
+ "0363100012076833": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "stone entrance canopy, tree obscures right side",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012076833",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "grey",
+  "wall_hex": "#9a9b95",
+  "windows": "t-window"
+ },
+ "0363100012077492": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "corner building with turret, central gable, and heavy ivy",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012077492",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#9b7b6c",
+  "windows": "t-window"
+ },
+ "0363100012077779": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": "none",
+  "different": "Amsterdam School brick ornament at top, roof terrace railing",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012077779",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "windows",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5d50",
+  "windows": "t-window"
+ },
+ "0363100012077834": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 5,
+  "cornice": "simple",
+  "different": "asymmetric front with wide pointed gable on left and hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012077834",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6d66",
+  "windows": "t-window"
+ },
+ "0363100012078857": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": "none",
+  "different": "large tree obscures left side; arched twin-door porch on right",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012078857",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "cornice",
+   "bay_windows",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8e7c6b",
+  "windows": "t-window"
+ },
+ "0363100012079089": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "deep recessed arches under balconies, leaded-glass top lights, hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012079089",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#a8877a",
+  "windows": "t-window"
+ },
+ "0363100012084204": {
+  "balconies": [
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "curved stone bay window on left, hoisting beam",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012084204",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#b06e5c",
+  "windows": "t-window"
+ },
+ "0363100012084847": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 6,
+  "cornice": null,
+  "different": "raised entrance with twin doors, leaded top lights",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012084847",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "bays",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7c6358",
+  "windows": "t-window"
+ },
+ "0363100012085266-1": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "overexposed photo, part of wide building",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012085266-1",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "step",
+  "unsure": [
+   "wall_colour",
+   "wall_hex"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c8bfb0",
+  "windows": "sash"
+ },
+ "0363100012085266-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "small roof cupola, overexposed photo",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012085266-2",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "wall_colour",
+   "wall_hex"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c8bfb0",
+  "windows": "sash"
+ },
+ "0363100012085266-3": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": null,
+  "different": "tree covers upper front, stone door surround",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012085266-3",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": null,
+  "unsure": [
+   "wall_colour",
+   "wall_hex",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c8bfb0",
+  "windows": "sash"
+ },
+ "0363100012079467": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012079467",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d5a4f",
+  "windows": null
+ },
+ "0363100012083217-1": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012083217-1",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012083217-2": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012083217-2",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012083217-3": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012083217-3",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012083412": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   0
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "asymmetric gable with hoisting beam and recessed loggias",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012083412",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a7267",
+  "windows": "t-window"
+ },
+ "0363100012086729": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": null,
+  "different": null,
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012086729",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "balconies",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8a5848",
+  "windows": "t-window"
+ },
+ "0363100012087585": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 3,
+  "cornice": "none",
+  "different": null,
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012087585",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "top",
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5a4e",
+  "windows": "t-window"
+ },
+ "0363100012089113": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012089113",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e56",
+  "windows": "t-window"
+ },
+ "0363100012089294": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "stone ground floor, central brick dormer with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012089294",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9c8578",
+  "windows": "sash"
+ },
+ "0363100012089324-1": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "overexposed photo, low 2-storey house between taller neighbours",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012089324-1",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "flat",
+  "unsure": [
+   "fronts",
+   "wall_colour",
+   "wall_hex",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c8b8a8",
+  "windows": "t-window"
+ },
+ "0363100012089324-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "none",
+  "different": "twin pointed gables with tall projecting chimney stack",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012089324-2",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "bays",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "grey",
+  "wall_hex": "#c8c4bc",
+  "windows": "t-window"
+ },
+ "0363100012090597": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 4,
+  "cornice": null,
+  "different": null,
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012090597",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c7060",
+  "windows": "t-window"
+ },
+ "0363100012090956": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012090956",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "eaves",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8f786a",
+  "windows": "t-window"
+ },
+ "0363100012091029": {
+  "balconies": [
+   4
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 4,
+  "cornice": "none",
+  "different": "hoisting beam at top right",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012091029",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7262",
+  "windows": "t-window"
+ },
+ "0363100012091058": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": null,
+  "cornice": "none",
+  "different": null,
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012091058",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6d5a4e",
+  "windows": "t-window"
+ },
+ "0363100012092189": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "ground floor behind construction hoarding, tree blocks roof",
+  "door": null,
+  "fronts": 1,
+  "ground": null,
+  "photo": "0363100012092189",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "cornice",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5c52",
+  "windows": "t-window"
+ },
+ "0363100012092421": {
+  "balconies": [
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "raised right bay with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012092421",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9e8675",
+  "windows": "t-window"
+ },
+ "0363100012097766": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": "large tree obscures upper facade",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012097766",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7c5c50",
+  "windows": "t-window"
+ },
+ "0363100012097869": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "curved bracketed cornice over left bay",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012097869",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "bays",
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "orange",
+  "wall_hex": "#d9a082",
+  "windows": "t-window"
+ },
+ "0363100012098280": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": null,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": null,
+  "different": "upper facade heavily covered in ivy",
+  "door": "several",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012098280",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "small_panes",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#5c554f",
+  "windows": "t-window"
+ },
+ "0363100012098390": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "Pedimented central dormer with hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012098390",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7c4d3e",
+  "windows": "t-window"
+ },
+ "0363100012098496": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "Vertical staircase window, diamond attic window, ivy on wall",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012098496",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#a69c8e",
+  "windows": "casement"
+ },
+ "0363100012099742": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "Stepped height with left roof terrace and deep overhanging eaves",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012099742",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "eaves",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9c8070",
+  "windows": "casement"
+ },
+ "0363100012099747": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012099747",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5b52",
+  "windows": "t-window"
+ },
+ "0363100012099950": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "Curved brick corner turret on left, hoisting beam at top",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012099950",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "bays",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#876351",
+  "windows": "casement"
+ },
+ "0363100012100039": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012100039",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#786258",
+  "windows": "t-window"
+ },
+ "0363100012102212": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012102212",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7e5344",
+  "windows": "t-window"
+ },
+ "0363100012102449": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": "heavy ivy covering upper front; blank left side",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012102449",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "top",
+   "roof",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7c736d",
+  "windows": "t-window"
+ },
+ "0363100012102745": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "none",
+  "different": "ornate pinnacle with hoisting beam atop stepped gable",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012102745",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "step",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d5b50",
+  "windows": "t-window"
+ },
+ "0363100012103357": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "asymmetric front with cornice and dormer on left, pointed gable on right",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012103357",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "top",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#857567",
+  "windows": "t-window"
+ },
+ "0363100012103484": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "double timbered gables with stone-and-brick banding",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012103484",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "bays",
+   "balconies",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9a8476",
+  "windows": "t-window"
+ },
+ "0363100012104304": {
+  "balconies": [
+   1,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "asymmetrical gable on right with dormer on left, decorative brick corbels",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012104304",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "top",
+   "small_panes",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#b8a990",
+  "windows": "t-window"
+ },
+ "0363100012105244": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "none",
+  "different": "white roof-top extension above flat brick facade, tree covers right side",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012105244",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6254",
+  "windows": "t-window"
+ },
+ "0363100012105646": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "stepped 2-and-3-storey massing with deep overhanging eave on left",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012105646",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "eaves",
+  "unsure": [
+   "top",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#a68978",
+  "windows": "casement"
+ },
+ "0363100012105894": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": "none",
+  "different": "two-storey projecting bay window on left, small hotel entrance with awning",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012105894",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "windows",
+   "ground",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5a4f",
+  "windows": "sash"
+ },
+ "0363100012105946": {
+  "balconies": [
+   3
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 1,
+  "cornice": "bracketed",
+  "different": "recessed loggia on top floor, stepped stone arch over doorway",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012105946",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6f615c",
+  "windows": "sash"
+ },
+ "0363100012107659": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "asymmetric front with large gambrel gable on right and 'KOOPMAN HUIS' over doorway",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012107659",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "point",
+  "unsure": [
+   "top",
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8a5b4a",
+  "windows": "t-window"
+ },
+ "0363100012111363-1": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "bays": null,
+  "cornice": "none",
+  "different": "1930s modernist brick apartment block with striped awnings and projecting bay windows; continues to right",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012111363-1",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#9a8f7e",
+  "windows": "t-window"
+ },
+ "0363100012111363-2": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": null,
+  "cornice": "none",
+  "different": "1930s modernist apartment block 'OLDENHOECK' with recessed central entrance, curved first-floor windows, and awnings; continues both sides",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012111363-2",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#9a8f7e",
+  "windows": "t-window"
+ },
+ "0363100012111363-3": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": "none",
+  "different": "1930s modernist brick apartment block mostly obscured by a large tree; continues to left",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012111363-3",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#9a8f7e",
+  "windows": "t-window"
+ },
+ "0363100012111932": {
+  "balconies": [
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "asymmetrical front with half-stepped gable and balustrade on right, dormer on left",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012111932",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "step",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#a66858",
+  "windows": "sash"
+ },
+ "0363100012113503": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "three-storey bay window with large dormer and hoisting beam above",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012113503",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a7066",
+  "windows": "t-window"
+ },
+ "0363100012114504": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "French balconies on left of upper floors, two dormers",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012114504",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#857266",
+  "windows": "t-window"
+ },
+ "0363100012115033": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "red-and-white striped awnings over upper windows; ground floor mostly hidden by bus shelter and van",
+  "door": null,
+  "fronts": 1,
+  "ground": null,
+  "photo": "0363100012115033",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "spout",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6f67",
+  "windows": null
+ },
+ "0363100012115169": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": "none",
+  "different": "Amsterdam School brick details, two-storey white bay window, white rooftop extension",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012115169",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5c4f",
+  "windows": "sash"
+ },
+ "0363100012115579": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 1,
+  "cornice": "none",
+  "different": "curved brick bay window and hoisting beam",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012115579",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#c9a686",
+  "windows": "casement"
+ },
+ "0363100012115927": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "none",
+  "different": "recessed balconies, taller brick corner section on right",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012115927",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#d6cbb0",
+  "windows": "t-window"
+ },
+ "0363100012117646": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "pointed brick arch doorway",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012117646",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "flat",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a4c3e",
+  "windows": "t-window"
+ },
+ "0363100012118112": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012118112",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a4e42",
+  "windows": "sash"
+ },
+ "0363100012118975": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "1900 date plaque, central arched brick dormer, circular opening above door",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012118975",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a796d",
+  "windows": "t-window"
+ },
+ "0363100012119364": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "long hoisting beam on dormer",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012119364",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6c60",
+  "windows": "t-window"
+ },
+ "0363100012119536": {
+  "balconies": [
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "pointed gable over left bay",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012119536",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7e5b52",
+  "windows": "t-window"
+ },
+ "0363100012120761": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "bell gable on left bay",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012120761",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5b52",
+  "windows": "t-window"
+ },
+ "0363100012120769": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": null,
+  "different": "large tree hides upper front",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012120769",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "bay_windows",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7e695c",
+  "windows": "t-window"
+ },
+ "0363100012121303": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "white crosses on gable",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012121303",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "bell",
+  "unsure": [],
+  "wall": "painted-brick",
+  "wall_colour": "dark",
+  "wall_hex": "#2f3237",
+  "windows": "t-window"
+ },
+ "0363100012123944": {
+  "balconies": [
+   1,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "arched double doorway; buff brick with decorative corbel motifs",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012123944",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#b3a488",
+  "windows": "t-window"
+ },
+ "0363100012124011": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "plain flat top with hoisting beam; stone lintels on top floor",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012124011",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8c6d63",
+  "windows": "t-window"
+ },
+ "0363100012124449": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "asymmetric pointed gable on right with hoisting beam; front garden with hedge",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012124449",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8f6f67",
+  "windows": "t-window"
+ },
+ "0363100012124673": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "stone-framed centre doorway with decorative fanlight; right side partly behind tree",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012124673",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8a5f4d",
+  "windows": "t-window"
+ },
+ "0363100012125930": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "decorative light brick bands, striped lintels, and diamond motifs under cornice",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012125930",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6c63",
+  "windows": "t-window"
+ },
+ "0363100012121675": {
+  "balconies": [
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 5,
+  "cornice": "none",
+  "different": "moving lift ladder against right bay, diamond attic windows",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012121675",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#b8ad94",
+  "windows": "casement"
+ },
+ "0363100012121710": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "asymmetrical front with pointed gable on right and balconies on left",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012121710",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8a6860",
+  "windows": "t-window"
+ },
+ "0363100012122272": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "large climbing vine on left-centre, streetlight pole in front",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012122272",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a7066",
+  "windows": "t-window"
+ },
+ "0363100012122929": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "none",
+  "different": "large tree blocks right half of upper storeys",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012122929",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "bays",
+   "windows",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e564c",
+  "windows": "casement"
+ },
+ "0363100012122938": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": null,
+  "different": "large tree hides most of upper storeys and roof edge, raised entrance with steps",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012122938",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": 2,
+  "top": null,
+  "unsure": [
+   "storeys",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#875d52",
+  "windows": null
+ },
+ "0363100012131291": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "Amsterdam School style with pointed-arch doorway and leaded upper panes",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012131291",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "flat",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6b473a",
+  "windows": "t-window"
+ },
+ "0363100012131367": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 5,
+  "cornice": "heavy",
+  "different": "stuccoed centre section on lower two floors; large rental banners on first floor",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012131367",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6e63",
+  "windows": "t-window"
+ },
+ "0363100012132257": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 5,
+  "cornice": "heavy",
+  "different": "wide six-light dormer; white roller shutters on ground-floor windows",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012132257",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#786b60",
+  "windows": "t-window"
+ },
+ "0363100012132314": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "stone-clad ground floor; sculpted white festoons under second-floor windows",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012132314",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6b60",
+  "windows": "t-window"
+ },
+ "0363100012132848": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "half-sunk basement with iron railing; sculpted festoons under top-floor windows",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012132848",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#80645b",
+  "windows": "t-window"
+ },
+ "0363100012126017": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "chamfered corner painted white on lower storeys; open exterior stair on right",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012126017",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "flat",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8d7c73",
+  "windows": "t-window"
+ },
+ "0363100012126885": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "excavator in front of ground floor; painted white and red timber gable",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012126885",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "point",
+  "unsure": [
+   "wall"
+  ],
+  "wall": "stone",
+  "wall_colour": "grey",
+  "wall_hex": "#9a9b99",
+  "windows": "t-window"
+ },
+ "0363100012127853": {
+  "balconies": [
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "right bay rises one storey higher than main cornice; leaded glass in top lights",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012127853",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7c6a61",
+  "windows": "t-window"
+ },
+ "0363100012129826": {
+  "balconies": [
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "large tree obscures much of the upper front and roof; right bay rises one storey higher",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012129826",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "cornice",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6b61",
+  "windows": "t-window"
+ },
+ "0363100012131286": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": null,
+  "different": "dense tree hides the left half and top of the front; raised entrance on steps with half-sunk basement below",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012131286",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "balconies",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7c5d52",
+  "windows": "t-window"
+ },
+ "0363100012133086": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": "diamond stone motifs under windows",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012133086",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 5,
+  "top": null,
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e54",
+  "windows": "t-window"
+ },
+ "0363100012133383": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012133383",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#5c4e46",
+  "windows": "t-window"
+ },
+ "0363100012133971": {
+  "balconies": [
+   1,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "Amsterdam School brick with curved turret over stair",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012133971",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "grey",
+  "wall_hex": "#8c8a84",
+  "windows": "t-window"
+ },
+ "0363100012134189": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "large curved-top dormer, half-sunk basement",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012134189",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a7362",
+  "windows": "t-window"
+ },
+ "0363100012134429": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "brick arched entrance",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012134429",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "flat",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#5e3a32",
+  "windows": "t-window"
+ },
+ "0363100012134755": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2,
+   3
+  ],
+  "bays": 4,
+  "cornice": "simple",
+  "different": "raised brick attic on left with hoisting beam",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012134755",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "top",
+   "cornice",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9a8472",
+  "windows": "t-window"
+ },
+ "0363100012135946": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "decorative tiled panels between storeys and striped awnings",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012135946",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c6d62",
+  "windows": "t-window"
+ },
+ "0363100012136080": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012136080",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e635b",
+  "windows": "t-window"
+ },
+ "0363100012136130": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "diamond-mullioned top lights and heavy white banding on ground floor",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012136130",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "bands"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d635d",
+  "windows": "t-window"
+ },
+ "0363100012138135": {
+  "balconies": [
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "two-storey bay window topped by a balcony, plus staggered balcony on right",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012138135",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#78655e",
+  "windows": "t-window"
+ },
+ "0363100012138291": {
+  "balconies": [
+   3
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 5,
+  "cornice": "bracketed",
+  "different": "raised fifth-storey section on right with hoist beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012138291",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b6c5a",
+  "windows": "t-window"
+ },
+ "0363100012138601": {
+  "balconies": null,
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": null,
+  "different": "largely obscured by a street tree",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012138601",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "bays",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a7665",
+  "windows": "t-window"
+ },
+ "0363100012138687": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "none",
+  "different": "asymmetric brick facade with projecting left wing and roof scaffolding",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012138687",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8e7b63",
+  "windows": "t-window"
+ },
+ "0363100012138696": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 5,
+  "cornice": "simple",
+  "different": "round window in left gable, two doors with round fanlights",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012138696",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7c746a",
+  "windows": "t-window"
+ },
+ "0363100012140478": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "upper right side obscured by a street tree",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012140478",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#785c51",
+  "windows": "casement"
+ },
+ "0363100012141671": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "asymmetric front with large gabled left half and lower tiled roof with dormer on right",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012141671",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "point",
+  "unsure": [
+   "top",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a5449",
+  "windows": "casement"
+ },
+ "0363100012141867": {
+  "balconies": null,
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": null,
+  "different": "large tree obscures upper storeys and roofline",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012141867",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "bays",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5d52",
+  "windows": "t-window"
+ },
+ "0363100012142224": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "no street door; striped awnings over lower windows",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012142224",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "eaves",
+  "unsure": [
+   "cornice",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8b5e4b",
+  "windows": "large-pane"
+ },
+ "0363100012143203": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012143203",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012144303": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   2
+  ],
+  "bays": null,
+  "cornice": null,
+  "different": "covered in scaffolding; raised entrance steps on right",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012144303",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "door",
+   "balconies",
+   "bay_windows",
+   "bands"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5a4d",
+  "windows": null
+ },
+ "0363100012147177-1": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "blind windows on upper floors, central gable with lunette window",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012147177-1",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#756a60",
+  "windows": "t-window"
+ },
+ "0363100012147177-2": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "central gable with lunette window, corner building with white awning",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012147177-2",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#756a60",
+  "windows": "t-window"
+ },
+ "0363100012147298": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central brick hoisting dormer, corner shop",
+  "door": "none",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012147298",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#75685d",
+  "windows": "t-window"
+ },
+ "0363100012149520": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "brick hoisting dormer with beam, ironwork balconies on stone brackets",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012149520",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d7367",
+  "windows": "t-window"
+ },
+ "0363100012150046": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "two tall cypress trees flanking the entrance, twin arched dormers",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012150046",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#9a6c58",
+  "windows": "t-window"
+ },
+ "0363100012144606": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "diamond-mullioned top-floor windows",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012144606",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "flat",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#9a8b73",
+  "windows": "t-window"
+ },
+ "0363100012144810": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 1,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "none",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012144810",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c7d75",
+  "windows": "t-window"
+ },
+ "0363100012145293": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "simple",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012145293",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a5448",
+  "windows": "sash"
+ },
+ "0363100012145619": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "none",
+  "different": "large pointed gable on right half; estate agent sign",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012145619",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "fronts",
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#927c6c",
+  "windows": "t-window"
+ },
+ "0363100012146221": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "large tree obscures most of upper front",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012146221",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "eaves",
+  "unsure": [
+   "fronts",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8e7b6e",
+  "windows": "t-window"
+ },
+ "0363100012153223-1": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": "mostly hidden behind trees and a hedge",
+  "door": null,
+  "fronts": 1,
+  "ground": null,
+  "photo": "0363100012153223-1",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "orange",
+  "wall_hex": "#b87a60",
+  "windows": null
+ },
+ "0363100012153223-2": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": "none",
+  "different": "blue-and-white mural of classical figures under overhanging eaves, partly hidden by trees",
+  "door": null,
+  "fronts": 1,
+  "ground": null,
+  "photo": "0363100012153223-2",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": null,
+  "top": "eaves",
+  "unsure": [
+   "wall_colour",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "orange",
+  "wall_hex": "#b5745a",
+  "windows": null
+ },
+ "0363100012153337": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "raised left bay with hoisting beam; half-sunk basement; iron wall anchors",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012153337",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e6156",
+  "windows": "t-window"
+ },
+ "0363100012153606": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": "upper storeys hidden by a large tree; half-sunk basement; arched entrance porch",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012153606",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d5848",
+  "windows": null
+ },
+ "0363100012153747": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "raised brick attic gable on left two bays with corner piers",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012153747",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "step",
+  "unsure": [
+   "top",
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6055",
+  "windows": "t-window"
+ },
+ "0363100012151460": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "central arched gable with balcony; clinic sign over door",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012151460",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6b4c45",
+  "windows": "t-window"
+ },
+ "0363100012151549": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "large tree blocks centre and top; tall stairwell window over stone porch",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012151549",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "top",
+   "cornice",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#a89f91",
+  "windows": "t-window"
+ },
+ "0363100012151883": {
+  "balconies": [
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "frieze",
+  "different": "garage door on ground floor; sloping glass roof; full-width balconies",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012151883",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 5,
+  "top": "cornice",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d5c4f",
+  "windows": "t-window"
+ },
+ "0363100012152421": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "half-sunk basement; large tree hides upper left; white timber bay window",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012152421",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#78695e",
+  "windows": "t-window"
+ },
+ "0363100012152519": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "white shell ornaments over first-floor windows; hoist beam on dormer",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012152519",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#9c5a3c",
+  "windows": "t-window"
+ },
+ "0363100012154036": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": null,
+  "different": "Arched double porch on left; two-storey bay window on right",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012154036",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#a07d6a",
+  "windows": "t-window"
+ },
+ "0363100012154156": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "Central dormer with hoist beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012154156",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7a6e",
+  "windows": "t-window"
+ },
+ "0363100012154268": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012154268",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d4435",
+  "windows": "t-window"
+ },
+ "0363100012154327": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "Central brick dormer with hoist beam; ornate iron balconies",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012154327",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#82796c",
+  "windows": "t-window"
+ },
+ "0363100012154652-1": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "Blind bricked-up window niches on right; building continues past right edge",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012154652-1",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "eaves",
+  "unsure": [
+   "ground",
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#806a64",
+  "windows": "t-window"
+ },
+ "0363100012154652-2": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012154652-2",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012155335": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central hoisting gable with beam, dark painted ground floor",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012155335",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a7d6d",
+  "windows": "t-window"
+ },
+ "0363100012155366": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "ornate arched doorway, central hoisting dormer",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012155366",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6b62",
+  "windows": "t-window"
+ },
+ "0363100012155476": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": null,
+  "bays": 2,
+  "cornice": null,
+  "different": "upper facade and roof hidden by large tree",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012155476",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "bays",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c7a6b",
+  "windows": "t-window"
+ },
+ "0363100012155524": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012155524",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012156365": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "semi-sunken shop under raised ground floor, hoisting beam on dormer",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012156365",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a5b52",
+  "windows": "sash"
+ },
+ "0363100012156572": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "none",
+  "different": "pointed gable with finial on left, pointed-arch gable window, obscured by tree",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012156572",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "point",
+  "unsure": [
+   "top",
+   "storeys",
+   "balconies",
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6e4c41",
+  "windows": "t-window"
+ },
+ "0363100012156718": {
+  "balconies": [
+   3
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "two-storey central bay window topped by balcony, stained glass top lights",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012156718",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6b5046",
+  "windows": "t-window"
+ },
+ "0363100012156747": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "none",
+  "different": "ANNO 1896 gable with oculi and hoisting beam, two-storey bay window",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012156747",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "neck",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d5247",
+  "windows": "t-window"
+ },
+ "0363100012156857": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "decorative brick corbel cornice, tiled tympanums above windows",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012156857",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c7a6b",
+  "windows": "t-window"
+ },
+ "0363100012155709": {
+  "balconies": [
+   2,
+   3,
+   4
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012155709",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 5,
+  "top": "cornice",
+  "unsure": [
+   "roof",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9c8574",
+  "windows": "t-window"
+ },
+ "0363100012155710-1": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": null,
+  "cornice": "none",
+  "different": "stone plaque over arched gate; partly obscured by tree",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012155710-1",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "top",
+   "windows",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#786961",
+  "windows": "sash"
+ },
+ "0363100012155710-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "none",
+  "different": "one-storey side wing on right; playground in front",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012155710-2",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#786961",
+  "windows": "t-window"
+ },
+ "0363100012156230": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "central raised brick top bay with hoist beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012156230",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d6b66",
+  "windows": "t-window"
+ },
+ "0363100012156284": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "asymmetric top with roof terrace on right and lower dormer on left; stone ground floor",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012156284",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "stucco",
+  "wall_colour": "white",
+  "wall_hex": "#e3e2d8",
+  "windows": "t-window"
+ },
+ "0363100012157374": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "white bay window with balcony above and ornate hoisting dormer",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157374",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5a52",
+  "windows": "t-window"
+ },
+ "0363100012157421": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "asymmetric villa-style front with recessed loggia and left gable",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157421",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "eaves",
+  "unsure": [
+   "top",
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a635a",
+  "windows": "t-window"
+ },
+ "0363100012157533": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "three stacked central balconies and brick hoisting gable",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157533",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8c523e",
+  "windows": "t-window"
+ },
+ "0363100012157545": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "large tree hides left and top centre of front",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157545",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "top",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#87584c",
+  "windows": "t-window"
+ },
+ "0363100012157556": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157556",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a6f63",
+  "windows": "t-window"
+ },
+ "0363100012157000": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": null,
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157000",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "wall"
+  ],
+  "wall": "painted-brick",
+  "wall_colour": "dark",
+  "wall_hex": "#3d4043",
+  "windows": "t-window"
+ },
+ "0363100012157072-1": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 2,
+  "cornice": "none",
+  "different": "wide blank left wall with iron anchors, striped awning",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157072-1",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "spout",
+  "unsure": [
+   "storeys",
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a685f",
+  "windows": "t-window"
+ },
+ "0363100012157072-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "none",
+  "different": "one-storey wing with roof-terrace balustrade, continues left",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157072-2",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": 1,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a685f",
+  "windows": null
+ },
+ "0363100012157146": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "half-sunk basement, central brick dormer with hoist beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157146",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7d70",
+  "windows": "t-window"
+ },
+ "0363100012157286": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": null,
+  "different": "stained glass in bay window top lights, large tree in front",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157286",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7b6b",
+  "windows": "t-window"
+ },
+ "0363100012157576": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "pierced stone parapet, triangular oriel bay window, pointed arch over ground window",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157576",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "stone",
+  "wall_colour": "grey",
+  "wall_hex": "#9c9e95",
+  "windows": "sash"
+ },
+ "0363100012157586": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "arched ground-floor openings, roof terrace behind gable",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157586",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "spout",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "orange",
+  "wall_hex": "#b87e62",
+  "windows": "t-window"
+ },
+ "0363100012157605": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central brick gable rising through cornice",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157605",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5950",
+  "windows": "sash"
+ },
+ "0363100012157736": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "half-sunk basement storey, large tree in front",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012157736",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d564c",
+  "windows": "sash"
+ },
+ "0363100012157809": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "white rusticated vertical pilasters and centre bay, van blocks ground floor",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012157809",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "painted-brick",
+  "wall_colour": "dark",
+  "wall_hex": "#363b3e",
+  "windows": "t-window"
+ },
+ "0363100012157890": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "raised flat-topped right bay",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012157890",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7c5a4a",
+  "windows": "t-window"
+ },
+ "0363100012158164": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012158164",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5246",
+  "windows": "t-window"
+ },
+ "0363100012158545": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012158545",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#786356",
+  "windows": "t-window"
+ },
+ "0363100012158618": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   2
+  ],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "top storey is white stucco",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012158618",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a493c",
+  "windows": "t-window"
+ },
+ "0363100012159008": {
+  "balconies": [
+   0,
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": null,
+  "different": "heavy ivy covering right side and top",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012159008",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": null,
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#755f52",
+  "windows": "t-window"
+ },
+ "0363100012159048": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central dormer with hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012159048",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8c7d70",
+  "windows": "t-window"
+ },
+ "0363100012159273": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "arched doorway and white window blocks",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012159273",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "painted-brick",
+  "wall_colour": "dark",
+  "wall_hex": "#36383b",
+  "windows": "t-window"
+ },
+ "0363100012159287-1": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "simple",
+  "different": "patterned brick frieze under cornice",
+  "door": "several",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012159287-1",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7362",
+  "windows": "t-window"
+ },
+ "0363100012159287-2": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "simple",
+  "different": "patterned brick frieze under cornice, white shopfront on right",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012159287-2",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "roof",
+   "ground",
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7362",
+  "windows": "t-window"
+ },
+ "0363100012160086": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "white wooden gable with overhanging eaves",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012160086",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "point",
+  "unsure": [
+   "wall_colour"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#a68968",
+  "windows": "t-window"
+ },
+ "0363100012160500": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central gable with hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012160500",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a4a3a",
+  "windows": "t-window"
+ },
+ "0363100012160548-1": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012160548-1",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012160548-2": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012160548-2",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012160803": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012160803",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6a5e",
+  "windows": "t-window"
+ },
+ "0363100012160960": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "simple",
+  "different": "ivy on ground floor; French balcony on top floor",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012160960",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "balconies",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8a7364",
+  "windows": "t-window"
+ },
+ "0363100012160976": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "tall central pointed brick dormer with timber gable",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012160976",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#72675a",
+  "windows": "large-pane"
+ },
+ "0363100012161081": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "twin 1886 neo-Renaissance fronts with decorative tile arches",
+  "door": "right",
+  "fronts": 2,
+  "ground": "shop",
+  "photo": "0363100012161081",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "neck",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6e3b30",
+  "windows": "t-window"
+ },
+ "0363100012161158-1": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": null,
+  "different": "mostly blank wall and tall wooden tower on left, building front starts at right",
+  "door": null,
+  "fronts": 1,
+  "ground": "warehouse",
+  "photo": "0363100012161158-1",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "wall_colour",
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "white",
+  "wall_hex": "#e8e4d8",
+  "windows": null
+ },
+ "0363100012161158-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "wide converted warehouse with modern cantilevered roof canopy over set-back floor",
+  "door": null,
+  "fronts": 1,
+  "ground": "warehouse",
+  "photo": "0363100012161158-2",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "wall_colour",
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "white",
+  "wall_hex": "#ebe8de",
+  "windows": "large-pane"
+ },
+ "0363100012161158-3": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": "bracketed",
+  "different": "right end of wide converted warehouse with slightly taller right section",
+  "door": "left",
+  "fronts": 1,
+  "ground": "warehouse",
+  "photo": "0363100012161158-3",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "wall_colour",
+   "ground",
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "white",
+  "wall_hex": "#ebe8de",
+  "windows": "large-pane"
+ },
+ "0363100012161355": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "arched upper windows, central brick dormer with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012161355",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#a36048",
+  "windows": "t-window"
+ },
+ "0363100012161390": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": "upper storeys and roof hidden by large tree",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012161390",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "bays"
+  ],
+  "wall": "painted-brick",
+  "wall_colour": "dark",
+  "wall_hex": "#2e3133",
+  "windows": "t-window"
+ },
+ "0363100012161406": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "street signs on facade, hoisting beam on left",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012161406",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "wall_colour",
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#9a9187",
+  "windows": "t-window"
+ },
+ "0363100012161526": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "street lamp in front, strong sun glare at roofline",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012161526",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6e4c42",
+  "windows": "t-window"
+ },
+ "0363100012161690": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012161690",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6b483d",
+  "windows": "t-window"
+ },
+ "0363100012162700": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "brick hoisting dormer breaking cornice, carved keystones",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012162700",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#9a6550",
+  "windows": "sash"
+ },
+ "0363100012162937": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "ornate white hoisting dormer, leaded glass in bay window",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012162937",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5d54",
+  "windows": "sash"
+ },
+ "0363100012163036": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "corbelled arch frieze, polychrome window arches",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163036",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8f6253",
+  "windows": "t-window"
+ },
+ "0363100012163058": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "skylights along mansard roof",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163058",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6255",
+  "windows": "sash"
+ },
+ "0363100012163213": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "brick hoisting dormer breaking cornice, raised entrance steps",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163213",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7c6d63",
+  "windows": "sash"
+ },
+ "0363100012161969": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "tall central brick gable dormer with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012161969",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e55",
+  "windows": "t-window"
+ },
+ "0363100012161974": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "central brick dormer with finial and rainbow flag on balcony",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012161974",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8a5a4a",
+  "windows": "t-window"
+ },
+ "0363100012162260": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "ornate white central dormer and leaded glass in bay window",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012162260",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#695d54",
+  "windows": "t-window"
+ },
+ "0363100012162522": {
+  "balconies": null,
+  "bands": null,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": null,
+  "door": null,
+  "fronts": null,
+  "ground": null,
+  "photo": "0363100012162522",
+  "roof": null,
+  "shows_front": false,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": null,
+  "wall_colour": null,
+  "wall_hex": null,
+  "windows": null
+ },
+ "0363100012162673": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "patterned brick panel under bay window and central brick dormer with hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012162673",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d5a4f",
+  "windows": "t-window"
+ },
+ "0363100012163247": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central brick gable dormer with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163247",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5d52",
+  "windows": "t-window"
+ },
+ "0363100012163546": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "heavy",
+  "different": "ornate white central dormer with hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163546",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#5c5048",
+  "windows": "t-window"
+ },
+ "0363100012163635": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "hoisting beam on central dormer",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163635",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#a68b76",
+  "windows": "t-window"
+ },
+ "0363100012163744-1": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "simple",
+  "different": "left half has three tall blind brick arches",
+  "door": "none",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012163744-1",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#e8dfaa",
+  "windows": "t-window"
+ },
+ "0363100012163744-2": {
+  "balconies": [
+   1
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 5,
+  "cornice": "none",
+  "different": "five small arched windows on top floor, hoisting beam",
+  "door": "right",
+  "fronts": 2,
+  "ground": "shop",
+  "photo": "0363100012163744-2",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "fronts"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#e8dfaa",
+  "windows": "t-window"
+ },
+ "0363100012163900": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central pointed gable dormer with hoist beam; half-sunk basement",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012163900",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#5c4a40",
+  "windows": "t-window"
+ },
+ "0363100012163913": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "frieze",
+  "different": "blind central bay on first floor",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012163913",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a493c",
+  "windows": "t-window"
+ },
+ "0363100012164039": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "central stepped brick gablet; left side hidden by tree",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012164039",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8b6355",
+  "windows": "t-window"
+ },
+ "0363100012164333": {
+  "balconies": [
+   3
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "none",
+  "different": "two-storey white bay window; Amsterdam School entrance surround",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012164333",
+  "roof": "set-back",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#745d50",
+  "windows": "t-window"
+ },
+ "0363100012164523": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "frieze",
+  "different": "round-arched first-floor windows; left half hidden by tree",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012164523",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "orange",
+  "wall_hex": "#b56c4c",
+  "windows": "t-window"
+ },
+ "0363100012164557": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "frieze",
+  "different": null,
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012164557",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "dark",
+  "wall_hex": "#363432",
+  "windows": "sash"
+ },
+ "0363100012164703": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "heavy",
+  "different": "arched central top window",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012164703",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8b6b5e",
+  "windows": "t-window"
+ },
+ "0363100012164883": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "corner bay window on rows 1 and 2; projecting white brasserie conservatory",
+  "door": "none",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012164883",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d4e43",
+  "windows": "t-window"
+ },
+ "0363100012165579": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "none",
+  "different": "recessed loggias with column on row 2; tree covers upper right",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012165579",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 4,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "roof",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#9a8778",
+  "windows": "t-window"
+ },
+ "0363100012165731": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "heavy",
+  "different": "central brick dormer with hoisting beam and white pediment",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012165731",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7e7366",
+  "windows": "t-window"
+ },
+ "0363100012165962": {
+  "balconies": [
+   3
+  ],
+  "bands": true,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 2,
+  "cornice": "simple",
+  "different": "two-storey bay window topped by ornate gable turret",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012165962",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "dark",
+  "wall_hex": "#3b3430",
+  "windows": "t-window"
+ },
+ "0363100012166069": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "left-side pointed gable, stone plaque",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012166069",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6e66",
+  "windows": "t-window"
+ },
+ "0363100012166121": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012166121",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#5c3d35",
+  "windows": "t-window"
+ },
+ "0363100012166179": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": null,
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012166179",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "roof"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e635b",
+  "windows": "t-window"
+ },
+ "0363100012166268": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "small-paned transoms, dark painted ground floor",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012166268",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6f655c",
+  "windows": "t-window"
+ },
+ "0363100012166754": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "hoisting dormer and balcony banner",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012166754",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#967867",
+  "windows": "t-window"
+ },
+ "0363100012166772": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "checkerboard tympanums above windows",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012166772",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#a48977",
+  "windows": "t-window"
+ },
+ "0363100012166813-1": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": null,
+  "cornice": null,
+  "different": "corner bay window on column, building continues right",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012166813-1",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "storeys"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6c64",
+  "windows": "t-window"
+ },
+ "0363100012166813-2": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": null,
+  "cornice": null,
+  "different": "low right wing with white wooden conservatory",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012166813-2",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6c64",
+  "windows": "t-window"
+ },
+ "0363100012166864": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "tall brick hoisting dormer on left bay, recessed tiled porch",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012166864",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8e7667",
+  "windows": "t-window"
+ },
+ "0363100012166897": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "Neo-Renaissance gable with hoisting beam; ground floor under renovation",
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012166897",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "step",
+  "unsure": [
+   "top",
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8b5a44",
+  "windows": "sash"
+ },
+ "0363100012167007": {
+  "balconies": [
+   2
+  ],
+  "bands": true,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "tall pointed central dormer with hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012167007",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8d7e71",
+  "windows": "sash"
+ },
+ "0363100012167040": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "asymmetric pointed gable with arched window on right",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012167040",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a635c",
+  "windows": "sash"
+ },
+ "0363100012167204": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 1,
+  "cornice": "none",
+  "different": "overhanging white timber gable truss and 'DR PENNY' sign",
+  "door": "centre",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012167204",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "point",
+  "unsure": [
+   "windows",
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6352",
+  "windows": "t-window"
+ },
+ "0363100012221439": {
+  "balconies": [],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "single-storey building with ornamental iron wall anchors and no street door",
+  "door": "none",
+  "fronts": 1,
+  "ground": "warehouse",
+  "photo": "0363100012221439",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 1,
+  "top": "step",
+  "unsure": [
+   "bays",
+   "top",
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7e6e60",
+  "windows": "casement"
+ },
+ "0363100012235883": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "tiled frieze, ornate door hood, hoisting beam",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012235883",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e5f52",
+  "windows": "t-window"
+ },
+ "0363100012235929": {
+  "balconies": [
+   3
+  ],
+  "bands": true,
+  "bay_windows": [
+   2
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": null,
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012235929",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a5347",
+  "windows": "t-window"
+ },
+ "0363100012236059": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "arched windows, yellow brick bands, hoisting beam",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012236059",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 2,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7d483a",
+  "windows": "t-window"
+ },
+ "0363100012236451": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "none",
+  "different": "blank brick wall on right, low left wing",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012236451",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "eaves",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6b5e58",
+  "windows": "t-window"
+ },
+ "0363100012236473": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 1,
+  "cornice": null,
+  "different": "narrow 1-bay front with white upper turret",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012236473",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": true,
+  "storeys": 3,
+  "top": null,
+  "unsure": [
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#6e6460",
+  "windows": "t-window"
+ },
+ "0363100012233412": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": null,
+  "different": null,
+  "door": "left",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012233412",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": null,
+  "unsure": [
+   "windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "buff",
+  "wall_hex": "#a08763",
+  "windows": "sash"
+ },
+ "0363100012233447": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "raised right bay with flat brick top",
+  "door": "right",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012233447",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a5c50",
+  "windows": "sash"
+ },
+ "0363100012233573": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "simple",
+  "different": "heavy light stone trim and bands, street lamp in front",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012233573",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "point",
+  "unsure": [
+   "bays"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#856b61",
+  "windows": "t-window"
+ },
+ "0363100012233611": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": null,
+  "cornice": null,
+  "different": "half-sunk basement, raised entrance labelled Warendorf, upper floors hidden by tree",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012233611",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "windows",
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#806358",
+  "windows": "t-window"
+ },
+ "0363100012233703": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "tall brick chimney pier on left, two-storey bay window",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012233703",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7a635d",
+  "windows": "t-window"
+ },
+ "0363100012236873": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "bracketed",
+  "different": "striped awnings, hoisting dormer on left",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012236873",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "bay_windows"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7a6864",
+  "windows": "t-window"
+ },
+ "0363100012237146": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": null,
+  "different": "tree hides upper storeys; half-sunk basement",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012237146",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": null,
+  "top": null,
+  "unsure": [],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#6e3a32",
+  "windows": null
+ },
+ "0363100012237213": {
+  "balconies": [
+   2
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 3,
+  "cornice": null,
+  "different": "tree hides top of left front",
+  "door": null,
+  "fronts": 2,
+  "ground": "shop",
+  "photo": "0363100012237213",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": null,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7c6358",
+  "windows": "t-window"
+ },
+ "0363100012237228": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 4,
+  "cornice": "bracketed",
+  "different": "bush hides ground floor; tall central dormer",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012237228",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "door"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#724038",
+  "windows": "t-window"
+ },
+ "0363100012237358-1": {
+  "balconies": null,
+  "bands": false,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": "none",
+  "different": "low front with glass conservatory, steps up on right, cut off",
+  "door": null,
+  "fronts": 1,
+  "ground": "warehouse",
+  "photo": "0363100012237358-1",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": null,
+  "storeys": 2,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "ground"
+  ],
+  "wall": "stucco",
+  "wall_colour": "white",
+  "wall_hex": "#e8eceb",
+  "windows": null
+ },
+ "0363100012236592": {
+  "balconies": [
+   1,
+   2
+  ],
+  "bands": false,
+  "bay_windows": [
+   1
+  ],
+  "bays": 3,
+  "cornice": "none",
+  "different": "asymmetric bell-stepped gable with hoist beam, full-width first-floor balcony, arched recessed porch",
+  "door": "left",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012236592",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "bell",
+  "unsure": [
+   "top",
+   "windows",
+   "small_panes"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#8b7a6b",
+  "windows": "t-window"
+ },
+ "0363100012236610-1": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": "frieze",
+  "different": "building continues past right edge; tree branches cover roof",
+  "door": null,
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012236610-1",
+  "roof": null,
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "cornice"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8c5646",
+  "windows": "t-window"
+ },
+ "0363100012236610-2": {
+  "balconies": null,
+  "bands": true,
+  "bay_windows": null,
+  "bays": null,
+  "cornice": "simple",
+  "different": "building continues past left edge; strong sunlight washes out upper wall",
+  "door": null,
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012236610-2",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "fronts",
+   "ground"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#8c5646",
+  "windows": "t-window"
+ },
+ "0363100012236703": {
+  "balconies": [
+   1,
+   2,
+   3
+  ],
+  "bands": false,
+  "bay_windows": [],
+  "bays": 6,
+  "cornice": "simple",
+  "different": "symmetrical six-bay double-fronted block with two shops and hoist beam on left dormer",
+  "door": "several",
+  "fronts": 1,
+  "ground": "shop",
+  "photo": "0363100012236703",
+  "roof": "dormers",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "fronts"
+  ],
+  "wall": "brick",
+  "wall_colour": "brown",
+  "wall_hex": "#7d6252",
+  "windows": "t-window"
+ },
+ "0363100012236712": {
+  "balconies": [
+   1
+  ],
+  "bands": true,
+  "bay_windows": [],
+  "bays": 2,
+  "cornice": "bracketed",
+  "different": "tall tree obscures left upper facade; ornate white pedimented door surround",
+  "door": "right",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012236712",
+  "roof": "mansard",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 3,
+  "top": "cornice",
+  "unsure": [
+   "balconies"
+  ],
+  "wall": "brick",
+  "wall_colour": "red-brown",
+  "wall_hex": "#7c584c",
+  "windows": "t-window"
+ },
+ "0363100012237358-2": {
+  "balconies": [],
+  "bands": false,
+  "bay_windows": [
+   1,
+   2
+  ],
+  "bays": 3,
+  "cornice": "simple",
+  "different": "corner side facade with horizontal stucco grooves and corner bay",
+  "door": "none",
+  "fronts": 1,
+  "ground": "house",
+  "photo": "0363100012237358-2",
+  "roof": "none",
+  "shows_front": true,
+  "small_panes": false,
+  "storeys": 4,
+  "top": "cornice",
+  "unsure": [
+   "door"
+  ],
+  "wall": "stucco",
+  "wall_colour": "white",
+  "wall_hex": "#eef0ef",
+  "windows": "t-window"
+ }
+}
