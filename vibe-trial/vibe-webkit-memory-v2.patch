@@ -1,0 +1,652 @@
+diff --git a/scripts/perf/webkit-memory.ts b/scripts/perf/webkit-memory.ts
+new file mode 100644
+index 0000000000..ded1a1ad28
+--- /dev/null
++++ b/scripts/perf/webkit-memory.ts
+@@ -0,0 +1,227 @@
++// Memory of a ride in WebKitGTK on Linux, as a phone with 2 GB (the typed replacement for the rough
++// .cache/webkit-memory/wk2.ts + tl.py + README.md). Serves <root>/public itself, opens /ride in MiniBrowser under
++// WebKitWebDriver with the phone answers injected (coarse pointer / hover:none, maxTouchPoints 5, the iPhone
++// userAgent) and every WebGL2 upload stubbed out, then samples RssAnon of the WebKitWebProcess every 120 ms: a value
++// every 5 s, the peak and its time, per visit. GPU uploads are stubbed, so about 300 MB is software drawing that an
++// iPhone does in another process. Needs on the Linux box: apt install webkit2gtk-driver libwebkit2gtk-4.1-0 xvfb
++//
++//   node --import tsx scripts/perf/webkit-memory.ts --root <checkout> --label <name> [--query 'startHold=0'] [--seconds 30] [--visits 1] [--slot 0]
++//   node --import tsx scripts/perf/webkit-memory.ts --root . --pairs 3 --query-a 'startHold=0' --query-b 'startHold=1'   # A B, B A, A B ... fresh browser per run, peaks then whole-MB medians
++//   node --import tsx scripts/perf/webkit-memory.ts --root . --heap --ram 2048    # one tl.py heap table per run, from that run's driver log, browser capped at 2048 MB
++//   node --import tsx scripts/perf/webkit-memory.ts --root . --finished-ground <folder> --state --smaps --keep --inject 'window.x=1'
++//
++// All options are named (--help lists them); it works in its own mkdtemp folder, removed at the end unless --keep.
++// Xvfb and WebKitWebDriver are waited for (the driver's port must answer within 10 s) and really exited (SIGTERM,
++// SIGKILL after 5 s) before the next browser starts; a missing program or one that dies during a run stops with one
++// clear line and exit 1 after cleaning up. --smaps writes smaps-<label>-<run or visit>.txt into the current folder.
++// One run differs from the next by up to 250 MB: with --pairs under 3 that noise is the difference, so compare at least
++// three pairs, or compare heaps (--heap). The pure parts live in webkitMemory.ts beside this file.
++import http from 'node:http';
++import fs from 'node:fs';
++import os from 'node:os';
++import path from 'node:path';
++import { spawn, execSync, type ChildProcess } from 'node:child_process';
++import type { AddressInfo } from 'node:net';
++import { HELP, heapTable, injectScript, median, pairOrder, parseArgs, procRoot, rssAnonMb, safeFileName, type Options } from './webkitMemory.ts';
++
++let opts: Options;
++try {
++  opts = parseArgs(process.argv.slice(2));
++} catch (e) {
++  console.error(`webkit-memory: ${e instanceof Error ? e.message : String(e)}`);
++  process.exit(2);
++}
++if (opts.help) {
++  console.log(HELP);
++  process.exit(0);
++}
++
++const T: Record<string, string> = { '.html': 'text/html', '.js': 'application/javascript', '.css': 'text/css', '.json': 'application/json', '.wasm': 'application/wasm', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.png': 'image/png', '.svg': 'image/svg+xml' };
++const INJECT = injectScript(opts.inject);
++const STATE_JS = 'const g=window.canalRecallGame,i=window.__canalPerf?.snapshot?.()??{};return [g?.state,g?.vectorMap?._ownGround?.stats?.cellsBuilt,i.models,(window.__errs||[]).slice(0,3)]';
++const PROC = procRoot(process.env);
++
++const srv = http.createServer((q, r) => {
++  const p = decodeURIComponent(q.url!.replace(/\?.*/, ''));
++  const f = opts.finishedGround && p.includes('/finished-ground/') ? p.replace(/.*finished-ground/, opts.finishedGround) : path.join(opts.root, 'public', p === '/ride' ? 'canal-drive/index.html' : p.startsWith('/data/') || p.startsWith('/canal-drive/') ? p : 'canal-drive' + p);
++  if (!fs.existsSync(f) || !fs.statSync(f).isFile()) return void r.writeHead(404).end();
++  let b = fs.readFileSync(f);
++  if (p === '/ride') b = Buffer.from(b.toString().replace(/<head[^>]*>/, m => m + INJECT));
++  r.writeHead(200, { 'content-type': T[path.extname(f)] ?? 'application/octet-stream', 'content-length': b.length });
++  r.end(b);
++});
++
++// Cleanup shared by the normal end and SIGINT/SIGTERM: stop the stand-in processes for real, close the server,
++// remove the temporary folder (unless --keep). Runs once.
++let live: { xv: ChildProcess; dr: ChildProcess } | null = null;
++let tmpDir: string | null = null;
++let cleaned = false;
++
++function exited(c: ChildProcess): Promise<void> {
++  return new Promise(res => {
++    if (c.exitCode !== null || c.signalCode !== null) return res();
++    c.once('exit', () => res());
++    c.once('close', () => res());
++  });
++}
++
++/** SIGTERM, wait for the 'exit' event of both, SIGKILL after 5 s. */
++async function stopProcs(xv: ChildProcess, dr: ChildProcess): Promise<void> {
++  const both = Promise.all([exited(xv), exited(dr)]);
++  xv.kill();
++  dr.kill();
++  const killer = setTimeout(() => { xv.kill('SIGKILL'); dr.kill('SIGKILL'); }, 5000);
++  await both;
++  clearTimeout(killer);
++}
++
++async function cleanup(): Promise<void> {
++  if (cleaned) return;
++  cleaned = true;
++  if (live) {
++    const p = live;
++    live = null;
++    await stopProcs(p.xv, p.dr);
++  }
++  srv.close();
++  if (tmpDir) {
++    const t = tmpDir;
++    tmpDir = null;
++    if (opts.keep) console.log(`kept ${t}`);
++    else fs.rmSync(t, { recursive: true, force: true });
++  }
++}
++process.on('SIGINT', () => void cleanup().then(() => process.exit(130)));
++process.on('SIGTERM', () => void cleanup().then(() => process.exit(143)));
++
++type Call = (m: string, u: string, b?: unknown) => Promise<unknown>;
++interface Rig { call: Call; S: string; js: (x: string) => Promise<unknown>; web: () => number[] }
++
++/**
++ * One browser on this slot: Xvfb + WebKitWebDriver + a session, `run` inside, then the session closed and both
++ * processes really exited (so the next browser can take the display and the port). A missing program, or one that
++ * exits by itself during the run, rejects with one clear line.
++ */
++async function withBrowser<T>(tag: string, port: number, run: (rig: Rig) => Promise<T>): Promise<T> {
++  const N = opts.slot, disp = 90 + N, wd = 5500 + N;
++  const home = path.join(tmpDir!, 'home' + N);
++  const env: NodeJS.ProcessEnv = { ...process.env, DISPLAY: ':' + disp, LIBGL_ALWAYS_SOFTWARE: '1', WEBKIT_DISABLE_COMPOSITING_MODE: '', HOME: home, no_proxy: '127.0.0.1', NO_PROXY: '127.0.0.1' };
++  if (opts.heap) env.JSC_logGC = '1';
++  if (opts.ramMb != null) env.JSC_forceRAMSize = String(opts.ramMb * 1024 * 1024);
++  fs.mkdirSync(home, { recursive: true });
++  const gcFd = fs.openSync(path.join(tmpDir!, 'gc-' + tag + '.log'), 'w');
++  const gcerrFd = fs.openSync(path.join(tmpDir!, 'gcerr-' + tag + '.log'), 'w');
++  const xv = spawn('Xvfb', [':' + disp, '-screen', '0', '1280x1024x24'], { stdio: 'ignore' });
++  const dr = spawn('WebKitWebDriver', ['--port=' + wd], { env, stdio: ['ignore', gcFd, gcerrFd] });
++  live = { xv, dr };
++  let stopping = false;
++  const problem = new Promise<never>((_, reject) => {
++    const fail = (msg: string) => { if (!stopping) { stopping = true; reject(new Error(msg)); } };
++    xv.on('error', () => fail('cannot start Xvfb (not installed or not in PATH) — install with: apt install webkit2gtk-driver libwebkit2gtk-4.1-0 xvfb'));
++    dr.on('error', () => fail('cannot start WebKitWebDriver (not installed or not in PATH) — install with: apt install webkit2gtk-driver libwebkit2gtk-4.1-0 xvfb'));
++    xv.on('exit', (c, s) => { if (!stopping) fail(`Xvfb exited by itself during the run (code ${c}, signal ${s})`); });
++    dr.on('exit', (c, s) => { if (!stopping) fail(`WebKitWebDriver exited by itself during the run (code ${c}, signal ${s})`); });
++  });
++  const state: { call?: Call; S?: string } = {};
++  try {
++    const work = (async (): Promise<T> => {
++      await new Promise(k => setTimeout(k, 1200));
++      const deadline = Date.now() + 10_000;
++      let up = false;
++      while (Date.now() < deadline) {
++        up = await fetch(`http://127.0.0.1:${wd}/status`).then(r => r.ok).catch(() => false);
++        if (up) break;
++        await new Promise(k => setTimeout(k, 200));
++      }
++      if (!up) throw new Error(`WebKitWebDriver did not answer on port ${wd} within 10 s`);
++      const call: Call = async (m, u, b) => { const r = await fetch(`http://127.0.0.1:${wd}${u}`, { method: m, body: b !== undefined ? JSON.stringify(b) : undefined }); return (await r.json() as { value: unknown }).value; };
++      const s = await call('POST', '/session', { capabilities: { alwaysMatch: { 'webkitgtk:browserOptions': { binary: '/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser', args: ['--automation'] } } } }) as { sessionId?: string };
++      if (!s.sessionId) throw new Error(`WebKitWebDriver gave no browser session: ${JSON.stringify(s)}`);
++      const S = '/session/' + s.sessionId;
++      state.call = call;
++      state.S = S;
++      const js = (x: string) => Promise.race([call('POST', S + '/execute/sync', { script: x, args: [] }).catch(() => null), new Promise(k => setTimeout(() => k('busy'), 700))]);
++      await call('POST', S + '/window/rect', { width: 393, height: 852 });
++      await call('POST', S + '/timeouts', { pageLoad: 300, script: 5000 });
++      const kids = (p: number): number[] => { try { return execSync(`pgrep -P ${p}`).toString().trim().split('\n').map(Number).flatMap(x => [x, ...kids(x)]); } catch { return []; } };
++      const web = () => kids(dr.pid!).filter(p => { try { return /WebKitWebPro/.test(fs.readFileSync(`${PROC}/${p}/comm`, 'utf8')); } catch { return false; } });
++      return await run({ call, S, js, web });
++    })();
++    return await Promise.race([work, problem]);
++  } finally {
++    stopping = true;
++    if (state.call && state.S) await state.call('DELETE', state.S).catch(() => {});
++    await stopProcs(xv, dr);
++    live = null;
++    fs.closeSync(gcFd);
++    fs.closeSync(gcerrFd);
++  }
++}
++
++/** One visit: navigate, sample RssAnon every 120 ms for --seconds, return the peak in MB. */
++async function oneVisit(rig: Rig, port: number, label: string, runId: string, query: string, v: number): Promise<number> {
++  const rss = (p: number) => { try { return rssAnonMb(fs.readFileSync(`${PROC}/${p}/status`, 'utf8')) ?? 0; } catch { return 0; } };
++  const t0 = Date.now();
++  void rig.call('POST', rig.S + '/url', { url: `http://127.0.0.1:${port}/ride?ride=free&travel=car&at=52.37437,4.88373,180&v=${v}${query ? '&' + query : ''}` }).catch(() => {});
++  let peak = 0, at = 0, last = 0, seen = false;
++  const out: string[] = [];
++  while (Date.now() - t0 < opts.seconds * 1000) {
++    const w = rig.web();
++    if (w.length) seen = true;
++    const m = Math.max(0, ...w.map(rss)), t = (Date.now() - t0) / 1000;
++    if (m > peak) { peak = m; at = t; }
++    if (t - last >= 5) {
++      last = t;
++      out.push(`${t.toFixed(0)}s ${Math.round(m)}${opts.state ? ' ' + JSON.stringify(await rig.js(STATE_JS)) : ''}`);
++    }
++    await new Promise(k => setTimeout(k, 120));
++  }
++  if (!seen) throw new Error(`no WebKitWebProcess was seen during ${label} ${runId} — nothing was measured`);
++  if (opts.smaps) {
++    const file = `smaps-${safeFileName(label)}-${safeFileName(runId)}.txt`;
++    fs.writeFileSync(file, fs.readFileSync(`${PROC}/${rig.web()[0]}/smaps`));
++    console.log(`smaps: ${path.resolve(file)}`);
++  }
++  console.log(`== ${label} ${runId}: peak ${Math.round(peak)} at ${at.toFixed(0)}s [pids ${rig.web()}] | ${out.join(' | ')}`);
++  return peak;
++}
++
++async function main(): Promise<void> {
++  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'webkit-memory-'));
++  tmpDir = tmp;
++  try {
++    await new Promise<void>(k => srv.listen(0, () => k()));
++    const port = (srv.address() as AddressInfo).port;
++    const tags: string[] = [];
++    if (opts.pairs !== null) {
++      const peaksA: number[] = [], peaksB: number[] = [], order = pairOrder(opts.pairs);
++      for (const [i, which] of order.entries()) {
++        const query = which === 'A' ? opts.queryA! : opts.queryB!;
++        const runId = `run ${i + 1} ${which}`, tag = `run${i + 1}${which}`;
++        tags.push(tag);
++        const peak = await withBrowser(tag, port, rig => oneVisit(rig, port, opts.label, runId, query, 0));
++        (which === 'A' ? peaksA : peaksB).push(peak);
++        console.log(`peak ${which} ${runId}: ${Math.round(peak)} MB`);
++      }
++      const medA = median(peaksA) ?? 0, medB = median(peaksB) ?? 0;
++      console.log(`peaks A: ${peaksA.map(x => Math.round(x)).join(', ')}`);
++      console.log(`peaks B: ${peaksB.map(x => Math.round(x)).join(', ')}`);
++      console.log(`median A ${Math.round(medA)} MB, median B ${Math.round(medB)} MB, difference (B - A) ${Math.round(medB - medA)} MB`);
++      if (opts.pairs < 3) console.log('warning: one run differs from the next by up to 250 MB; with fewer than 3 pairs that noise is the difference — compare at least three pairs, or compare heaps (--heap)');
++    } else {
++      const tag = `slot${opts.slot}`;
++      tags.push(tag);
++      await withBrowser(tag, port, async rig => {
++        for (let v = 0; v < opts.visits; v++) await oneVisit(rig, port, opts.label, `visit ${v + 1}`, opts.query, v);
++      });
++    }
++    if (opts.heap) for (const tag of tags) {
++      console.log(`== heap ${opts.label} ${tag}`);
++      console.log(heapTable(fs.readFileSync(path.join(tmp, 'gcerr-' + tag + '.log'), 'utf8')));
++    }
++  } finally {
++    await cleanup();
++  }
++}
++
++main().then(() => process.exit(0), e => { console.error(e instanceof Error ? e.message : String(e)); process.exit(1); });
+diff --git a/scripts/perf/webkitMemory.test.ts b/scripts/perf/webkitMemory.test.ts
+new file mode 100644
+index 0000000000..bca8a8c294
+--- /dev/null
++++ b/scripts/perf/webkitMemory.test.ts
+@@ -0,0 +1,183 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import vm from 'node:vm';
++import { HELP, heapTable, injectScript, median, pairOrder, parseArgs, parseGcLog, procRoot, rssAnonMb, safeFileName } from './webkitMemory.ts';
++
++test('defaults, and both --opt value and --opt=value forms', () => {
++  assert.deepEqual(parseArgs(['--root', '/x']), {
++    root: '/x', label: 'ride', query: '', seconds: 30, visits: 1, slot: 0, finishedGround: null, inject: '',
++    state: false, smaps: false, heap: false, ramMb: null, pairs: null, queryA: null, queryB: null, keep: false, help: false,
++  });
++  const o = parseArgs(['--root=/x', '--label=base', '--query=startHold=0', '--seconds=45', '--visits=2', '--slot=2',
++    '--finished-ground=/fg', '--inject=window.x=1', '--state', '--smaps', '--heap', '--ram=2048', '--keep']);
++  assert.deepEqual([o.root, o.label, o.query, o.seconds, o.visits, o.slot, o.finishedGround, o.inject, o.state, o.smaps, o.heap, o.ramMb, o.keep],
++    ['/x', 'base', 'startHold=0', 45, 2, 2, '/fg', 'window.x=1', true, true, true, 2048, true]);
++});
++
++test('an unknown option or a missing value stops with a clear message', () => {
++  assert.throws(() => parseArgs(['--root', '/x', '--bogus']), /unknown option --bogus/);
++  assert.throws(() => parseArgs(['positional']), /unknown argument "positional"/);
++  assert.throws(() => parseArgs(['--root']), /--root needs a value/);
++  assert.throws(() => parseArgs(['--root', '/x', '--state=1']), /--state takes no value/);
++  assert.throws(() => parseArgs([]), /missing --root/);
++});
++
++test('a bad number stops with a clear message', () => {
++  assert.throws(() => parseArgs(['--root', '/x', '--seconds', 'abc']), /--seconds expects a number, got "abc"/);
++  assert.throws(() => parseArgs(['--root', '/x', '--seconds', '0']), /--seconds expects a positive number/);
++  assert.throws(() => parseArgs(['--root', '/x', '--visits', '1.5']), /--visits expects a whole number/);
++  assert.throws(() => parseArgs(['--root', '/x', '--slot', '-1']), /--slot expects a whole number, got "-1"/);
++  assert.throws(() => parseArgs(['--root', '/x', '--pairs', '0']), /--pairs expects at least 1/);
++  assert.throws(() => parseArgs(['--root', '/x', '--ram', 'x']), /--ram expects a number/);
++  assert.equal(parseArgs(['--root', '/x', '--slot', '0', '--seconds', '1.5']).seconds, 1.5);
++});
++
++test('--pairs needs both queries, and the queries need --pairs', () => {
++  assert.throws(() => parseArgs(['--root', '/x', '--pairs', '3', '--query-a', 'a=1']), /--pairs needs both --query-a and --query-b/);
++  assert.throws(() => parseArgs(['--root', '/x', '--query-a', 'a=1', '--query-b', 'b=1']), /--query-a\/--query-b need --pairs/);
++  assert.throws(() => parseArgs(['--root', '/x', '--query-a', 'a=1']), /--query-a\/--query-b need --pairs/);
++  assert.throws(() => parseArgs(['--root', '/x', '--query-b', 'b=1']), /--query-a\/--query-b need --pairs/);
++  assert.throws(() => parseArgs(['--root', '/x', '--pairs', '2', '--query-a', 'a=1', '--query-b', 'b=1', '--visits', '2']), /--visits cannot be combined with --pairs/);
++  const o = parseArgs(['--root', '/x', '--pairs', '3', '--query-a', 'a=1', '--query-b', 'b=1']);
++  assert.equal(o.pairs, 3);
++  assert.equal(o.queryA, 'a=1');
++  assert.equal(o.queryB, 'b=1');
++});
++
++test('--help wins over everything and needs no --root', () => {
++  assert.deepEqual(parseArgs(['--help']), {
++    root: '', label: 'ride', query: '', seconds: 30, visits: 1, slot: 0, finishedGround: null, inject: '',
++    state: false, smaps: false, heap: false, ramMb: null, pairs: null, queryA: null, queryB: null, keep: false, help: true,
++  });
++  assert.equal(parseArgs(['--root', '/x', '--help']).help, true);
++  assert.match(HELP, /--pairs/);
++  assert.match(HELP, /--ram <mb>/);
++});
++
++test('the smallest allowed numbers are accepted', () => {
++  const o = parseArgs(['--root', '/x', '--seconds', '1', '--visits', '1', '--slot', '0', '--ram', '1']);
++  assert.deepEqual([o.seconds, o.visits, o.slot, o.ramMb], [1, 1, 0, 1]);
++  assert.equal(parseArgs(['--root', '/x', '--pairs', '1', '--query-a', 'a=1', '--query-b', 'b=1']).pairs, 1);
++});
++
++test('RssAnon of a status text, in MB; other lines ignored, absent line null', () => {
++  const status = 'Name:\tWebKitWebProcess\nRssAnon:\t  2048 kB\nRssFile:\t  999 kB\nRssAnonShmem:\t  7 kB\n';
++  assert.equal(rssAnonMb(status), 2);
++  assert.equal(rssAnonMb('RssAnon:   12345 kB\n'), 12345 / 1024);
++  assert.equal(rssAnonMb('Name:\tX\n'), null);
++});
++
++const GC_LOG = `@0.5 [GC<0xaaaa>: START Marking 20480kb
++@1.5 [GC<0xaaaa>: START Marking 30720kb
++@2.5 [GC<0xaaaa>: START Marking 20480kb
++@3.5 [GC<0xaaaa>: START Marking 40960kb
++@4.5 [GC<0xaaaa>: START Marking 51200kb
++@2.0 [GC<0xdeadbeefcafe>: START Marking 10240kb
++@6.5 [GC<0xdeadbeefcafe>: START Marking 20480kb
++noise between the lines
++`;
++
++test('the GC lines: grouped per heap, kB floor-divided to MB, order kept', () => {
++  const H = parseGcLog(GC_LOG);
++  assert.deepEqual([...H.keys()], ['0xaaaa', '0xdeadbeefcafe']);
++  assert.deepEqual(H.get('0xaaaa'), [{ t: 0.5, mb: 20 }, { t: 1.5, mb: 30 }, { t: 2.5, mb: 20 }, { t: 3.5, mb: 40 }, { t: 4.5, mb: 50 }]);
++  assert.deepEqual(H.get('0xdeadbeefcafe'), [{ t: 2, mb: 10 }, { t: 6.5, mb: 20 }]);
++  assert.equal(parseGcLog('@1.0 [GC<0x3>: START Marking 12345kb\n').get('0x3')![0].mb, 12);
++  assert.equal(parseGcLog('no gc here').size, 0);
++});
++
++test("tl.py's heap table, byte for byte (checked against python3 tl.py on the same log)", () => {
++  assert.equal(heapTable(GC_LOG), [
++    "first sizes {'0xaaaa': [20, 30, 20, 40], 'beefcafe': [10, 20]}",
++    't       0xaaaa  beefcafe',
++    '0            0         0',
++    '3           30        10',
++    '6           50         0',
++  ].join('\n'));
++  assert.equal(heapTable('nothing'), 'no GC lines in the log');
++});
++
++test('the heap table keeps the bucket edges: (s-3, s] per 3 s, and runs to the last GC (checked against python3 tl.py)', () => {
++  const log = '@0.0 [GC<0x1>: START Marking 61440kb\n@3.0 [GC<0x1>: START Marking 30720kb\n@20.5 [GC<0x2>: START Marking 10240kb\n';
++  assert.equal(heapTable(log), [
++    "first sizes {'0x1': [60, 30], '0x2': [10]}",
++    't          0x1       0x2',
++    '0           60         0',
++    '3           30         0',
++    '6            0         0',
++    '9            0         0',
++    '12           0         0',
++    '15           0         0',
++    '18           0         0',
++    '21           0        10',
++  ].join('\n'));
++});
++
++test('median: middle, mean of the two middle ones, null when empty', () => {
++  assert.equal(median([3, 1, 2]), 2);
++  assert.equal(median([1, 2, 3, 4]), 2.5);
++  assert.equal(median([5]), 5);
++  assert.equal(median([]), null);
++});
++
++test('the pairs run A B, then B A, then A B, ...', () => {
++  assert.deepEqual(pairOrder(1), ['A', 'B']);
++  assert.deepEqual(pairOrder(2), ['A', 'B', 'B', 'A']);
++  assert.deepEqual(pairOrder(3), ['A', 'B', 'B', 'A', 'A', 'B']);
++  assert.equal(pairOrder(4).filter(x => x === 'A').length, 4);
++});
++
++test('procRoot: /proc unless WEBKIT_MEMORY_PROC says otherwise', () => {
++  assert.equal(procRoot({}), '/proc');
++  assert.equal(procRoot({ WEBKIT_MEMORY_PROC: '/made/up' }), '/made/up');
++});
++
++test('safeFileName: runs of characters outside [A-Za-z0-9._-] become one _', () => {
++  assert.equal(safeFileName('a/b: c'), 'a_b_c');
++  assert.equal(safeFileName('run 1 A'), 'run_1_A');
++  assert.equal(safeFileName('plain-1.2_3'), 'plain-1.2_3');
++});
++
++test('the injected script really behaves like a phone (run in node:vm with stand-ins, not by reading its text)', () => {
++  const GL_STUBS = ['drawArrays', 'drawElements', 'drawArraysInstanced', 'drawElementsInstanced', 'drawRangeElements', 'drawBuffers', 'bufferData', 'bufferSubData', 'texImage2D', 'texImage3D', 'texSubImage2D', 'texSubImage3D', 'compressedTexImage2D', 'compressedTexImage3D', 'compressedTexSubImage2D', 'compressedTexSubImage3D', 'texStorage2D', 'texStorage3D', 'generateMipmap', 'renderbufferStorage', 'renderbufferStorageMultisample', 'blitFramebuffer', 'copyTexSubImage2D', 'copyTexSubImage3D'];
++  const calls: string[] = [];
++  class WebGL2RenderingContext {}
++  const proto = WebGL2RenderingContext.prototype as unknown as Record<string, unknown>;
++  for (const k of GL_STUBS) proto[k] = function () { calls.push(k); };
++  const handlers: Record<string, ((e: unknown) => void)[]> = {};
++  // window is the context global itself, so `window.__errs = []` also defines the bare __errs the listeners use
++  const sandbox: Record<string, unknown> = {
++    navigator, WebGL2RenderingContext,
++    matchMedia: (q: string) => ({ matches: false, media: q }),
++    addEventListener: (t: string, fn: (e: unknown) => void) => { (handlers[t] ??= []).push(fn); },
++  };
++  sandbox.window = sandbox;
++  const window = sandbox;
++  vm.createContext(sandbox);
++  // the stand-ins work before the injection
++  (proto.drawArrays as () => void)();
++  assert.deepEqual(calls, ['drawArrays']);
++  calls.length = 0;
++  vm.runInContext(injectScript('window.__extra = 42').replace(/^<script>/, '').replace(/<\/script>$/, ''), sandbox);
++  // phone answers: coarse pointer and hover:none say yes, anything else passes through
++  const mm = window.matchMedia as (q: string) => { matches: boolean };
++  assert.equal(mm('(pointer: coarse)').matches, true);
++  assert.equal(mm('(hover: none)').matches, true);
++  assert.equal(mm('(min-width: 100px)').matches, false);
++  assert.equal((navigator as { maxTouchPoints: number }).maxTouchPoints, 5);
++  assert.match((navigator as { userAgent: string }).userAgent, /iPhone; CPU iPhone OS 18_7/);
++  // the WebGL2 calls are stubbed on the prototype (not on window) and do nothing
++  for (const k of GL_STUBS) {
++    assert.equal(typeof proto[k], 'function', k);
++    (proto[k] as () => void).call(proto);
++    assert.equal((window as Record<string, unknown>)[k], undefined, k);
++  }
++  assert.deepEqual(calls, []);
++  // the error lists collect window errors and unhandled rejections (Array.from: __errs is a vm-realm array)
++  assert.deepEqual(Array.from(window.__errs as unknown[]), []);
++  handlers.error[0]({ message: 'boom' });
++  handlers.unhandledrejection[0]({ reason: 42 });
++  assert.deepEqual(Array.from(window.__errs as unknown[]), ['boom', '42']);
++  // the extra text ran inside the same script
++  assert.equal(window.__extra, 42);
++});
+diff --git a/scripts/perf/webkitMemory.ts b/scripts/perf/webkitMemory.ts
+new file mode 100644
+index 0000000000..cdbb8612c9
+--- /dev/null
++++ b/scripts/perf/webkitMemory.ts
+@@ -0,0 +1,224 @@
++/**
++ * The pure half of scripts/perf/webkit-memory.ts (the typed replacement for the rough .cache/webkit-memory/wk2.ts +
++ * tl.py): the named options, reading RssAnon out of a /proc/<pid>/status text, tl.py's GC log → heap table, the median,
++ * the A/B order of --pairs, and the script injected into /ride. No I/O here, so the tests exercise it all.
++ */
++
++/** Everything the driver needs, as named options (--seconds 30, --ram 2048, --state, ...). */
++export interface Options {
++  /** The checkout whose public/ is served. */
++  root: string;
++  /** Label in the result lines. */
++  label: string;
++  /** Extra query string for /ride (appended after the ride=free&travel=car&at=... part). */
++  query: string;
++  /** Seconds to sample each visit. */
++  seconds: number;
++  /** Visits per browser (single mode only). */
++  visits: number;
++  /** Slot: display :90+slot, WebDriver port 5500+slot. */
++  slot: number;
++  /** Serve /finished-ground/* from this folder instead (its `full` square and `touch` others). */
++  finishedGround: string | null;
++  /** Extra text appended inside the injected phone script. */
++  inject: string;
++  /** Append the game state (state, cellsBuilt, models, first errors) to each 5 s value. */
++  state: boolean;
++  /** Copy the WebKitWebProcess's smaps after each visit. */
++  smaps: boolean;
++  /** Print tl.py's heap table from the driver's stderr log (needs JSC_logGC=1 passed to the browser). */
++  heap: boolean;
++  /** JSC_forceRAMSize for the browser, in MB. */
++  ramMb: number | null;
++  /** --pairs N: run --query-a and --query-b alternately, N times each, fresh browser per run; null = single mode. */
++  pairs: number | null;
++  queryA: string | null;
++  queryB: string | null;
++  /** Keep the temporary folder instead of removing it. */
++  keep: boolean;
++  help: boolean;
++}
++
++const TEXT_OPTIONS = ['root', 'label', 'query', 'finished-ground', 'inject', 'query-a', 'query-b'] as const;
++const FLAG_OPTIONS = ['state', 'smaps', 'heap', 'keep', 'help'] as const;
++/** Whole-number options and their smallest allowed value. */
++const INT_OPTIONS: Record<string, number> = { visits: 1, slot: 0, pairs: 1 };
++/** Positive-real options (seconds may be fractional). */
++const REAL_OPTIONS = ['seconds', 'ram'] as const;
++type TextOption = (typeof TEXT_OPTIONS)[number];
++type FlagOption = (typeof FLAG_OPTIONS)[number];
++
++const isText = (n: string): n is TextOption => (TEXT_OPTIONS as readonly string[]).includes(n);
++const isFlag = (n: string): n is FlagOption => (FLAG_OPTIONS as readonly string[]).includes(n);
++const isInt = (n: string) => n in INT_OPTIONS;
++const isReal = (n: string): n is (typeof REAL_OPTIONS)[number] => (REAL_OPTIONS as readonly string[]).includes(n);
++const isKnown = (n: string) => isText(n) || isFlag(n) || isInt(n) || isReal(n);
++
++/** A number the option can take: whole and at least `min`, or a positive real. Returns the error text or null. */
++function numberError(name: string, raw: string): string | null {
++  if (isInt(name)) {
++    if (!/^\d+$/.test(raw)) return `--${name} expects a whole number, got "${raw}"`;
++    const n = Number(raw);
++    return n >= INT_OPTIONS[name] ? null : `--${name} expects at least ${INT_OPTIONS[name]}, got "${raw}"`;
++  }
++  if (!/^\d+(\.\d+)?$/.test(raw)) return `--${name} expects a number, got "${raw}"`;
++  const n = Number(raw);
++  return n > 0 ? null : `--${name} expects a positive number, got "${raw}"`;
++}
++
++/**
++ * Parse the named options. Both `--seconds 30` and `--seconds=30` work; flags take no value. An unknown option, a
++ * missing value or a bad number throws with a clear message (the driver turns that into exit 2).
++ */
++export function parseArgs(argv: readonly string[]): Options {
++  const text: Partial<Record<TextOption, string>> = {};
++  const flags = new Set<FlagOption>();
++  const nums: Partial<Record<string, number>> = {};
++  let i = 0;
++  while (i < argv.length) {
++    const a = argv[i++];
++    if (!a.startsWith('--') || a === '--') throw new Error(`unknown argument "${a}" (options are named, e.g. --seconds 30; see --help)`);
++    const eq = a.indexOf('=');
++    const name = eq !== -1 ? a.slice(2, eq) : a.slice(2);
++    if (!isKnown(name)) throw new Error(`unknown option --${name} (see --help)`);
++    if (isFlag(name)) {
++      if (eq !== -1) throw new Error(`--${name} takes no value`);
++      flags.add(name);
++      continue;
++    }
++    const value = eq !== -1 ? a.slice(eq + 1) : argv[i++];
++    if (value === undefined) throw new Error(`--${name} needs a value`);
++    if (isInt(name) || isReal(name)) {
++      const err = numberError(name, value);
++      if (err) throw new Error(err);
++      nums[name] = Number(value);
++    } else {
++      text[name as TextOption] = value;
++    }
++  }
++  if (flags.has('help')) return { root: '', label: 'ride', query: '', seconds: 30, visits: 1, slot: 0, finishedGround: null, inject: '', state: false, smaps: false, heap: false, ramMb: null, pairs: null, queryA: null, queryB: null, keep: false, help: true };
++  if (text.root === undefined) throw new Error('missing --root <checkout> (the folder whose public/ is served; see --help)');
++  const pairs = nums.pairs ?? null;
++  if (pairs !== null && (text['query-a'] === undefined || text['query-b'] === undefined)) throw new Error('--pairs needs both --query-a and --query-b');
++  if (pairs === null && (text['query-a'] !== undefined || text['query-b'] !== undefined)) throw new Error('--query-a/--query-b need --pairs N (each pair run is one visit, so --visits cannot be combined with --pairs)');
++  if (pairs !== null && nums.visits !== undefined) throw new Error('--visits cannot be combined with --pairs (each pair run is one visit)');
++  return {
++    root: text.root, label: text.label ?? 'ride', query: text.query ?? '', seconds: nums.seconds ?? 30,
++    visits: nums.visits ?? 1, slot: nums.slot ?? 0, finishedGround: text['finished-ground'] ?? null,
++    inject: text.inject ?? '', state: flags.has('state'), smaps: flags.has('smaps'), heap: flags.has('heap'),
++    ramMb: nums.ram ?? null, pairs, queryA: text['query-a'] ?? null, queryB: text['query-b'] ?? null,
++    keep: flags.has('keep'), help: false,
++  };
++}
++
++export const HELP = `webkit-memory: memory of a ride in WebKitGTK on Linux, as a phone
++(serves <root>/public itself, opens /ride in MiniBrowser under WebKitWebDriver with the phone
++answers injected and every WebGL2 upload stubbed, samples RssAnon of the WebKitWebProcess
++every 120 ms: a value every 5 s, the peak and its time, per visit).
++
++usage: node --import tsx scripts/perf/webkit-memory.ts --root <checkout> [options]
++  --root <dir>           checkout whose public/ is served (required)
++  --label <text>         label in the result lines (default "ride")
++  --query <qs>           extra query string for /ride (default none)
++  --seconds <n>          seconds to sample each visit (default 30)
++  --visits <n>           visits per browser, single mode (default 1)
++  --slot <n>             display :90+n, WebDriver port 5500+n (default 0; 2 runs two side by side)
++  --finished-ground <f> serve /finished-ground/* from this folder (full + touch squares)
++  --inject <js>          extra text inside the injected phone script
++  --state                append game state to each 5 s value
++  --smaps                copy the WebKitWebProcess's smaps after each visit
++  --heap                 print tl.py's heap table from the driver's log (sets JSC_logGC=1)
++  --ram <mb>             JSC_forceRAMSize for the browser, in MB
++  --pairs <n>            with --query-a/--query-b: run A and B alternately, n times each
++  --query-a <qs>         A's query (needs --pairs)
++  --query-b <qs>         B's query (needs --pairs)
++  --keep                 keep the temporary folder
++  --help                 this text
++
++examples:
++  node --import tsx scripts/perf/webkit-memory.ts --root . --label baseline --seconds 30
++  node --import tsx scripts/perf/webkit-memory.ts --root . --pairs 3 --query-a 'startHold=0' --query-b 'startHold=1'
++  node --import tsx scripts/perf/webkit-memory.ts --root . --heap --ram 2048 --label heap2g
++  node --import tsx scripts/perf/webkit-memory.ts --root . --finished-ground artifacts/ground --state --smaps --keep
++
++One run differs from the next by up to 250 MB: with --pairs under 3 that noise is the difference.
++Compare at least three pairs, or compare heaps (--heap).
++
++Environment: WEBKIT_MEMORY_PROC — read <pid>/comm, <pid>/status and <pid>/smaps from this folder
++instead of /proc (scripts/perf/webkitMemoryRun.test.ts points it at made-up proc files).`;
++
++/** RssAnon of a /proc/<pid>/status text, in MB (the kB field / 1024); null when the line is absent. */
++export function rssAnonMb(statusText: string): number | null {
++  const m = /RssAnon:\s+(\d+)/.exec(statusText);
++  return m ? Number(m[1]) / 1024 : null;
++}
++
++/** The folder whose <pid>/comm, <pid>/status and <pid>/smaps are read instead of /proc (the stand-in test sets it). */
++export function procRoot(env: { WEBKIT_MEMORY_PROC?: string }): string {
++  return env.WEBKIT_MEMORY_PROC ?? '/proc';
++}
++
++/** A name safe for a file name: every run of characters outside [A-Za-z0-9._-] becomes one _. */
++export function safeFileName(name: string): string {
++  return name.replace(/[^A-Za-z0-9._-]+/g, '_');
++}
++
++/** One GC line of the driver's log: heap id → (seconds since start, heap size in MB, kB floor-divided by 1024). */
++export interface GcSample { t: number; mb: number }
++
++export function parseGcLog(text: string): Map<string, GcSample[]> {
++  const H = new Map<string, GcSample[]>();
++  for (const m of text.matchAll(/@([\d.]+) \[GC<(0x\w+)>: START \w+ (\d+)kb/g)) {
++    const list = H.get(m[2]) ?? [];
++    list.push({ t: Number(m[1]), mb: Math.floor(Number(m[3]) / 1024) });
++    H.set(m[2], list);
++  }
++  return H;
++}
++
++/** tl.py's table over a GC log: first sizes per heap, then heap size (MB) per 3 s bucket. */
++export function heapTable(text: string): string {
++  const H = parseGcLog(text);
++  const ks = [...H.keys()];
++  if (!ks.length) return 'no GC lines in the log';
++  const firstSizes: Record<string, number[]> = {};
++  for (const k of ks) firstSizes[k.slice(-8)] = H.get(k)!.slice(0, 4).map(x => x.mb);
++  const dict = '{' + Object.entries(firstSizes).map(([k, v]) => `'${k}': [${v.join(', ')}]`).join(', ') + '}';
++  const lines = ['first sizes ' + dict, 't    ' + ks.map(k => k.slice(-8).padStart(9)).join(' ')];
++  const maxEnd = Math.max(...ks.map(k => H.get(k)![H.get(k)!.length - 1].t));
++  for (let s = 0; s < Math.floor(maxEnd) + 3; s += 3) {
++    const cells = ks.map(k => {
++      let best = 0;
++      for (const x of H.get(k)!) if (s - 3 < x.t && x.t <= s && x.mb > best) best = x.mb;
++      return String(best).padStart(9);
++    });
++    lines.push(String(s).padEnd(4) + ' ' + cells.join(' '));
++  }
++  return lines.join('\n');
++}
++
++/** Median of the values (mean of the two middle ones for an even count); null when empty. */
++export function median(values: readonly number[]): number | null {
++  if (!values.length) return null;
++  const s = [...values].sort((a, b) => a - b);
++  const mid = Math.floor(s.length / 2);
++  return s.length % 2 === 1 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
++}
++
++export type PairSide = 'A' | 'B';
++
++/** The order --pairs N runs: A B A B ..., except every other pair starts with B (A B, B A, A B, ...). */
++export function pairOrder(pairs: number): PairSide[] {
++  const out: PairSide[] = [];
++  for (let p = 0; p < pairs; p++) {
++    if (p % 2 === 0) out.push('A', 'B');
++    else out.push('B', 'A');
++  }
++  return out;
++}
++
++/** The script injected after <head> of /ride: phone answers, all WebGL2 uploads stubbed, the error lists, plus `extra`. */
++export function injectScript(extra: string): string {
++  return `<script>(()=>{const mm=window.matchMedia.bind(window);window.matchMedia=q=>{const m=mm(q);if(/coarse/.test(q)||/hover: *none/.test(q)){return new Proxy(m,{get:(t,k)=>k==='matches'?true:typeof t[k]==='function'?t[k].bind(t):t[k]})}return m};Object.defineProperty(navigator,'maxTouchPoints',{get:()=>5});Object.defineProperty(navigator,'userAgent',{get:()=>'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.1 Mobile/15E148 Safari/604.1'});
++const P=window.WebGL2RenderingContext&&WebGL2RenderingContext.prototype;if(P)for(const k of ['drawArrays','drawElements','drawArraysInstanced','drawElementsInstanced','drawRangeElements','drawBuffers','bufferData','bufferSubData','texImage2D','texImage3D','texSubImage2D','texSubImage3D','compressedTexImage2D','compressedTexImage3D','compressedTexSubImage2D','compressedTexSubImage3D','texStorage2D','texStorage3D','generateMipmap','renderbufferStorage','renderbufferStorageMultisample','blitFramebuffer','copyTexSubImage2D','copyTexSubImage3D'])P[k]=function(){};window.__errs=[];addEventListener('error',e=>__errs.push(e.message));addEventListener('unhandledrejection',e=>__errs.push(String(e.reason)));${extra}})()</script>`;
++}
