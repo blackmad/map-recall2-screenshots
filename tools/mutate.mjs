@@ -25,9 +25,10 @@ const add=(n,to,fn,a=n.getStart(),b=n.getEnd())=>M.push({a,b,to,fn,line:sf.getLi
   ts.forEachChild(n,c=>walk(c,fn));
 })(sf,'(top level)');
 let list=M.filter(m=>!only||only.includes(m.fn));const max=Number(opt('max')??400);if(list.length>max)list=list.filter((_,i)=>Math.floor(i*max/list.length)!==Math.floor((i-1)*max/list.length));
-const dir=path.dirname(mod),base=path.basename(mod,'.ts'),tag=`zz-mutant-${process.pid}`,made=new Set(),clean=()=>{for(const f of made)fs.rmSync(f,{force:true});};
+const dir=path.dirname(mod),base=path.basename(mod,'.ts'),tag=`zz-mutant-${process.pid}`,made=new Set(),live=new Set(),stop=p=>{try{process.kill(-p.pid,'SIGKILL');}catch{}},clean=()=>{for(const p of live)stop(p);for(const f of made)fs.rmSync(f,{force:true});};
 process.on('exit',clean);process.on('SIGINT',()=>process.exit(130));process.on('SIGTERM',()=>process.exit(143));
-const run=files=>new Promise(done=>{const p=spawn(process.execPath,['--import','tsx','--test',...files],{stdio:'ignore'}),t=setTimeout(()=>p.kill('SIGKILL'),20000);p.on('close',c=>{clearTimeout(t);done(c===0);});});
+// `node --test` runs each file in a child of its own, which outlives it: stop the whole group, or a break that loops forever keeps a core busy.
+const run=files=>new Promise(done=>{const p=spawn(process.execPath,['--import','tsx','--test',...files],{stdio:'ignore',detached:true}),t=setTimeout(()=>stop(p),20000);live.add(p);p.on('close',c=>{clearTimeout(t);live.delete(p);done(c===0);});});
 const files=w=>{const m=path.join(dir,`${tag}-${w}.ts`),T=tests.map((t,i)=>{const f=path.join(path.dirname(t),`${tag}-${w}-${i}.test.ts`);const s=fs.readFileSync(t,'utf8'),re=new RegExp(`(['"\`][^'"\`\\n]*/)${base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')}(\\.ts|\\.js)?(['"\`])`,'g');if(!re.test(s))throw Error(`${t} does not import ${base}`);made.add(f);fs.writeFileSync(f,s.replace(re,`$1${tag}-${w}$2$3`));return f;});made.add(m);return{m,T};};
 const first=files(0);fs.writeFileSync(first.m,src);if(!await run(first.T)){console.log('The tests fail on the unbroken module.');process.exit(2);}
 const missed=[];let next=0;
