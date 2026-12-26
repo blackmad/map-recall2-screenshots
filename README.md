@@ -11,6 +11,7 @@ here so the game repository does not grow with every release note.
 whats-new/YYYY-MM-DD-<note-slug>.jpg          one picture
 whats-new/YYYY-MM-DD-<note-slug>-before.jpg   before/after pair
 whats-new/YYYY-MM-DD-<note-slug>-after.jpg
+tools/<page>.jpg                              the card of a tool on What's New, 640 x 400 (replaced when the tool looks different)
 ```
 
 - `YYYY-MM-DD` is the note's `date` (the day it reached main); the slug is the
