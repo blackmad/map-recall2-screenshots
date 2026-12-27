@@ -1,0 +1,112 @@
+{
+ "type": "object",
+ "required": [
+  "photos"
+ ],
+ "properties": {
+  "photos": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "photo",
+     "view",
+     "storeys",
+     "windows_across",
+     "bay_windows",
+     "balconies",
+     "top",
+     "dormers",
+     "ground",
+     "wall",
+     "unsure"
+    ],
+    "properties": {
+     "photo": {
+      "type": "string"
+     },
+     "view": {
+      "enum": [
+       "front",
+       "side",
+       "hidden",
+       "other"
+      ]
+     },
+     "storeys": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "windows_across": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "bay_windows": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "balconies": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "top": {
+      "enum": [
+       "cornice",
+       "flat",
+       "tiled",
+       "slate",
+       "gable",
+       null
+      ]
+     },
+     "dormers": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "ground": {
+      "enum": [
+       "shop",
+       "home",
+       "other",
+       null
+      ]
+     },
+     "wall": {
+      "enum": [
+       "B",
+       "R",
+       "Y",
+       "D",
+       "g",
+       "P",
+       "C",
+       "S",
+       "K",
+       "G",
+       "T",
+       "L",
+       "X",
+       null
+      ]
+     },
+     "unsure": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}
