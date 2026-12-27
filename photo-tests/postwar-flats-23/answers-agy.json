@@ -1,0 +1,8454 @@
+{
+ "0363100012105446": {
+  "balconies": [
+   {
+    "colour": "#d5d5cf",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     10,
+     90
+    ],
+    "y": [
+     12,
+     13
+    ]
+   },
+   {
+    "colour": "#d5d5cf",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     10,
+     90
+    ],
+    "y": [
+     16,
+     20
+    ]
+   },
+   {
+    "colour": "#d5d5cf",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     10,
+     90
+    ],
+    "y": [
+     36,
+     40
+    ]
+   },
+   {
+    "colour": "#d5d5cf",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     10,
+     90
+    ],
+    "y": [
+     43,
+     47
+    ]
+   },
+   {
+    "colour": "#d5d5cf",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     10,
+     90
+    ],
+    "y": [
+     63,
+     67
+    ]
+   },
+   {
+    "colour": "#d5d5cf",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     10,
+     90
+    ],
+    "y": [
+     70,
+     74
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     54,
+     61
+    ],
+    "y": [
+     3,
+     9
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bottom right behind bush",
+  "photo": "0363100012105446",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     32,
+     53
+    ],
+    "y": [
+     22,
+     34
+    ]
+   },
+   {
+    "x": [
+     32,
+     53
+    ],
+    "y": [
+     47,
+     58
+    ]
+   }
+  ],
+  "storeys": 12,
+  "key": "0363100012105446"
+ },
+ "0363100012105455": {
+  "balconies": [
+   {
+    "colour": "#d9b09a",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     8,
+     28
+    ],
+    "y": [
+     17,
+     25
+    ]
+   },
+   {
+    "colour": "#d9b09a",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     8,
+     28
+    ],
+    "y": [
+     34,
+     44
+    ]
+   },
+   {
+    "colour": "#d9b09a",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     8,
+     28
+    ],
+    "y": [
+     54,
+     64
+    ]
+   },
+   {
+    "colour": "#d9b09a",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     8,
+     28
+    ],
+    "y": [
+     73,
+     83
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012105455",
+  "side": "back",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012105455"
+ },
+ "0363100012105763": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "right side behind ivy, bottom behind car and bushes",
+  "photo": "0363100012105763",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012105763"
+ },
+ "0363100012105799-1": {
+  "balconies": [
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     13,
+     53
+    ],
+    "y": [
+     23,
+     30
+    ]
+   },
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     13,
+     53
+    ],
+    "y": [
+     40,
+     48
+    ]
+   },
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     13,
+     53
+    ],
+    "y": [
+     57,
+     65
+    ]
+   },
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     13,
+     53
+    ],
+    "y": [
+     74,
+     82
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     95,
+     100
+    ],
+    "y": [
+     9,
+     21
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bottom left behind climbing plants and car",
+  "photo": "0363100012105799-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012105799-1"
+ },
+ "0363100012105799-2": {
+  "balconies": [
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 75,
+    "x": [
+     45,
+     84
+    ],
+    "y": [
+     40,
+     48
+    ]
+   },
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     45,
+     84
+    ],
+    "y": [
+     56,
+     64
+    ]
+   },
+   {
+    "colour": "#6d7d8e",
+    "front": "mesh",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     45,
+     84
+    ],
+    "y": [
+     72,
+     80
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     28,
+     37
+    ],
+    "y": [
+     9,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower right balconies behind climbing plants",
+  "photo": "0363100012105799-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012105799-2"
+ },
+ "0363100012104790-1": {
+  "balconies": [
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     19,
+     28
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     29,
+     40
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     38,
+     52
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     47,
+     63
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     56,
+     75
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     65,
+     88
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     74,
+     100
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     7,
+     82
+    ],
+    "y": [
+     83,
+     100
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     7,
+     50
+    ],
+    "y": [
+     91,
+     100
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     73,
+     84
+    ],
+    "y": [
+     2,
+     10
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012104790-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 10,
+  "key": "0363100012104790-1"
+ },
+ "0363100012104790-2": {
+  "balconies": [
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     22,
+     32
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     34,
+     47
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     46,
+     61
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     57,
+     75
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     69,
+     90
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     81,
+     100
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     0,
+     50
+    ],
+    "y": [
+     92,
+     100
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     9,
+     18
+    ],
+    "y": [
+     2,
+     10
+    ]
+   },
+   {
+    "x": [
+     90,
+     100
+    ],
+    "y": [
+     2,
+     10
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012104790-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 8,
+  "key": "0363100012104790-2"
+ },
+ "0363100012104790-3": {
+  "balconies": [
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     25,
+     37
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     40,
+     54
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     54,
+     70
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     68,
+     87
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     82,
+     100
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     0,
+     45
+    ],
+    "y": [
+     95,
+     100
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     49,
+     62
+    ],
+    "y": [
+     2,
+     10
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012104790-3",
+  "side": "front",
+  "stairs": [],
+  "storeys": 7,
+  "key": "0363100012104790-3"
+ },
+ "0363100012104790-4": {
+  "balconies": [
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     28,
+     40
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     45,
+     60
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     62,
+     79
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     78,
+     98
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     0,
+     40
+    ],
+    "y": [
+     94,
+     100
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     0,
+     7
+    ],
+    "y": [
+     2,
+     10
+    ]
+   },
+   {
+    "x": [
+     35,
+     48
+    ],
+    "y": [
+     2,
+     10
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012104790-4",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012104790-4"
+ },
+ "0363100012104790-5": {
+  "balconies": [
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     79
+    ],
+    "y": [
+     31,
+     45
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     79
+    ],
+    "y": [
+     52,
+     67
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     79
+    ],
+    "y": [
+     71,
+     88
+    ]
+   },
+   {
+    "colour": "#7cc4e8",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     0,
+     79
+    ],
+    "y": [
+     91,
+     100
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     15,
+     30
+    ],
+    "y": [
+     2,
+     10
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012104790-5",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012104790-5"
+ },
+ "0363100012105837": {
+  "balconies": [
+   {
+    "colour": "#454b4b",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     28,
+     49
+    ],
+    "y": [
+     39,
+     46
+    ]
+   },
+   {
+    "colour": "#454b4b",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     28,
+     49
+    ],
+    "y": [
+     52,
+     60
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012105837",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012105837"
+ },
+ "0363100012105883": {
+  "balconies": [
+   {
+    "colour": "#d8e2e6",
+    "front": "panel",
+    "kind": "out",
+    "sure": 75,
+    "x": [
+     10,
+     14
+    ],
+    "y": [
+     42,
+     49
+    ]
+   },
+   {
+    "colour": "#d8e2e6",
+    "front": "panel",
+    "kind": "out",
+    "sure": 75,
+    "x": [
+     87,
+     90
+    ],
+    "y": [
+     42,
+     49
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     35,
+     44
+    ],
+    "y": [
+     7,
+     19
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "center windows partly behind tree",
+  "photo": "0363100012105883",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012105883"
+ },
+ "0363100012105917-1": {
+  "balconies": [
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     19,
+     37
+    ],
+    "y": [
+     16,
+     22
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     19,
+     37
+    ],
+    "y": [
+     30,
+     37
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     20,
+     37
+    ],
+    "y": [
+     45,
+     51
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     20,
+     37
+    ],
+    "y": [
+     59,
+     65
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     80
+    ],
+    "y": [
+     42,
+     54
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     80
+    ],
+    "y": [
+     57,
+     70
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     80
+    ],
+    "y": [
+     72,
+     86
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "ground floor and lower right behind trees and bushes",
+  "photo": "0363100012105917-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012105917-1"
+ },
+ "0363100012105917-2": {
+  "balconies": [
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     17,
+     32
+    ],
+    "y": [
+     17,
+     22
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     17,
+     37
+    ],
+    "y": [
+     32,
+     38
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     17,
+     37
+    ],
+    "y": [
+     46,
+     52
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     17,
+     37
+    ],
+    "y": [
+     60,
+     66
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     17,
+     37
+    ],
+    "y": [
+     75,
+     81
+    ]
+   },
+   {
+    "colour": "#3a3d3c",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 90,
+    "x": [
+     62,
+     75
+    ],
+    "y": [
+     18,
+     24
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     81
+    ],
+    "y": [
+     31,
+     40
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     81
+    ],
+    "y": [
+     45,
+     56
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     81
+    ],
+    "y": [
+     59,
+     71
+    ]
+   },
+   {
+    "colour": "#4c5052",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     62,
+     81
+    ],
+    "y": [
+     74,
+     88
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     18,
+     30
+    ],
+    "y": [
+     6,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower ground floor partly behind bushes and parked cars",
+  "photo": "0363100012105917-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012105917-2"
+ },
+ "0363100012105991": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "lower storeys partly behind tree",
+  "photo": "0363100012105991",
+  "side": "front",
+  "stairs": [],
+  "storeys": 9,
+  "key": "0363100012105991"
+ },
+ "0363100012105992": {
+  "balconies": [
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     25.5,
+     28
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     30,
+     32.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     34.5,
+     37
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     39,
+     41.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     43.5,
+     46
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     48,
+     50.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     52.5,
+     55
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     57,
+     59.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     61.5,
+     64
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     66,
+     68.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     70.5,
+     73
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     75,
+     77.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     79.5,
+     82
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     84,
+     86.5
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     88.5,
+     91
+    ]
+   },
+   {
+    "colour": "#585c5e",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     54,
+     88
+    ],
+    "y": [
+     93,
+     95.5
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     44,
+     58
+    ],
+    "y": [
+     2,
+     6
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012105992",
+  "side": "front",
+  "stairs": [],
+  "storeys": 21,
+  "key": "0363100012105992"
+ },
+ "0363100012106168": {
+  "balconies": [
+   {
+    "colour": "#a8b2b5",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     7,
+     93
+    ],
+    "y": [
+     18,
+     24
+    ]
+   },
+   {
+    "colour": "#a8b2b5",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     7,
+     93
+    ],
+    "y": [
+     31,
+     37
+    ]
+   },
+   {
+    "colour": "#d5e0e5",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     93
+    ],
+    "y": [
+     43,
+     50
+    ]
+   },
+   {
+    "colour": "#d5e0e5",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     93
+    ],
+    "y": [
+     55,
+     62
+    ]
+   },
+   {
+    "colour": "#d5e0e5",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     93
+    ],
+    "y": [
+     67,
+     74
+    ]
+   },
+   {
+    "colour": "#d5e0e5",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     93
+    ],
+    "y": [
+     79,
+     86
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     43,
+     56
+    ],
+    "y": [
+     4,
+     13
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lamp post on right, van at bottom right",
+  "photo": "0363100012106168",
+  "side": "front",
+  "stairs": [],
+  "storeys": 7,
+  "key": "0363100012106168"
+ },
+ "0363100012106232-1": {
+  "balconies": [
+   {
+    "colour": "#e5e5e5",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 75,
+    "x": [
+     25,
+     38
+    ],
+    "y": [
+     68,
+     72
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     38,
+     46
+    ],
+    "y": [
+     5,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "tree on right half",
+  "photo": "0363100012106232-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012106232-1"
+ },
+ "0363100012106232-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     30,
+     37
+    ],
+    "y": [
+     4,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "tree on left side",
+  "photo": "0363100012106232-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012106232-2"
+ },
+ "0363100012106367": {
+  "balconies": [
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     14,
+     24
+    ],
+    "y": [
+     20,
+     25
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     14,
+     24
+    ],
+    "y": [
+     33,
+     38
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     14,
+     24
+    ],
+    "y": [
+     46,
+     51
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     14,
+     24
+    ],
+    "y": [
+     60,
+     65
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     81,
+     86
+    ],
+    "y": [
+     20,
+     25
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     81,
+     86
+    ],
+    "y": [
+     33,
+     38
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     81,
+     86
+    ],
+    "y": [
+     46,
+     51
+    ]
+   },
+   {
+    "colour": "#7d594d",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     81,
+     86
+    ],
+    "y": [
+     60,
+     65
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     27,
+     39
+    ],
+    "y": [
+     5,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012106367",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012106367"
+ },
+ "0363100012107335-1": {
+  "balconies": [
+   {
+    "colour": "#e8eff2",
+    "front": "panel",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     15,
+     25
+    ],
+    "y": [
+     25,
+     34
+    ]
+   },
+   {
+    "colour": "#e8eff2",
+    "front": "panel",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     15,
+     25
+    ],
+    "y": [
+     44,
+     53
+    ]
+   },
+   {
+    "colour": "#e8eff2",
+    "front": "panel",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     14,
+     25
+    ],
+    "y": [
+     62,
+     71
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     73,
+     78
+    ],
+    "y": [
+     10,
+     23
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012107335-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012107335-1"
+ },
+ "0363100012107335-2": {
+  "balconies": [
+   {
+    "colour": "#e8eff2",
+    "front": "panel",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     72,
+     89
+    ],
+    "y": [
+     25,
+     34
+    ]
+   },
+   {
+    "colour": "#e8eff2",
+    "front": "panel",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     72,
+     89
+    ],
+    "y": [
+     44,
+     53
+    ]
+   },
+   {
+    "colour": "#e8eff2",
+    "front": "panel",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     72,
+     89
+    ],
+    "y": [
+     62,
+     71
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     5,
+     12
+    ],
+    "y": [
+     10,
+     23
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012107335-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012107335-2"
+ },
+ "0363100012107415": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     82,
+     88
+    ],
+    "y": [
+     10,
+     28
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012107415",
+  "side": "end",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012107415"
+ },
+ "0363100012107566": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     15,
+     24
+    ],
+    "y": [
+     5,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "road sign and hedge hide lower front",
+  "photo": "0363100012107566",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012107566"
+ },
+ "0363100012107775": {
+  "balconies": [
+   {
+    "colour": "#8c7a62",
+    "front": "brick",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     14,
+     71
+    ],
+    "y": [
+     21,
+     29
+    ]
+   },
+   {
+    "colour": "#8c7a62",
+    "front": "brick",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     14,
+     71
+    ],
+    "y": [
+     38,
+     47
+    ]
+   },
+   {
+    "colour": "#8c7a62",
+    "front": "brick",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     14,
+     71
+    ],
+    "y": [
+     55,
+     65
+    ]
+   },
+   {
+    "colour": "#8c7a62",
+    "front": "brick",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     14,
+     71
+    ],
+    "y": [
+     72,
+     83
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "parked car hides ground floor",
+  "photo": "0363100012107775",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012107775"
+ },
+ "0363100012106512": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     15,
+     22
+    ],
+    "y": [
+     6,
+     17
+    ]
+   },
+   {
+    "x": [
+     79,
+     86
+    ],
+    "y": [
+     6,
+     17
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#1a1d1c",
+    "x": [
+     24,
+     48
+    ],
+    "y": [
+     6,
+     20
+    ]
+   },
+   {
+    "colour": "#1a1d1c",
+    "x": [
+     54,
+     77
+    ],
+    "y": [
+     6,
+     20
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012106512",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012106512"
+ },
+ "0363100012106527": {
+  "balconies": [
+   {
+    "colour": "#d4d9dc",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     10,
+     39
+    ],
+    "y": [
+     21,
+     25
+    ]
+   },
+   {
+    "colour": "#d4d9dc",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     64,
+     90
+    ],
+    "y": [
+     21,
+     25
+    ]
+   },
+   {
+    "colour": "#d4d9dc",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     10,
+     39
+    ],
+    "y": [
+     46,
+     49
+    ]
+   },
+   {
+    "colour": "#d4d9dc",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     64,
+     90
+    ],
+    "y": [
+     46,
+     49
+    ]
+   },
+   {
+    "colour": "#d4d9dc",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     10,
+     39
+    ],
+    "y": [
+     54,
+     57
+    ]
+   },
+   {
+    "colour": "#d4d9dc",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     64,
+     90
+    ],
+    "y": [
+     54,
+     57
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     45,
+     58
+    ],
+    "y": [
+     4,
+     11
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012106527",
+  "side": "front",
+  "stairs": [],
+  "storeys": 7,
+  "key": "0363100012106527"
+ },
+ "0363100012106960-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     65,
+     71
+    ],
+    "y": [
+     7,
+     17
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bottom left and right by parked cars",
+  "photo": "0363100012106960-1",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     63,
+     75
+    ],
+    "y": [
+     19,
+     53
+    ]
+   }
+  ],
+  "storeys": 4,
+  "key": "0363100012106960-1"
+ },
+ "0363100012106960-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     71,
+     77
+    ],
+    "y": [
+     7,
+     17
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bottom right blurred",
+  "photo": "0363100012106960-2",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     69,
+     81
+    ],
+    "y": [
+     19,
+     71
+    ]
+   }
+  ],
+  "storeys": 5,
+  "key": "0363100012106960-2"
+ },
+ "0363100012106960-3": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     75,
+     81
+    ],
+    "y": [
+     7,
+     17
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012106960-3",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012106960-3"
+ },
+ "0363100012107926": {
+  "balconies": [
+   {
+    "colour": "#6d6864",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     14,
+     86
+    ],
+    "y": [
+     48,
+     61
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     69,
+     80
+    ],
+    "y": [
+     8,
+     24
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012107926",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012107926"
+ },
+ "0363100012108101-1": {
+  "balconies": [
+   {
+    "colour": "#8d8a81",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     52,
+     79
+    ],
+    "y": [
+     15,
+     22
+    ]
+   },
+   {
+    "colour": "#8d8a81",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     52,
+     79
+    ],
+    "y": [
+     31,
+     38
+    ]
+   },
+   {
+    "colour": "#8d8a81",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     52,
+     79
+    ],
+    "y": [
+     48,
+     55
+    ]
+   },
+   {
+    "colour": "#8d8a81",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     52,
+     79
+    ],
+    "y": [
+     64,
+     71
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     61,
+     69
+    ],
+    "y": [
+     3,
+     13
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108101-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108101-1"
+ },
+ "0363100012108101-2": {
+  "balconies": [
+   {
+    "colour": "#8d8a81",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     24,
+     52
+    ],
+    "y": [
+     15,
+     22
+    ]
+   },
+   {
+    "colour": "#8d8a81",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     25,
+     52
+    ],
+    "y": [
+     31,
+     38
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "upper left covered by tree",
+  "photo": "0363100012108101-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108101-2"
+ },
+ "0363100012108149": {
+  "balconies": [
+   {
+    "colour": "#c8cdd0",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     92
+    ],
+    "y": [
+     64,
+     75
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     52,
+     59
+    ],
+    "y": [
+     5,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108149",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108149"
+ },
+ "0363100012108212": {
+  "balconies": [
+   {
+    "colour": "#7a7568",
+    "front": "brick",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     12,
+     88
+    ],
+    "y": [
+     19,
+     27
+    ]
+   },
+   {
+    "colour": "#7a7568",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     19,
+     73
+    ],
+    "y": [
+     49,
+     53
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108212",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108212"
+ },
+ "0363100012108232": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     16,
+     37
+    ],
+    "y": [
+     4,
+     25
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#1a1a1a",
+    "x": [
+     37,
+     79
+    ],
+    "y": [
+     4,
+     25
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012108232",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012108232"
+ },
+ "0363100012108437": {
+  "balconies": [
+   {
+    "colour": "#a8ab9b",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     6,
+     90
+    ],
+    "y": [
+     20,
+     32
+    ]
+   },
+   {
+    "colour": "#a8ab9b",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     6,
+     90
+    ],
+    "y": [
+     40,
+     52
+    ]
+   },
+   {
+    "colour": "#a8ab9b",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     6,
+     89
+    ],
+    "y": [
+     60,
+     72
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "right edge behind tree trunk, ground floor middle behind bush",
+  "photo": "0363100012108437",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012108437"
+ },
+ "0363100012108473-1": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom right behind bushes",
+  "photo": "0363100012108473-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108473-1"
+ },
+ "0363100012108473-2": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom left behind white van, bottom middle behind bushes, bottom right behind bicycles",
+  "photo": "0363100012108473-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108473-2"
+ },
+ "0363100012108654-1": {
+  "balconies": [
+   {
+    "colour": "#7a5448",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     39,
+     61
+    ],
+    "y": [
+     28,
+     36
+    ]
+   },
+   {
+    "colour": "#7a5448",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     39,
+     61
+    ],
+    "y": [
+     44,
+     52
+    ]
+   },
+   {
+    "colour": "#7a5448",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     92,
+     100
+    ],
+    "y": [
+     28,
+     36
+    ]
+   },
+   {
+    "colour": "#7a5448",
+    "front": "brick",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     92,
+     100
+    ],
+    "y": [
+     44,
+     52
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     10,
+     13
+    ],
+    "y": [
+     15,
+     26
+    ]
+   },
+   {
+    "x": [
+     40,
+     49
+    ],
+    "y": [
+     7,
+     20
+    ]
+   },
+   {
+    "x": [
+     92,
+     100
+    ],
+    "y": [
+     9,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108654-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012108654-1"
+ },
+ "0363100012108654-2": {
+  "balconies": [
+   {
+    "colour": "#7c5346",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     15,
+     38
+    ],
+    "y": [
+     27,
+     36
+    ]
+   },
+   {
+    "colour": "#7c5346",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     15,
+     38
+    ],
+    "y": [
+     45,
+     53
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     46,
+     63
+    ],
+    "y": [
+     6,
+     21
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108654-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012108654-2"
+ },
+ "0363100012108682-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     84,
+     96
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "top left by tree",
+  "photo": "0363100012108682-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012108682-1"
+ },
+ "0363100012108682-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     5,
+     17
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "left upper part by tree",
+  "photo": "0363100012108682-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012108682-2"
+ },
+ "0363100012108706-1": {
+  "balconies": [
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     61,
+     83
+    ],
+    "y": [
+     12,
+     18
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     47,
+     72
+    ],
+    "y": [
+     25,
+     34
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     47,
+     72
+    ],
+    "y": [
+     39,
+     49
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     47,
+     72
+    ],
+    "y": [
+     54,
+     64
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     93,
+     100
+    ],
+    "y": [
+     24,
+     33
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     93,
+     100
+    ],
+    "y": [
+     38,
+     48
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     93,
+     100
+    ],
+    "y": [
+     52,
+     62
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     83,
+     89
+    ],
+    "y": [
+     7,
+     16
+    ]
+   },
+   {
+    "x": [
+     93,
+     100
+    ],
+    "y": [
+     7,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108706-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108706-1"
+ },
+ "0363100012108706-2": {
+  "balconies": [
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     0,
+     20
+    ],
+    "y": [
+     13,
+     19
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     25,
+     34
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     39,
+     49
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     0,
+     10
+    ],
+    "y": [
+     53,
+     63
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     19,
+     46
+    ],
+    "y": [
+     26,
+     35
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     19,
+     46
+    ],
+    "y": [
+     40,
+     50
+    ]
+   },
+   {
+    "colour": "#eeeeee",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     19,
+     46
+    ],
+    "y": [
+     55,
+     65
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     22,
+     30
+    ],
+    "y": [
+     8,
+     17
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108706-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108706-2"
+ },
+ "0363100012108735": {
+  "balconies": [
+   {
+    "colour": "#c9b458",
+    "front": "mesh",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     29,
+     49
+    ],
+    "y": [
+     21,
+     30
+    ]
+   },
+   {
+    "colour": "#c9b458",
+    "front": "mesh",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     29,
+     49
+    ],
+    "y": [
+     37,
+     49
+    ]
+   },
+   {
+    "colour": "#c9b458",
+    "front": "mesh",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     29,
+     49
+    ],
+    "y": [
+     54,
+     68
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108735",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108735"
+ },
+ "0363100012108770": {
+  "balconies": [
+   {
+    "colour": "#d5cc9e",
+    "front": "panel",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     64,
+     84
+    ],
+    "y": [
+     22,
+     30
+    ]
+   },
+   {
+    "colour": "#a0a4a2",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     64,
+     84
+    ],
+    "y": [
+     38,
+     47
+    ]
+   },
+   {
+    "colour": "#a0a4a2",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     64,
+     84
+    ],
+    "y": [
+     55,
+     63
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108770",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108770"
+ },
+ "0363100012108815-1": {
+  "balconies": [
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     33,
+     91
+    ],
+    "y": [
+     17,
+     25
+    ]
+   },
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     33,
+     91
+    ],
+    "y": [
+     34,
+     44
+    ]
+   },
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     33,
+     91
+    ],
+    "y": [
+     50,
+     63
+    ]
+   },
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     33,
+     91
+    ],
+    "y": [
+     67,
+     82
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     48,
+     59
+    ],
+    "y": [
+     3,
+     16
+    ]
+   },
+   {
+    "x": [
+     94,
+     100
+    ],
+    "y": [
+     3,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108815-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108815-1"
+ },
+ "0363100012108815-2": {
+  "balconies": [
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     21,
+     72
+    ],
+    "y": [
+     17,
+     25
+    ]
+   },
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     21,
+     73
+    ],
+    "y": [
+     34,
+     42
+    ]
+   },
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     21,
+     73
+    ],
+    "y": [
+     50,
+     59
+    ]
+   },
+   {
+    "colour": "#d8d5cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     21,
+     73
+    ],
+    "y": [
+     67,
+     77
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     11,
+     19
+    ],
+    "y": [
+     3,
+     15
+    ]
+   },
+   {
+    "x": [
+     44,
+     55
+    ],
+    "y": [
+     3,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012108815-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012108815-2"
+ },
+ "0363100012108928": {
+  "balconies": [
+   {
+    "colour": "#b4c5d0",
+    "front": "panel",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     28,
+     63
+    ],
+    "y": [
+     27,
+     37
+    ]
+   },
+   {
+    "colour": "#b4c5d0",
+    "front": "panel",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     28,
+     63
+    ],
+    "y": [
+     49,
+     59
+    ]
+   },
+   {
+    "colour": "#b4c5d0",
+    "front": "panel",
+    "kind": "both",
+    "sure": 85,
+    "x": [
+     39,
+     63
+    ],
+    "y": [
+     71,
+     81
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     16,
+     23
+    ],
+    "y": [
+     9,
+     23
+    ]
+   },
+   {
+    "x": [
+     81,
+     89
+    ],
+    "y": [
+     9,
+     24
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper left part hidden by tree",
+  "photo": "0363100012108928",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012108928"
+ },
+ "0363100012109304-3": {
+  "balconies": [],
+  "doors": [],
+  "garages": [
+   {
+    "colour": "#1f332c",
+    "x": [
+     57,
+     72
+    ],
+    "y": [
+     10,
+     30
+    ]
+   }
+  ],
+  "hidden": "left part behind tree",
+  "photo": "0363100012109304-3",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109304-3"
+ },
+ "0363100012109304-4": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     28,
+     41
+    ],
+    "y": [
+     12,
+     30
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower left entrance behind van, upper right edge behind tree",
+  "photo": "0363100012109304-4",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109304-4"
+ },
+ "0363100012109304-5": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "lower ground floor behind parked cars",
+  "photo": "0363100012109304-5",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109304-5"
+ },
+ "0363100012109304-6": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "lower ground floor behind parked cars",
+  "photo": "0363100012109304-6",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109304-6"
+ },
+ "0363100012109322-1": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109322-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 1,
+  "key": "0363100012109322-1"
+ },
+ "0363100012109025": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "most of building covered by scaffolding and trees",
+  "photo": "0363100012109025",
+  "side": "covered",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012109025"
+ },
+ "0363100012109051": {
+  "balconies": [
+   {
+    "colour": "#d8dcd8",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     38,
+     54
+    ],
+    "y": [
+     22,
+     30
+    ]
+   },
+   {
+    "colour": "#d8dcd8",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     38,
+     54
+    ],
+    "y": [
+     39,
+     47
+    ]
+   },
+   {
+    "colour": "#d8dcd8",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     38,
+     54
+    ],
+    "y": [
+     56,
+     64
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     28,
+     34
+    ],
+    "y": [
+     11,
+     21
+    ]
+   },
+   {
+    "x": [
+     86,
+     89
+    ],
+    "y": [
+     11,
+     21
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "large tree trunk on right, tree branches at upper left, wooden fence at bottom",
+  "photo": "0363100012109051",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012109051"
+ },
+ "0363100012109272": {
+  "balconies": [],
+  "doors": [],
+  "garages": [
+   {
+    "colour": "#4e575c",
+    "x": [
+     12,
+     31
+    ],
+    "y": [
+     7,
+     20
+    ]
+   },
+   {
+    "colour": "#4e575c",
+    "x": [
+     35,
+     54
+    ],
+    "y": [
+     7,
+     20
+    ]
+   },
+   {
+    "colour": "#4e575c",
+    "x": [
+     58,
+     77
+    ],
+    "y": [
+     7,
+     20
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012109272",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012109272"
+ },
+ "0363100012109304-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     93,
+     100
+    ],
+    "y": [
+     9,
+     29
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109304-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109304-1"
+ },
+ "0363100012109304-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     9,
+     17
+    ],
+    "y": [
+     9,
+     29
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109304-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109304-2"
+ },
+ "0363100012109322-2": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109322-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012109322-2"
+ },
+ "0363100012109373": {
+  "balconies": [
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     50,
+     57
+    ],
+    "y": [
+     25,
+     29
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     50,
+     57
+    ],
+    "y": [
+     41,
+     46
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     50,
+     57
+    ],
+    "y": [
+     57,
+     62
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 80,
+    "x": [
+     50,
+     57
+    ],
+    "y": [
+     73,
+     78
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     80,
+     86
+    ],
+    "y": [
+     25,
+     29
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     80,
+     86
+    ],
+    "y": [
+     41,
+     46
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     80,
+     86
+    ],
+    "y": [
+     57,
+     62
+    ]
+   },
+   {
+    "colour": "#d8d8d8",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 95,
+    "x": [
+     80,
+     86
+    ],
+    "y": [
+     72,
+     77
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     79,
+     86
+    ],
+    "y": [
+     7,
+     18
+    ]
+   },
+   {
+    "x": [
+     88,
+     93
+    ],
+    "y": [
+     7,
+     18
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower street level partly hidden by parked car; top middle partly washed out by sun flare",
+  "photo": "0363100012109373",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     63,
+     77
+    ],
+    "y": [
+     42,
+     67
+    ]
+   }
+  ],
+  "storeys": 5,
+  "key": "0363100012109373"
+ },
+ "0363100012109607": {
+  "balconies": [
+   {
+    "colour": "#6d6660",
+    "front": "panel",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     11,
+     90
+    ],
+    "y": [
+     53,
+     67
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     18,
+     27
+    ],
+    "y": [
+     10,
+     27
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109607",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012109607"
+ },
+ "0363100012109611": {
+  "balconies": [
+   {
+    "colour": "#4a5258",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     33,
+     49
+    ],
+    "y": [
+     28,
+     32
+    ]
+   },
+   {
+    "colour": "#4a5258",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     33,
+     49
+    ],
+    "y": [
+     44,
+     48
+    ]
+   },
+   {
+    "colour": "#4a5258",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     33,
+     49
+    ],
+    "y": [
+     60,
+     64
+    ]
+   },
+   {
+    "colour": "#4a5258",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     33,
+     49
+    ],
+    "y": [
+     77,
+     80
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     15,
+     25
+    ],
+    "y": [
+     8,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109611",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012109611"
+ },
+ "0363100012109775": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     28,
+     36
+    ],
+    "y": [
+     11,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012109775",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012109775"
+ },
+ "0363100012109924": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     49,
+     60
+    ],
+    "y": [
+     6,
+     17
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper left partially hidden by tree",
+  "photo": "0363100012109924",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     48,
+     58
+    ],
+    "y": [
+     23,
+     86
+    ]
+   }
+  ],
+  "storeys": 5,
+  "key": "0363100012109924"
+ },
+ "0363100012110031": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012110031",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110031"
+ },
+ "0363100012110085": {
+  "balconies": [
+   {
+    "colour": "#555555",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 85,
+    "x": [
+     13,
+     40
+    ],
+    "y": [
+     62,
+     69
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     13,
+     17
+    ],
+    "y": [
+     15,
+     28
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower right hidden by bush",
+  "photo": "0363100012110085",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012110085"
+ },
+ "0363100012110122": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     59,
+     70
+    ],
+    "y": [
+     15,
+     25
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bottom hidden by parked car",
+  "photo": "0363100012110122",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012110122"
+ },
+ "0363100012110141-1": {
+  "balconies": [
+   {
+    "colour": "#a0a5a8",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     36,
+     77
+    ],
+    "y": [
+     64,
+     76
+    ]
+   },
+   {
+    "colour": "#a0a5a8",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     36,
+     77
+    ],
+    "y": [
+     44,
+     55
+    ]
+   },
+   {
+    "colour": "#a0a5a8",
+    "front": "bars",
+    "kind": "both",
+    "sure": 85,
+    "x": [
+     36,
+     77
+    ],
+    "y": [
+     25,
+     35
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom and lower right hidden by hedge and tree",
+  "photo": "0363100012110141-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110141-1"
+ },
+ "0363100012110502": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "bushes hide the bottom left and bottom right",
+  "photo": "0363100012110502",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012110502"
+ },
+ "0363100012110602-1": {
+  "balconies": [
+   {
+    "colour": "#303538",
+    "front": "bars",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     43,
+     72.5
+    ],
+    "y": [
+     30.5,
+     33.5
+    ]
+   },
+   {
+    "colour": "#303538",
+    "front": "bars",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     42.5,
+     49.5
+    ],
+    "y": [
+     38,
+     43.5
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     12,
+     19
+    ],
+    "y": [
+     7,
+     23
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "tree, bushes and parked cars hide much of the ground floor",
+  "photo": "0363100012110602-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012110602-1"
+ },
+ "0363100012110602-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     27.5,
+     35
+    ],
+    "y": [
+     7,
+     22.5
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "parked cars and bushes hide parts of the ground floor",
+  "photo": "0363100012110602-2",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     52,
+     59
+    ],
+    "y": [
+     30,
+     59
+    ]
+   }
+  ],
+  "storeys": 4,
+  "key": "0363100012110602-2"
+ },
+ "0363100012110656": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     75,
+     86
+    ],
+    "y": [
+     15,
+     27.5
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "parked car hides the lower right and potted tree hides part of the left wall",
+  "photo": "0363100012110656",
+  "side": "front",
+  "stairs": [],
+  "storeys": 1,
+  "key": "0363100012110656"
+ },
+ "0363100012110708-1": {
+  "balconies": [
+   {
+    "colour": "#7a878c",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     66.5,
+     73
+    ]
+   },
+   {
+    "colour": "#7a878c",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     80.5,
+     87
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     49,
+     55
+    ],
+    "y": [
+     6,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "trees hide the right side of storeys 2 to 5 and the lower left of the ground floor",
+  "photo": "0363100012110708-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012110708-1"
+ },
+ "0363100012110141-2": {
+  "balconies": [
+   {
+    "colour": "#a5adb3",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     25,
+     66
+    ],
+    "y": [
+     66,
+     76
+    ]
+   },
+   {
+    "colour": "#a5adb3",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     25,
+     66
+    ],
+    "y": [
+     46,
+     55
+    ]
+   },
+   {
+    "colour": "#6b6860",
+    "front": "bars",
+    "kind": "both",
+    "sure": 85,
+    "x": [
+     25,
+     66
+    ],
+    "y": [
+     26,
+     35
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "ground floor behind fence",
+  "photo": "0363100012110141-2",
+  "side": "back",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110141-2"
+ },
+ "0363100012110180": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012110180",
+  "side": "end",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110180"
+ },
+ "0363100012110285-1": {
+  "balconies": [
+   {
+    "colour": "#d8dcd9",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     18,
+     53
+    ],
+    "y": [
+     72,
+     80
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     60,
+     68
+    ],
+    "y": [
+     7,
+     19
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#2c353d",
+    "x": [
+     32,
+     40
+    ],
+    "y": [
+     7,
+     19
+    ]
+   }
+  ],
+  "hidden": "lower left behind car",
+  "photo": "0363100012110285-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012110285-1"
+ },
+ "0363100012110285-2": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "right side partly behind tree",
+  "photo": "0363100012110285-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012110285-2"
+ },
+ "0363100012110470": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     66,
+     73
+    ],
+    "y": [
+     5,
+     9
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "most of front behind scaffolding and tree on left",
+  "photo": "0363100012110470",
+  "side": "covered",
+  "stairs": [],
+  "storeys": 9,
+  "key": "0363100012110470"
+ },
+ "0363100012110905-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     42,
+     51
+    ],
+    "y": [
+     2,
+     12
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "right side behind neighbouring building",
+  "photo": "0363100012110905-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 8,
+  "key": "0363100012110905-1"
+ },
+ "0363100012110905-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     19,
+     26
+    ],
+    "y": [
+     4,
+     13
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#6e7375",
+    "x": [
+     53,
+     78
+    ],
+    "y": [
+     4,
+     15
+    ]
+   },
+   {
+    "colour": "#6e7375",
+    "x": [
+     82,
+     92
+    ],
+    "y": [
+     4,
+     15
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012110905-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 8,
+  "key": "0363100012110905-2"
+ },
+ "0363100012110980": {
+  "balconies": [
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     15,
+     20
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     24,
+     29
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     33,
+     38
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     42,
+     47
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     51,
+     57
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     61,
+     66
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 85,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     70,
+     75
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 70,
+    "x": [
+     12,
+     44
+    ],
+    "y": [
+     78,
+     84
+    ]
+   },
+   {
+    "colour": "#d8d8d4",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     85,
+     91
+    ],
+    "y": [
+     15,
+     20
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     31,
+     38
+    ],
+    "y": [
+     5,
+     10
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper left behind tree branches",
+  "photo": "0363100012110980",
+  "side": "front",
+  "stairs": [],
+  "storeys": 10,
+  "key": "0363100012110980"
+ },
+ "0363100012111117-1": {
+  "balconies": [
+   {
+    "colour": "#7b848b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 98,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     25,
+     37
+    ]
+   },
+   {
+    "colour": "#7b848b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 98,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     50,
+     61
+    ]
+   },
+   {
+    "colour": "#7b848b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 98,
+    "x": [
+     7,
+     100
+    ],
+    "y": [
+     74,
+     86
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     41,
+     53
+    ],
+    "y": [
+     7,
+     21
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#222625",
+    "x": [
+     59,
+     76
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "colour": "#222625",
+    "x": [
+     90,
+     100
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012111117-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111117-1"
+ },
+ "0363100012111117-2": {
+  "balconies": [
+   {
+    "colour": "#7b848b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 98,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     25,
+     37
+    ]
+   },
+   {
+    "colour": "#7b848b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 98,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     50,
+     61
+    ]
+   },
+   {
+    "colour": "#7b848b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 98,
+    "x": [
+     0,
+     100
+    ],
+    "y": [
+     74,
+     86
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [
+   {
+    "colour": "#222625",
+    "x": [
+     4,
+     21
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "colour": "#222625",
+    "x": [
+     26,
+     43
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "colour": "#222625",
+    "x": [
+     57,
+     73
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "colour": "#222625",
+    "x": [
+     79,
+     95
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012111117-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111117-2"
+ },
+ "0363100012110708-2": {
+  "balconies": [
+   {
+    "colour": "#7a8a90",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 85,
+    "x": [
+     57,
+     100
+    ],
+    "y": [
+     67,
+     75
+    ]
+   },
+   {
+    "colour": "#7a8a90",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 80,
+    "x": [
+     84,
+     100
+    ],
+    "y": [
+     81,
+     89
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     11,
+     16
+    ],
+    "y": [
+     5,
+     15
+    ]
+   },
+   {
+    "x": [
+     60,
+     66
+    ],
+    "y": [
+     5,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "large tree hides left and upper-left facade",
+  "photo": "0363100012110708-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012110708-2"
+ },
+ "0363100012110708-3": {
+  "balconies": [
+   {
+    "colour": "#7a8a90",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     10,
+     79
+    ],
+    "y": [
+     67,
+     75
+    ]
+   },
+   {
+    "colour": "#7a8a90",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     3,
+     79
+    ],
+    "y": [
+     81,
+     89
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     22,
+     28
+    ],
+    "y": [
+     5,
+     15
+    ]
+   },
+   {
+    "x": [
+     33,
+     39
+    ],
+    "y": [
+     5,
+     15
+    ]
+   },
+   {
+    "x": [
+     82,
+     89
+    ],
+    "y": [
+     5,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "trees hide left edge and right side; blurred objects at lower middle",
+  "photo": "0363100012110708-3",
+  "side": "front",
+  "stairs": [],
+  "storeys": 6,
+  "key": "0363100012110708-3"
+ },
+ "0363100012110752-1": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "bare tree branches across lower-left facade",
+  "photo": "0363100012110752-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110752-1"
+ },
+ "0363100012110752-2": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012110752-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110752-2"
+ },
+ "0363100012110851": {
+  "balconies": [
+   {
+    "colour": "#6e787d",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     36,
+     64
+    ],
+    "y": [
+     10,
+     17
+    ]
+   },
+   {
+    "colour": "#727c82",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     35,
+     65
+    ],
+    "y": [
+     25,
+     33
+    ]
+   },
+   {
+    "colour": "#788288",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     35,
+     65
+    ],
+    "y": [
+     41,
+     49
+    ]
+   },
+   {
+    "colour": "#859096",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     35,
+     65
+    ],
+    "y": [
+     58,
+     66
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "parked cars and bicycles hide lower plinth",
+  "photo": "0363100012110851",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012110851"
+ },
+ "0363100012111453-3": {
+  "balconies": [
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     28
+    ],
+    "y": [
+     33,
+     47
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     28
+    ],
+    "y": [
+     53,
+     70
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     28
+    ],
+    "y": [
+     72,
+     92
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     45,
+     70
+    ],
+    "y": [
+     33,
+     47
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     45,
+     71
+    ],
+    "y": [
+     53,
+     70
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     45,
+     71
+    ],
+    "y": [
+     72,
+     92
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     98,
+     100
+    ],
+    "y": [
+     33,
+     43
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     98,
+     100
+    ],
+    "y": [
+     52,
+     62
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     98,
+     100
+    ],
+    "y": [
+     71,
+     82
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom right behind bushes",
+  "photo": "0363100012111453-3",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111453-3"
+ },
+ "0363100012111453-4": {
+  "balconies": [
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     24
+    ],
+    "y": [
+     33,
+     47
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     24
+    ],
+    "y": [
+     53,
+     70
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     24
+    ],
+    "y": [
+     72,
+     93
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     73,
+     94
+    ],
+    "y": [
+     33,
+     47
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     73,
+     94
+    ],
+    "y": [
+     53,
+     70
+    ]
+   },
+   {
+    "colour": "#f0f4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     73,
+     94
+    ],
+    "y": [
+     72,
+     92
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     18,
+     23
+    ],
+    "y": [
+     7,
+     21
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "right middle and bottom right behind ivy",
+  "photo": "0363100012111453-4",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111453-4"
+ },
+ "0363100012111571-1": {
+  "balconies": [
+   {
+    "colour": "#5a6875",
+    "front": "bars",
+    "kind": "both",
+    "sure": 80,
+    "x": [
+     8,
+     20
+    ],
+    "y": [
+     25,
+     31
+    ]
+   },
+   {
+    "colour": "#5a6875",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     8,
+     20
+    ],
+    "y": [
+     42,
+     49
+    ]
+   },
+   {
+    "colour": "#5a6875",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     8,
+     20
+    ],
+    "y": [
+     59,
+     67
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     8,
+     14
+    ],
+    "y": [
+     7,
+     20
+    ]
+   },
+   {
+    "x": [
+     22,
+     29
+    ],
+    "y": [
+     7,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "left lower part behind tree",
+  "photo": "0363100012111571-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012111571-1"
+ },
+ "0363100012111571-2": {
+  "balconies": [
+   {
+    "colour": "#5a6875",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     27,
+     48
+    ],
+    "y": [
+     26,
+     32
+    ]
+   },
+   {
+    "colour": "#5a6875",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     27,
+     48
+    ],
+    "y": [
+     42,
+     49
+    ]
+   },
+   {
+    "colour": "#5a6875",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     27,
+     48
+    ],
+    "y": [
+     60,
+     67
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     20,
+     27
+    ],
+    "y": [
+     7,
+     20
+    ]
+   },
+   {
+    "x": [
+     34,
+     41
+    ],
+    "y": [
+     8,
+     20
+    ]
+   },
+   {
+    "x": [
+     48,
+     55
+    ],
+    "y": [
+     9,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012111571-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012111571-2"
+ },
+ "0363100012111886": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     58,
+     69
+    ],
+    "y": [
+     12,
+     28
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bottom left behind bush and car, middle ground floor behind parking sign",
+  "photo": "0363100012111886",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012111886"
+ },
+ "0363100012111117-3": {
+  "balconies": [
+   {
+    "colour": "#6e767b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     93
+    ],
+    "y": [
+     26,
+     36
+    ]
+   },
+   {
+    "colour": "#6e767b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     93
+    ],
+    "y": [
+     50,
+     60
+    ]
+   },
+   {
+    "colour": "#6e767b",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     93
+    ],
+    "y": [
+     74,
+     84
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     14,
+     20
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "x": [
+     73.5,
+     80.5
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#1f201e",
+    "x": [
+     0,
+     9
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "colour": "#1f201e",
+    "x": [
+     25,
+     40
+    ],
+    "y": [
+     7,
+     22
+    ]
+   },
+   {
+    "colour": "#1f201e",
+    "x": [
+     47,
+     63
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012111117-3",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111117-3"
+ },
+ "0363100012111196-1": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "left side behind tree trunk, right side behind neighbouring building and tree",
+  "photo": "0363100012111196-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111196-1"
+ },
+ "0363100012111196-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     80,
+     87.5
+    ],
+    "y": [
+     6.5,
+     18
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#1a201d",
+    "x": [
+     42.5,
+     74
+    ],
+    "y": [
+     6.5,
+     21.5
+    ]
+   }
+  ],
+  "hidden": null,
+  "photo": "0363100012111196-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111196-2"
+ },
+ "0363100012111453-1": {
+  "balconies": [
+   {
+    "colour": "#d8dedc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     6.5,
+     17
+    ],
+    "y": [
+     14,
+     22.5
+    ]
+   },
+   {
+    "colour": "#d8dedc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     6.5,
+     17
+    ],
+    "y": [
+     32,
+     41
+    ]
+   },
+   {
+    "colour": "#d8dedc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     6.5,
+     17
+    ],
+    "y": [
+     50,
+     59
+    ]
+   },
+   {
+    "colour": "#f0f2f0",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     73,
+     100
+    ],
+    "y": [
+     33,
+     47
+    ]
+   },
+   {
+    "colour": "#f0f2f0",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     73,
+     100
+    ],
+    "y": [
+     51,
+     70
+    ]
+   },
+   {
+    "colour": "#f0f2f0",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     73,
+     100
+    ],
+    "y": [
+     70,
+     93
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012111453-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111453-1"
+ },
+ "0363100012111453-2": {
+  "balconies": [
+   {
+    "colour": "#f2f4f2",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     30,
+     49
+    ],
+    "y": [
+     33,
+     47
+    ]
+   },
+   {
+    "colour": "#f2f4f2",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     30,
+     49
+    ],
+    "y": [
+     52,
+     70
+    ]
+   },
+   {
+    "colour": "#f2f4f2",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     30,
+     49
+    ],
+    "y": [
+     71,
+     92
+    ]
+   },
+   {
+    "colour": "#e8ecee",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     0,
+     4
+    ],
+    "y": [
+     33,
+     50
+    ]
+   },
+   {
+    "colour": "#e8ecee",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     0,
+     4
+    ],
+    "y": [
+     51,
+     72
+    ]
+   },
+   {
+    "colour": "#e8ecee",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     0,
+     4
+    ],
+    "y": [
+     72,
+     95
+    ]
+   },
+   {
+    "colour": "#c8cece",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     96,
+     100
+    ],
+    "y": [
+     33,
+     43
+    ]
+   },
+   {
+    "colour": "#c8cece",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     96,
+     100
+    ],
+    "y": [
+     52,
+     64
+    ]
+   },
+   {
+    "colour": "#c8cece",
+    "front": "panel",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     96,
+     100
+    ],
+    "y": [
+     70,
+     86
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     42,
+     48
+    ],
+    "y": [
+     7,
+     20.5
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower ground floor partly hidden by parked cars and bushes",
+  "photo": "0363100012111453-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012111453-2"
+ },
+ "0363100012112309": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     48,
+     59
+    ],
+    "y": [
+     6,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "lower right by a van",
+  "photo": "0363100012112309",
+  "side": "end",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012112309"
+ },
+ "0363100012112322-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     69,
+     76
+    ],
+    "y": [
+     4,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012112322-1",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     79,
+     93
+    ],
+    "y": [
+     17,
+     78
+    ]
+   }
+  ],
+  "storeys": 5,
+  "key": "0363100012112322-1"
+ },
+ "0363100012112322-2": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012112322-2",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     0,
+     9
+    ],
+    "y": [
+     17,
+     78
+    ]
+   }
+  ],
+  "storeys": 5,
+  "key": "0363100012112322-2"
+ },
+ "0363100012112336": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "lower left by bushes",
+  "photo": "0363100012112336",
+  "side": "end",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012112336"
+ },
+ "0363100012112734-1": {
+  "balconies": [
+   {
+    "colour": "#2f5a4f",
+    "front": "bars",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     46,
+     57
+    ],
+    "y": [
+     26,
+     33
+    ]
+   },
+   {
+    "colour": "#2b3336",
+    "front": "glass",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     44,
+     58
+    ],
+    "y": [
+     43,
+     52
+    ]
+   },
+   {
+    "colour": "#2f5a4f",
+    "front": "glass",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     46,
+     57
+    ],
+    "y": [
+     58,
+     66
+    ]
+   },
+   {
+    "colour": "#3b4442",
+    "front": "bars",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     35,
+     53
+    ],
+    "y": [
+     81,
+     84
+    ]
+   },
+   {
+    "colour": "#3b4442",
+    "front": "bars",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     67,
+     100
+    ],
+    "y": [
+     81,
+     84
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     46,
+     53
+    ],
+    "y": [
+     11,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "left side by a large tree",
+  "photo": "0363100012112734-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012112734-1"
+ },
+ "0363100012111911-1": {
+  "balconies": [
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     43,
+     61
+    ],
+    "y": [
+     29,
+     35
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     43,
+     61
+    ],
+    "y": [
+     45,
+     50
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     43,
+     61
+    ],
+    "y": [
+     60,
+     65
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 80,
+    "x": [
+     97,
+     100
+    ],
+    "y": [
+     29,
+     35
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     97,
+     100
+    ],
+    "y": [
+     45,
+     50
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     97,
+     100
+    ],
+    "y": [
+     60,
+     65
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     43,
+     61
+    ],
+    "y": [
+     6,
+     17
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "low bushes at bottom right",
+  "photo": "0363100012111911-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012111911-1"
+ },
+ "0363100012111911-2": {
+  "balconies": [
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     14,
+     32
+    ],
+    "y": [
+     29,
+     35
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     69,
+     86
+    ],
+    "y": [
+     29,
+     35
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     14,
+     32
+    ],
+    "y": [
+     45,
+     50
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     69,
+     86
+    ],
+    "y": [
+     45,
+     50
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     14,
+     32
+    ],
+    "y": [
+     59,
+     64
+    ]
+   },
+   {
+    "colour": "#7a736b",
+    "front": "brick",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     69,
+     86
+    ],
+    "y": [
+     59,
+     64
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "dense bushes covering the ground storey",
+  "photo": "0363100012111911-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012111911-2"
+ },
+ "0363100012112016-1": {
+  "balconies": [
+   {
+    "colour": "#e0e4e2",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     24,
+     36
+    ],
+    "y": [
+     22,
+     30
+    ]
+   },
+   {
+    "colour": "#e0e4e2",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     25,
+     36
+    ],
+    "y": [
+     39,
+     47
+    ]
+   },
+   {
+    "colour": "#e0e4e2",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     25,
+     35
+    ],
+    "y": [
+     56,
+     65
+    ]
+   },
+   {
+    "colour": "#e6ebe8",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     54,
+     81
+    ],
+    "y": [
+     22,
+     30
+    ]
+   },
+   {
+    "colour": "#e6ebe8",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     54,
+     81
+    ],
+    "y": [
+     41,
+     49
+    ]
+   },
+   {
+    "colour": "#e6ebe8",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     76,
+     100
+    ],
+    "y": [
+     63,
+     72
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     28,
+     35
+    ],
+    "y": [
+     6,
+     19
+    ]
+   },
+   {
+    "x": [
+     58,
+     65
+    ],
+    "y": [
+     7,
+     19
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "tree in front of middle-left storeys 1 to 3",
+  "photo": "0363100012112016-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012112016-1"
+ },
+ "0363100012112016-2": {
+  "balconies": [
+   {
+    "colour": "#e6ebe8",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     0,
+     20
+    ],
+    "y": [
+     63,
+     72
+    ]
+   },
+   {
+    "colour": "#e6ebe8",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     17,
+     45
+    ],
+    "y": [
+     22,
+     30
+    ]
+   },
+   {
+    "colour": "#e6ebe8",
+    "front": "panel",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     17,
+     45
+    ],
+    "y": [
+     41,
+     49
+    ]
+   },
+   {
+    "colour": "#d8dedb",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     60,
+     72
+    ],
+    "y": [
+     23,
+     30
+    ]
+   },
+   {
+    "colour": "#9ec9c3",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     60,
+     72
+    ],
+    "y": [
+     40,
+     47
+    ]
+   },
+   {
+    "colour": "#e0e4e2",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     60,
+     72
+    ],
+    "y": [
+     57,
+     65
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012112016-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012112016-2"
+ },
+ "0363100012112138": {
+  "balconies": [
+   {
+    "colour": "#5a7ca5",
+    "front": "mesh",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     56,
+     83
+    ],
+    "y": [
+     24,
+     32
+    ]
+   },
+   {
+    "colour": "#e8eef2",
+    "front": "mesh",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     56,
+     84
+    ],
+    "y": [
+     42,
+     51
+    ]
+   },
+   {
+    "colour": "#e8eef2",
+    "front": "mesh",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     56,
+     84
+    ],
+    "y": [
+     61,
+     70
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "tree branches at top left",
+  "photo": "0363100012112138",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012112138"
+ },
+ "0363100012112734-2": {
+  "balconies": [
+   {
+    "colour": "#7a9a95",
+    "front": "glass",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     17,
+     29
+    ],
+    "y": [
+     26,
+     33
+    ]
+   },
+   {
+    "colour": "#6c8c88",
+    "front": "glass",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     72,
+     84
+    ],
+    "y": [
+     26,
+     33
+    ]
+   },
+   {
+    "colour": "#8aa3a8",
+    "front": "glass",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     14,
+     28
+    ],
+    "y": [
+     42,
+     52
+    ]
+   },
+   {
+    "colour": "#8aa3a8",
+    "front": "glass",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     71,
+     85
+    ],
+    "y": [
+     42,
+     52
+    ]
+   },
+   {
+    "colour": "#7a9a95",
+    "front": "glass",
+    "kind": "in",
+    "sure": 65,
+    "x": [
+     17,
+     29
+    ],
+    "y": [
+     58,
+     65
+    ]
+   },
+   {
+    "colour": "#7ea3b0",
+    "front": "glass",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     72,
+     84
+    ],
+    "y": [
+     58,
+     66
+    ]
+   },
+   {
+    "colour": "#4a5d58",
+    "front": "bars",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     60,
+     80
+    ],
+    "y": [
+     81,
+     84
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     18,
+     26
+    ],
+    "y": [
+     10,
+     23
+    ]
+   },
+   {
+    "x": [
+     75,
+     83
+    ],
+    "y": [
+     10,
+     23
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "left side behind tree",
+  "photo": "0363100012112734-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012112734-2"
+ },
+ "0363100012112769": {
+  "balconies": [
+   {
+    "colour": "#404548",
+    "front": "bars",
+    "kind": "both",
+    "sure": 98,
+    "x": [
+     29,
+     53
+    ],
+    "y": [
+     32,
+     40
+    ]
+   },
+   {
+    "colour": "#404548",
+    "front": "bars",
+    "kind": "both",
+    "sure": 98,
+    "x": [
+     29,
+     53
+    ],
+    "y": [
+     49,
+     56
+    ]
+   },
+   {
+    "colour": "#404548",
+    "front": "bars",
+    "kind": "both",
+    "sure": 98,
+    "x": [
+     29,
+     53
+    ],
+    "y": [
+     66,
+     73
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012112769",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012112769"
+ },
+ "0363100012112840": {
+  "balconies": [
+   {
+    "colour": "#2e8b99",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     14,
+     86
+    ],
+    "y": [
+     23,
+     34
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     24,
+     34
+    ],
+    "y": [
+     7,
+     19
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012112840",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012112840"
+ },
+ "0363100012112883": {
+  "balconies": [
+   {
+    "colour": "#4c6b7c",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 80,
+    "x": [
+     13,
+     91
+    ],
+    "y": [
+     30,
+     32
+    ]
+   },
+   {
+    "colour": "#9e8b80",
+    "front": "brick",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     17,
+     91
+    ],
+    "y": [
+     40,
+     46
+    ]
+   },
+   {
+    "colour": "#9e8b80",
+    "front": "brick",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     17,
+     91
+    ],
+    "y": [
+     55,
+     62
+    ]
+   },
+   {
+    "colour": "#a3a8ab",
+    "front": "panel",
+    "kind": "out",
+    "sure": 85,
+    "x": [
+     46,
+     90
+    ],
+    "y": [
+     70,
+     78
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     55,
+     63
+    ],
+    "y": [
+     7,
+     20
+    ]
+   },
+   {
+    "x": [
+     67,
+     74
+    ],
+    "y": [
+     7,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "middle behind tree trunk and upper right by leaves",
+  "photo": "0363100012112883",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012112883"
+ },
+ "0363100012112901-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     57,
+     68
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper left in sun glare",
+  "photo": "0363100012112901-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012112901-1"
+ },
+ "0363100012112901-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     29,
+     39
+    ],
+    "y": [
+     13,
+     22
+    ]
+   },
+   {
+    "x": [
+     79,
+     89
+    ],
+    "y": [
+     7,
+     22
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper left by sun glare, bottom left by fence and bushes",
+  "photo": "0363100012112901-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012112901-2"
+ },
+ "0363100012112945": {
+  "balconies": [
+   {
+    "colour": "#5a636a",
+    "front": "bars",
+    "kind": "both",
+    "sure": 90,
+    "x": [
+     59,
+     90
+    ],
+    "y": [
+     21,
+     29
+    ]
+   },
+   {
+    "colour": "#4e5256",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     51,
+     90
+    ],
+    "y": [
+     38,
+     49
+    ]
+   },
+   {
+    "colour": "#4e5256",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     51,
+     90
+    ],
+    "y": [
+     55,
+     68
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom edge behind car and bushes",
+  "photo": "0363100012112945",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012112945"
+ },
+ "0363100012113141-1": {
+  "balconies": [
+   {
+    "colour": "#8c9ba3",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     7,
+     29
+    ],
+    "y": [
+     18,
+     27
+    ]
+   },
+   {
+    "colour": "#8c9ba3",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     7,
+     29
+    ],
+    "y": [
+     37,
+     49
+    ]
+   },
+   {
+    "colour": "#8c9ba3",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     7,
+     29
+    ],
+    "y": [
+     58,
+     69
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     17,
+     23
+    ],
+    "y": [
+     4,
+     17
+    ]
+   },
+   {
+    "x": [
+     76,
+     86
+    ],
+    "y": [
+     4,
+     14
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113141-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113141-1"
+ },
+ "0363100012113141-2": {
+  "balconies": [
+   {
+    "colour": "#a8b8bc",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     70,
+     93
+    ],
+    "y": [
+     19,
+     28
+    ]
+   },
+   {
+    "colour": "#b8c8cc",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     70,
+     93
+    ],
+    "y": [
+     38,
+     50
+    ]
+   },
+   {
+    "colour": "#b8c8cc",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     70,
+     93
+    ],
+    "y": [
+     59,
+     71
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom behind bushes and van roof",
+  "photo": "0363100012113141-2",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     0,
+     5
+    ],
+    "y": [
+     4,
+     100
+    ]
+   }
+  ],
+  "storeys": 5,
+  "key": "0363100012113141-2"
+ },
+ "0363100012113143-1": {
+  "balconies": [
+   {
+    "colour": "#8c9699",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     7,
+     30
+    ],
+    "y": [
+     19,
+     28
+    ]
+   },
+   {
+    "colour": "#8c9ba3",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     7,
+     30
+    ],
+    "y": [
+     38,
+     49
+    ]
+   },
+   {
+    "colour": "#8c9ba3",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     7,
+     30
+    ],
+    "y": [
+     58,
+     69
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom left behind portable toilet and fence, upper middle partly behind tree branches",
+  "photo": "0363100012113143-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113143-1"
+ },
+ "0363100012113641": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "bottom edge behind bushes and car",
+  "photo": "0363100012113641",
+  "side": "end",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012113641"
+ },
+ "0363100012113663": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113663",
+  "side": "end",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113663"
+ },
+ "0363100012113688": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     44,
+     57
+    ],
+    "y": [
+     4,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113688",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     49,
+     52
+    ],
+    "y": [
+     22,
+     68
+    ]
+   }
+  ],
+  "storeys": 4,
+  "key": "0363100012113688"
+ },
+ "0363100012113711-1": {
+  "balconies": [
+   {
+    "colour": "#dce3e4",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     28,
+     67
+    ],
+    "y": [
+     22,
+     32
+    ]
+   },
+   {
+    "colour": "#e8efef",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     27,
+     67
+    ],
+    "y": [
+     39,
+     53
+    ]
+   },
+   {
+    "colour": "#eef4f5",
+    "front": "panel",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     27,
+     67
+    ],
+    "y": [
+     56,
+     74
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     42,
+     50
+    ],
+    "y": [
+     7,
+     19
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "left edge of lower storeys behind tree",
+  "photo": "0363100012113711-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113711-1"
+ },
+ "0363100012113711-2": {
+  "balconies": [
+   {
+    "colour": "#6b554b",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     44,
+     91
+    ],
+    "y": [
+     22,
+     32
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     17,
+     25
+    ],
+    "y": [
+     6,
+     19
+    ]
+   },
+   {
+    "x": [
+     30,
+     38
+    ],
+    "y": [
+     6,
+     19
+    ]
+   },
+   {
+    "x": [
+     58,
+     65
+    ],
+    "y": [
+     6,
+     19
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113711-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113711-2"
+ },
+ "0363100012113143-2": {
+  "balconies": [
+   {
+    "colour": "#7a8a95",
+    "front": "glass",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     73,
+     93
+    ],
+    "y": [
+     19,
+     28
+    ]
+   },
+   {
+    "colour": "#7a8a95",
+    "front": "glass",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     73,
+     93
+    ],
+    "y": [
+     37,
+     49
+    ]
+   },
+   {
+    "colour": "#7a8a95",
+    "front": "glass",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     73,
+     93
+    ],
+    "y": [
+     56,
+     69
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     15,
+     26
+    ],
+    "y": [
+     3,
+     15
+    ]
+   },
+   {
+    "x": [
+     79,
+     85
+    ],
+    "y": [
+     3,
+     16
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113143-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113143-2"
+ },
+ "0363100012113275": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     20,
+     30
+    ],
+    "y": [
+     12,
+     29
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113275",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012113275"
+ },
+ "0363100012113340-1": {
+  "balconies": [
+   {
+    "colour": "#2e3032",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 90,
+    "x": [
+     12,
+     100
+    ],
+    "y": [
+     29,
+     36
+    ]
+   },
+   {
+    "colour": "#5a5c5e",
+    "front": "glass",
+    "kind": "out",
+    "sure": 85,
+    "x": [
+     12,
+     67
+    ],
+    "y": [
+     45,
+     53
+    ]
+   },
+   {
+    "colour": "#4a4c4e",
+    "front": "glass",
+    "kind": "in",
+    "sure": 85,
+    "x": [
+     64,
+     100
+    ],
+    "y": [
+     42,
+     49
+    ]
+   },
+   {
+    "colour": "#6a6c6e",
+    "front": "glass",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     12,
+     67
+    ],
+    "y": [
+     61,
+     69
+    ]
+   },
+   {
+    "colour": "#6a6c6e",
+    "front": "glass",
+    "kind": "in",
+    "sure": 80,
+    "x": [
+     64,
+     100
+    ],
+    "y": [
+     57,
+     64
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     84,
+     94
+    ],
+    "y": [
+     6,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "tree trunk and bare branches in front of left side",
+  "photo": "0363100012113340-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012113340-1"
+ },
+ "0363100012113340-2": {
+  "balconies": [
+   {
+    "colour": "#2a2c2e",
+    "front": "glass",
+    "kind": "gallery",
+    "sure": 95,
+    "x": [
+     0,
+     89
+    ],
+    "y": [
+     30,
+     38
+    ]
+   },
+   {
+    "colour": "#3a3c3e",
+    "front": "glass",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     0,
+     49
+    ],
+    "y": [
+     44,
+     51
+    ]
+   },
+   {
+    "colour": "#3a3c3e",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     53,
+     89
+    ],
+    "y": [
+     47,
+     55
+    ]
+   },
+   {
+    "colour": "#424446",
+    "front": "glass",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     0,
+     49
+    ],
+    "y": [
+     59,
+     67
+    ]
+   },
+   {
+    "colour": "#424446",
+    "front": "glass",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     53,
+     89
+    ],
+    "y": [
+     64,
+     72
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     9,
+     20
+    ],
+    "y": [
+     6,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113340-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012113340-2"
+ },
+ "0363100012113467": {
+  "balconies": [
+   {
+    "colour": "#6b7573",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     13,
+     45
+    ],
+    "y": [
+     17,
+     25
+    ]
+   },
+   {
+    "colour": "#6b7573",
+    "front": "bars",
+    "kind": "out",
+    "sure": 95,
+    "x": [
+     13,
+     45
+    ],
+    "y": [
+     34,
+     43
+    ]
+   },
+   {
+    "colour": "#6b7573",
+    "front": "bars",
+    "kind": "out",
+    "sure": 90,
+    "x": [
+     13,
+     45
+    ],
+    "y": [
+     50,
+     61
+    ]
+   },
+   {
+    "colour": "#a8b0ae",
+    "front": "bars",
+    "kind": "out",
+    "sure": 80,
+    "x": [
+     13,
+     45
+    ],
+    "y": [
+     66,
+     78
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [
+   {
+    "colour": "#2d6473",
+    "x": [
+     67,
+     79
+    ],
+    "y": [
+     3,
+     15
+    ]
+   }
+  ],
+  "hidden": "tree foliage hides upper left balconies",
+  "photo": "0363100012113467",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012113467"
+ },
+ "0363100012113722": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012113722",
+  "side": "front",
+  "stairs": [],
+  "storeys": 2,
+  "key": "0363100012113722"
+ },
+ "0363100012113897": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "lower ground floor behind hedge and left side behind tree",
+  "photo": "0363100012113897",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012113897"
+ },
+ "0363100012114004-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     52,
+     59
+    ],
+    "y": [
+     3,
+     7
+    ]
+   }
+  ],
+  "garages": [
+   {
+    "colour": "#3b2d26",
+    "x": [
+     67,
+     94
+    ],
+    "y": [
+     3,
+     8
+    ]
+   }
+  ],
+  "hidden": "bottom of street storey partially behind parked cars",
+  "photo": "0363100012114004-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 14,
+  "key": "0363100012114004-1"
+ },
+ "0363100012114004-2": {
+  "balconies": [],
+  "doors": [],
+  "garages": [
+   {
+    "colour": "#3b2d26",
+    "x": [
+     0,
+     29
+    ],
+    "y": [
+     2,
+     8
+    ]
+   }
+  ],
+  "hidden": "bottom of garage entrance behind parked cars",
+  "photo": "0363100012114004-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 14,
+  "key": "0363100012114004-2"
+ },
+ "0363100012114107": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "most of upper and right facade behind large tree",
+  "photo": "0363100012114107",
+  "side": "covered",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012114107"
+ },
+ "0363100012114480": {
+  "balconies": [
+   {
+    "colour": "#2a2a2a",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     57,
+     90
+    ],
+    "y": [
+     27,
+     32
+    ]
+   },
+   {
+    "colour": "#2f4f44",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     57,
+     90
+    ],
+    "y": [
+     41,
+     47
+    ]
+   },
+   {
+    "colour": "#2a2a2a",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     57,
+     90
+    ],
+    "y": [
+     56,
+     61
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012114480",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012114480"
+ },
+ "0363100012114555-1": {
+  "balconies": [
+   {
+    "colour": "#4a4f52",
+    "front": "bars",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     14,
+     34
+    ],
+    "y": [
+     49,
+     59
+    ]
+   },
+   {
+    "colour": "#4a4f52",
+    "front": "bars",
+    "kind": "in",
+    "sure": 90,
+    "x": [
+     14,
+     34
+    ],
+    "y": [
+     67,
+     76
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     91,
+     100
+    ],
+    "y": [
+     9,
+     25
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper right behind tree",
+  "photo": "0363100012114555-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012114555-1"
+ },
+ "0363100012114555-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     14,
+     23
+    ],
+    "y": [
+     8,
+     25
+    ]
+   },
+   {
+    "x": [
+     29,
+     37
+    ],
+    "y": [
+     8,
+     25
+    ]
+   },
+   {
+    "x": [
+     40,
+     48
+    ],
+    "y": [
+     8,
+     25
+    ]
+   },
+   {
+    "x": [
+     54,
+     63
+    ],
+    "y": [
+     8,
+     25
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "upper right behind tree",
+  "photo": "0363100012114555-2",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     28,
+     37
+    ],
+    "y": [
+     38,
+     67
+    ]
+   },
+   {
+    "x": [
+     40,
+     48
+    ],
+    "y": [
+     38,
+     67
+    ]
+   }
+  ],
+  "storeys": 4,
+  "key": "0363100012114555-2"
+ },
+ "0363100012114555-3": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     21,
+     29
+    ],
+    "y": [
+     9,
+     25
+    ]
+   },
+   {
+    "x": [
+     38,
+     46
+    ],
+    "y": [
+     9,
+     25
+    ]
+   },
+   {
+    "x": [
+     48,
+     56
+    ],
+    "y": [
+     9,
+     25
+    ]
+   },
+   {
+    "x": [
+     65,
+     73
+    ],
+    "y": [
+     9,
+     25
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "right side behind tree trunk",
+  "photo": "0363100012114555-3",
+  "side": "front",
+  "stairs": [
+   {
+    "x": [
+     37,
+     46
+    ],
+    "y": [
+     38,
+     67
+    ]
+   },
+   {
+    "x": [
+     48,
+     56
+    ],
+    "y": [
+     38,
+     67
+    ]
+   }
+  ],
+  "storeys": 4,
+  "key": "0363100012114555-3"
+ },
+ "0363100012114637-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     71,
+     80
+    ],
+    "y": [
+     5,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012114637-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114637-1"
+ },
+ "0363100012114779-2": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     0,
+     7
+    ],
+    "y": [
+     7,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012114779-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114779-2"
+ },
+ "0363100012115002": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": "ground floor and lower left hidden by hedge and trees",
+  "photo": "0363100012115002",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012115002"
+ },
+ "0363100012115032": {
+  "balconies": [
+   {
+    "colour": "#7d827e",
+    "front": "bars",
+    "kind": "rail",
+    "sure": 80,
+    "x": [
+     60,
+     71
+    ],
+    "y": [
+     67,
+     76
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "right side hidden by tree, bottom right by van",
+  "photo": "0363100012115032",
+  "side": "front",
+  "stairs": [],
+  "storeys": 4,
+  "key": "0363100012115032"
+ },
+ "0363100012115151": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     21,
+     30
+    ],
+    "y": [
+     7,
+     15
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012115151",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012115151"
+ },
+ "0363100012115246": {
+  "balconies": [
+   {
+    "colour": "#b0b5b8",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 75,
+    "x": [
+     13.5,
+     86
+    ],
+    "y": [
+     34,
+     44
+    ]
+   },
+   {
+    "colour": "#b0b5b8",
+    "front": "bars",
+    "kind": "gallery",
+    "sure": 75,
+    "x": [
+     13.5,
+     86
+    ],
+    "y": [
+     57,
+     67
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     16,
+     26
+    ],
+    "y": [
+     12,
+     28
+    ]
+   },
+   {
+    "x": [
+     29,
+     45
+    ],
+    "y": [
+     12,
+     31
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012115246",
+  "side": "front",
+  "stairs": [],
+  "storeys": 3,
+  "key": "0363100012115246"
+ },
+ "0363100012114637-2": {
+  "balconies": [
+   {
+    "colour": "#c0c4c0",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     46,
+     90
+    ],
+    "y": [
+     31.5,
+     38
+    ]
+   },
+   {
+    "colour": "#c8d0cc",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     46,
+     90
+    ],
+    "y": [
+     47,
+     53
+    ]
+   },
+   {
+    "colour": "#d0d8d4",
+    "front": "bars",
+    "kind": "both",
+    "sure": 95,
+    "x": [
+     46,
+     90
+    ],
+    "y": [
+     62.5,
+     68.5
+    ]
+   }
+  ],
+  "doors": [],
+  "garages": [],
+  "hidden": "bushes and fence hide part of ground floor",
+  "photo": "0363100012114637-2",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114637-2"
+ },
+ "0363100012114668": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012114668",
+  "side": "end",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114668"
+ },
+ "0363100012114683": {
+  "balconies": [],
+  "doors": [],
+  "garages": [],
+  "hidden": null,
+  "photo": "0363100012114683",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114683"
+ },
+ "0363100012114766": {
+  "balconies": [
+   {
+    "colour": "#2e6b4e",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     12,
+     51
+    ],
+    "y": [
+     14.5,
+     20.5
+    ]
+   },
+   {
+    "colour": "#2e6b4e",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     12,
+     51
+    ],
+    "y": [
+     29.5,
+     35.5
+    ]
+   },
+   {
+    "colour": "#264a3b",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     12,
+     51
+    ],
+    "y": [
+     45.5,
+     51.5
+    ]
+   },
+   {
+    "colour": "#2e6b4e",
+    "front": "bars",
+    "kind": "in",
+    "sure": 95,
+    "x": [
+     12,
+     51
+    ],
+    "y": [
+     61.5,
+     67.5
+    ]
+   }
+  ],
+  "doors": [
+   {
+    "x": [
+     25,
+     35
+    ],
+    "y": [
+     3,
+     13
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "bushes hide lower right",
+  "photo": "0363100012114766",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114766"
+ },
+ "0363100012114779-1": {
+  "balconies": [],
+  "doors": [
+   {
+    "x": [
+     77,
+     87
+    ],
+    "y": [
+     7,
+     20
+    ]
+   }
+  ],
+  "garages": [],
+  "hidden": "cars at bottom and tree on left",
+  "photo": "0363100012114779-1",
+  "side": "front",
+  "stairs": [],
+  "storeys": 5,
+  "key": "0363100012114779-1"
+ }
+}
