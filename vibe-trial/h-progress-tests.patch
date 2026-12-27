@@ -1,0 +1,537 @@
+diff --git a/src/canalRecall/facts/reviewData.test.ts b/src/canalRecall/facts/reviewData.test.ts
+new file mode 100644
+index 0000000000..5f16e57235
+--- /dev/null
++++ b/src/canalRecall/facts/reviewData.test.ts
+@@ -0,0 +1,89 @@
++// node --import tsx --test src/canalRecall/facts/reviewData.test.ts
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { flattenFacts, matchesReviewItem, type RejectedFact, type ReviewFact } from './reviewData.ts';
++import type { Fact, FactsFile, FeatureFacts } from './factTypes.ts';
++
++const fact = (text: string, extra: Partial<Fact> = {}): Fact => ({
++  text, kind: 'history', section: '', sourceQuote: text, sourceUrl: 'https://en.wikipedia.org/wiki/X',
++  license: 'CC BY-SA 4.0', retrievedAt: '2026-09-01', model: 'writer', ...extra,
++});
++
++const file = (features: FeatureFacts[]): FactsFile => ({
++  cityId: 'amsterdam', generatorVersion: 'v1', generatedAt: '2026-09-01T00:00:00Z', features,
++});
++
++const reviewFact = (extra: Partial<ReviewFact> = {}): ReviewFact => ({
++  ...fact('Built in 1900.'), featureId: 'a:1', featureName: 'Rijksmuseum', collection: 'landmarks', ...extra,
++});
++
++const rejectedFact = (extra: Partial<RejectedFact> = {}): RejectedFact => ({
++  featureId: 'b:2', featureName: 'Bridge', collection: 'bridges', section: 'History',
++  reason: 'ungrounded', text: 'It opened in 1900.', sourceUrl: 'https://nl.wikipedia.org/wiki/Brug',
++  sourceLanguage: 'nl', sourceQuote: ' geopend in 1900. ', sourceQuoteEnglish: 'Opened in MCML.',
++  ...extra,
++});
++
++test('flattenFacts is empty without a file or without facts', () => {
++  assert.deepEqual(flattenFacts(), []);
++  assert.deepEqual(flattenFacts(null), []);
++  assert.deepEqual(flattenFacts(file([])), []);
++  assert.deepEqual(flattenFacts(file([{ id: 'a', name: 'A', collection: 'bridges', facts: [] }])), []);
++});
++
++test('flattenFacts tags every fact with its feature, in file order', () => {
++  const flat = flattenFacts(file([
++    { id: 'a:1', name: 'Rijksmuseum', collection: 'landmarks', facts: [fact('One.'), fact('Two.', { kind: 'design', interest: 3 })] },
++    { id: 'b:2', name: 'Bridge', collection: 'bridges', facts: [fact('Three.')] },
++  ]));
++  assert.equal(flat.length, 3);
++  assert.deepEqual(flat.map(r => [r.featureId, r.featureName, r.collection, r.text]), [
++    ['a:1', 'Rijksmuseum', 'landmarks', 'One.'],
++    ['a:1', 'Rijksmuseum', 'landmarks', 'Two.'],
++    ['b:2', 'Bridge', 'bridges', 'Three.'],
++  ]);
++  assert.equal(flat[1].kind, 'design', 'the fact fields travel along unchanged');
++  assert.equal(flat[1].interest, 3);
++});
++
++test('flattenFacts lets the feature win over a fact that carries its own feature fields', () => {
++  const own = { ...fact('One.'), featureId: 'wrong:9', featureName: 'Wrong', collection: 'wrong' } as unknown as Fact;
++  const flat = flattenFacts(file([{ id: 'a:1', name: 'Rijksmuseum', collection: 'landmarks', facts: [own] }]));
++  assert.equal(flat.length, 1);
++  assert.equal(flat[0].featureId, 'a:1');
++  assert.equal(flat[0].featureName, 'Rijksmuseum');
++  assert.equal(flat[0].collection, 'landmarks');
++  assert.equal(flat[0].text, 'One.');
++});
++
++test('empty filters match anything, and the query is case-insensitive over every searchable field', () => {
++  assert.equal(matchesReviewItem(reviewFact(), '', '', ''), true);
++  assert.equal(matchesReviewItem(rejectedFact(), '', '', ''), true);
++  assert.equal(matchesReviewItem(reviewFact(), 'RIJKS', '', ''), true, 'feature name');
++  assert.equal(matchesReviewItem(reviewFact(), '1900', '', ''), true, 'text');
++  assert.equal(matchesReviewItem(rejectedFact(), 'history', '', ''), true, 'section');
++  assert.equal(matchesReviewItem(reviewFact(), 'LANDMARKS', '', ''), true, 'collection');
++  assert.equal(matchesReviewItem(reviewFact(), 'zzz', '', ''), false, 'nothing matches');
++  assert.equal(matchesReviewItem(reviewFact(), 'Built in 1900. extra', '', ''), false, 'the query must be contained, not equal');
++});
++
++test('source quotes are searchable too', () => {
++  assert.equal(matchesReviewItem(reviewFact({ sourceQuote: 'Museale tekst.' }), 'museale', '', ''), true, 'sourceQuote');
++  assert.equal(matchesReviewItem(rejectedFact(), 'mcml', '', ''), true, 'sourceQuoteEnglish');
++  assert.equal(matchesReviewItem(rejectedFact(), 'MCML', '', ''), true, 'case-insensitive');
++});
++
++test('the collection filter matches exactly or not at all', () => {
++  assert.equal(matchesReviewItem(reviewFact(), '', 'landmarks', ''), true);
++  assert.equal(matchesReviewItem(reviewFact(), '', 'bridges', ''), false);
++  assert.equal(matchesReviewItem(reviewFact(), '1900', 'landmarks', ''), true, 'query and collection combine');
++  assert.equal(matchesReviewItem(reviewFact(), '1900', 'bridges', ''), false);
++});
++
++test('the reason filter only matches rejected facts with that reason', () => {
++  assert.equal(matchesReviewItem(rejectedFact(), '', '', 'ungrounded'), true);
++  assert.equal(matchesReviewItem(rejectedFact(), '', '', 'dull'), false);
++  assert.equal(matchesReviewItem(rejectedFact(), '', '', ''), true, 'empty reason matches all');
++  assert.equal(matchesReviewItem(reviewFact(), '', '', 'ungrounded'), false, 'a reviewed fact has no reason field');
++  assert.equal(matchesReviewItem(rejectedFact({ reason: 'wrong-source' }), '', '', 'wrong-source'), true);
++});
+diff --git a/src/progress/progressData.test.ts b/src/progress/progressData.test.ts
+new file mode 100644
+index 0000000000..8dc36ea843
+--- /dev/null
++++ b/src/progress/progressData.test.ts
+@@ -0,0 +1,211 @@
++// node --import tsx --test src/progress/progressData.test.ts
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import {
++  isStampCollection, pickStampCollection, plural, progressView, rideWhen,
++  type StampCollection,
++} from './progressData.ts';
++import type { ReviewEvent, ReviewState } from '../spacedRepetition.ts';
++import type { RideRecord } from '../canalRecall/routeHistory.ts';
++import type { FeatureType } from '../types.ts';
++
++/** Local-time timestamps around Monday 15 June 2026; dayOffset 0 is that day. */
++const at = (dayOffset: number, hour = 12, minute = 0): number => new Date(2026, 5, 15 + dayOffset, hour, minute).getTime();
++const NOW = at(0, 12);
++
++const state = (name: string, type: FeatureType, over: Partial<ReviewState> = {}): ReviewState => ({
++  featureKey: `k-${name}`,
++  mode: 'guess_name',
++  dueAt: at(2),
++  intervalDays: 3,
++  ease: 2.5,
++  repetitions: 3,
++  lapses: 0,
++  lastReviewedAt: at(-1, 10),
++  lastEventId: `e-${name}`,
++  schedulerVersion: 1,
++  featureSnapshot: { name, type, cityId: 'amsterdam', center: [52.37, 4.88] },
++  ...over,
++});
++
++const ride = (id: string, endedAt: number, streetsLearned: string[] = []): RideRecord => ({
++  id, schemaVersion: 1, startedAt: endedAt - 3_600_000, endedAt, mode: 'bike', cityId: 'amsterdam',
++  start: { name: 'Start', lngLat: [4.9, 52.37] },
++  finish: { name: 'Finish', landmarkId: null, lngLat: [4.89, 52.37] },
++  namedCount: 1, askedCount: 2, points: 10, streetsLearned, raceHash: '',
++});
++
++const event = (reviewedAt: number): ReviewEvent => ({
++  id: 'e1', featureKey: 'k-Prinsengracht', mode: 'guess_name', rating: 'good',
++  reviewedAt, nextDueAt: at(2), result: { pointsEarned: 5, timeSpentMs: 3000, skipped: false },
++});
++
++test('empty progress when there are no rides and no review states', () => {
++  assert.deepEqual(progressView([], [], [], NOW), {
++    rides: 0, namesLearned: 0, streak: 0, canals: [], streets: [], learning: 0, due: 0, empty: true,
++  });
++  assert.equal(progressView([ride('r1', at(0, 11))], [], [], NOW).empty, false, 'a ride alone ends the empty state');
++  assert.equal(progressView([], [state('Prinsengracht', 'canal')], [], NOW).empty, false, 'a state alone ends the empty state');
++  assert.equal(progressView([], [], [event(at(0, 9))], NOW).empty, true, 'events alone do not end the empty state');
++});
++
++test('the view counts rides, learned names, streak, and sorts mastered places by name', () => {
++  const states = [
++    state('Prinsengracht', 'canal'), // repetitions 3, not due: mastery 1 -> mastered canal
++    state('Herengracht', 'street', { dueAt: at(-1, 8), lastReviewedAt: at(-1, 9) }), // due: not mastered
++    state('Keizersgracht', 'street', { repetitions: 1 }), // mastery 1/3 -> learning
++    state('Damrak', 'bridge'), // bridge is a street type, mastered
++    state('Zeedijk', 'street'), // mastered
++    state('Rokin', 'street', { mode: 'pinpoint', repetitions: 2, lastReviewedAt: at(0, 8) }), // not a place item, still a learned name
++    state(' Prinsengracht ', 'canal', { mode: 'pinpoint', repetitions: 1, lastReviewedAt: at(0, 7) }), // same learned name as Prinsengracht
++    state('Bloemgracht', 'canal', { repetitions: 0, lapses: 0, lastEventId: '', exposures: 3, lastExposedAt: at(0, 6), lastReviewedAt: at(0, 6) }), // exposure only: no item, no name
++  ];
++  const view = progressView(
++    [ride('r1', at(0, 11), ['Prinsengracht', 'Herengracht']), ride('r2', at(-1, 18))],
++    states,
++    [event(at(0, 9))],
++    NOW,
++  );
++  assert.equal(view.rides, 2);
++  // namesLearned: prinsengracht (deduped), herengracht, keizersgracht, damrak, zeedijk, rokin = 6
++  assert.equal(view.namesLearned, 6);
++  // activity today (ride, event, states) and yesterday (ride, states) -> 2 days
++  assert.equal(view.streak, 2);
++  assert.deepEqual(view.canals.map(c => [c.name, c.type, c.status]), [['Prinsengracht', 'canal', 'mastered']]);
++  assert.deepEqual(view.streets.map(s => s.name), ['Damrak', 'Zeedijk'], 'mastered streets sorted by Dutch name');
++  // 5 place items (Prinsengracht, Herengracht, Keizersgracht, Damrak, Zeedijk), 3 mastered
++  assert.equal(view.learning, 5 - 3);
++  assert.equal(view.due, 1, 'Herengracht is due');
++  assert.equal(view.empty, false);
++});
++
++test('a place due exactly now counts as due, one millisecond later does not', () => {
++  const states = [
++    state('Herengracht', 'street', { dueAt: NOW }), // dueAt <= now -> due
++    state('Keizersgracht', 'street', { dueAt: NOW + 1 }), // just over -> mastery 1 -> mastered
++  ];
++  const view = progressView([], states, [], NOW);
++  assert.equal(view.due, 1);
++  assert.deepEqual(view.streets.map(s => s.name), ['Keizersgracht']);
++  assert.equal(view.learning, 2 - 1, 'the due place is learning, not mastered');
++});
++
++test('namesLearned needs at least one repetition and a name', () => {
++  const unnamed = state('', 'street', { repetitions: 5, featureSnapshot: { name: '', type: 'street', cityId: 'amsterdam', center: [52.37, 4.88] } });
++  const view = progressView([], [state('Named', 'street', { repetitions: 1 }), unnamed], [], NOW);
++  assert.equal(view.namesLearned, 1, 'repetitions 1 counts, an empty name does not');
++  assert.equal(view.learning, 1, 'the unnamed state is not a place item either');
++});
++
++test('the streak counts days that only an answer or only a review state covers', () => {
++  assert.equal(progressView([], [], [event(at(-1, 9))], NOW).streak, 1, 'a day with only a review event');
++  const onlyState = state('Herengracht', 'street', { lastReviewedAt: at(-1, 9) });
++  assert.equal(progressView([], [onlyState], [], NOW).streak, 1, 'a day with only a review state');
++  assert.equal(progressView([], [onlyState], [event(at(0, 9))], NOW).streak, 2, 'event today plus state yesterday');
++});
++
++test('a learned name is per city and case-insensitive', () => {
++  const amsterdam = state('Keizersgracht', 'street', { repetitions: 1 });
++  const Haarlem = state('Keizersgracht', 'street', { repetitions: 1, featureSnapshot: { name: 'Keizersgracht', type: 'street', cityId: 'haarlem', center: [52.38, 4.63] } });
++  const upper = state('KEIZERSGRACHT', 'street', { repetitions: 1 });
++  const view = progressView([], [amsterdam, Haarlem, upper], [], NOW);
++  // amsterdam|keizersgracht and Haarlem|keizersgracht = 2; the upper-case one is the amsterdam key again
++  assert.equal(view.namesLearned, 2);
++});
++
++test('only water and street places count as learning or due', () => {
++  const states = [
++    state('Vondelpark', 'park'), // mastered, but a park is not a place
++    state('Sarphatipark', 'park', { repetitions: 1 }), // learning park
++    state('Westerpark', 'park', { dueAt: at(-1) }), // due park
++    state('Prinsengracht', 'canal', { dueAt: at(-1) }), // due canal: the only place item
++  ];
++  const view = progressView([], states, [], NOW);
++  assert.equal(view.due, 1, 'the due park is not counted');
++  assert.equal(view.learning, 1, 'place items = 1 (the canal), mastered = 0');
++  assert.deepEqual(view.canals, []);
++  assert.deepEqual(view.streets, []);
++});
++
++test('every water and street type lands in its list, and no other type does', () => {
++  const mk = (name: string, type: FeatureType) => state(name, type); // all mastered: repetitions 3, not due
++  const view = progressView([], [
++    mk('Amstel', 'canal'), mk('Gracht', 'water'),
++    mk('Straat', 'street'), mk('Laan', 'boulevard'), mk('Pad', 'avenue'), mk('Plein', 'square'), mk('Brug', 'bridge'),
++    mk('Park', 'park'), mk('Museum', 'museum'),
++  ], [], NOW);
++  assert.deepEqual(view.canals.map(c => c.type).sort(), ['canal', 'water']);
++  assert.deepEqual(view.streets.map(s => s.type).sort(), ['avenue', 'boulevard', 'bridge', 'square', 'street']);
++  assert.equal(view.learning, 0);
++  assert.equal(view.due, 0);
++});
++
++test('canals and streets are sorted in Dutch order, not code order', () => {
++  const view = progressView([], [
++    state('Zwaluw', 'canal'), state('élan', 'canal'),
++    state('Zebra', 'street'), state('apple', 'street'),
++  ], [], NOW);
++  // plain code order would give Zwaluw < élan and Zebra < apple
++  assert.deepEqual(view.canals.map(c => c.name), ['élan', 'Zwaluw']);
++  assert.deepEqual(view.streets.map(s => s.name), ['apple', 'Zebra']);
++});
++
++test('the streak counts back from today or yesterday and stops at a gap', () => {
++  const streakOf = (...endedAts: number[]) => progressView(endedAts.map((t, i) => ride(`r${i}`, t)), [], [], NOW).streak;
++  assert.equal(streakOf(at(0, 11)), 1, 'today only');
++  assert.equal(streakOf(at(-1, 18)), 1, 'yesterday only: the streak is not lost before today\'s ride');
++  assert.equal(streakOf(at(0, 11), at(-1, 18), at(-2, 9)), 3, 'three consecutive days');
++  assert.equal(streakOf(at(0, 11), at(-3, 9)), 1, 'a two-day gap breaks the streak');
++  assert.equal(streakOf(at(2, 9)), 0, 'a future ride is not activity yet');
++});
++
++test('rideWhen says Today, Yesterday, or the date', () => {
++  assert.equal(rideWhen(at(0, 14, 5), NOW), 'Today, 14:05');
++  assert.equal(rideWhen(at(-1, 9, 12), NOW), 'Yesterday, 09:12');
++  // 13 June 2026 is a Saturday -> en-GB "Sat 13 Jun"
++  assert.equal(rideWhen(at(-2, 9, 0), NOW), 'Sat 13 Jun');
++  // midnight boundaries: late yesterday is still Yesterday, early today is Today
++  const midnight = new Date(2026, 5, 15, 0, 0, 0).getTime();
++  assert.equal(rideWhen(new Date(2026, 5, 14, 23, 59, 59).getTime(), midnight), 'Yesterday, 23:59');
++  assert.equal(rideWhen(midnight, midnight), 'Today, 00:00');
++  // Across a DST change a local day span is 23h or 25h, still one calendar day, in any time zone
++  // (spring forward 2026-03-29, fall back 2026-10-25 in Europe; 23/24/25h all round to 1 day)
++  assert.equal(rideWhen(new Date(2026, 2, 29, 12).getTime(), new Date(2026, 2, 30, 12).getTime()), 'Yesterday, 12:00');
++  assert.equal(rideWhen(new Date(2026, 9, 25, 12).getTime(), new Date(2026, 9, 26, 12).getTime()), 'Yesterday, 12:00');
++  // ended later than now but on the next calendar day (a clock put back): still Today
++  assert.equal(rideWhen(at(1, 0, 15), at(0, 0, 30)), 'Today, 00:15');
++});
++
++test('plural picks the singular only at exactly one', () => {
++  assert.equal(plural(1, 'ride'), '1 ride');
++  assert.equal(plural(2, 'ride'), '2 rides');
++  assert.equal(plural(0, 'ride'), '0 rides');
++  assert.equal(plural(1000, 'stamp'), '1,000 stamps');
++  assert.equal(plural(2, 'kind', 'kinderen'), '2 kinderen');
++});
++
++test('isStampCollection accepts only objects with both functions', () => {
++  const coll = (): StampCollection => ({ progress: () => ({ earned: 0, total: 0 }), all: () => [] });
++  assert.equal(isStampCollection(coll()), true);
++  assert.equal(isStampCollection({ progress: () => ({ earned: 0, total: 0 }), all: () => [] }), true);
++  assert.equal(isStampCollection(null), false);
++  assert.equal(isStampCollection(undefined), false);
++  assert.equal(isStampCollection({}), false);
++  assert.equal(isStampCollection({ progress: () => ({ earned: 0, total: 0 }) }), false);
++  assert.equal(isStampCollection({ progress: () => ({ earned: 0, total: 0 }), all: () => [], extra: 1 }), true);
++  assert.equal(isStampCollection({ progress: 'x', all: () => [] }), false);
++});
++
++test('pickStampCollection takes the first shaped export, module itself last', () => {
++  const coll = (): StampCollection => ({ progress: () => ({ earned: 0, total: 0 }), all: () => [] });
++  const a = coll(), b = coll(), c = coll(), d = coll();
++  assert.equal(pickStampCollection({ CanalCollection: a, collection: b }), a);
++  assert.equal(pickStampCollection({ collection: b, poiCollection: c }), b);
++  assert.equal(pickStampCollection({ poiCollection: c, default: d }), c);
++  assert.equal(pickStampCollection({ default: d }), d);
++  assert.equal(pickStampCollection(a), a, 'the module itself can be the collection');
++  assert.equal(pickStampCollection({ CanalCollection: 'nope', collection: b }), b, 'an unshaped name is skipped');
++  assert.equal(pickStampCollection({}), null);
++  assert.equal(pickStampCollection(null), null);
++  assert.equal(pickStampCollection({ CanalCollection: 'nope' }), null);
++});
+diff --git a/src/progress/stamps.test.ts b/src/progress/stamps.test.ts
+new file mode 100644
+index 0000000000..10673b7778
+--- /dev/null
++++ b/src/progress/stamps.test.ts
+@@ -0,0 +1,219 @@
++// node --import tsx --test src/progress/stamps.test.ts
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import {
++  LANDMARKS_URL, loadLocalStamps, loadPool, stampView,
++} from './stamps.ts';
++import {
++  POI_STAMP_POOL_STORAGE_KEY, POI_STAMPS_STORAGE_KEY,
++  type CollectibleFeature, type PoolEntry, type StampRecord,
++} from '../canalRecall/collection/poiCollection.ts';
++
++// loadPool caches the fetched pool in a module-level promise, so cases that
++// need a fresh cache import the module again with a query string (written as
++// a concatenation so the path stays a plain './stamps.ts' literal).
++let freshCount = 0;
++const freshStamps = () => import('./stamps.ts' + `?fresh=${++freshCount}`) as Promise<typeof import('./stamps.ts')>;
++
++const memoryStorage = () => {
++  const map = new Map<string, string>();
++  return { getItem: (k: string) => map.get(k) ?? null, setItem: (k: string, v: string) => { map.set(k, v); }, map };
++};
++
++const originalLocalStorage = Object.getOwnPropertyDescriptor(globalThis, 'localStorage');
++const originalFetch = Object.getOwnPropertyDescriptor(globalThis, 'fetch');
++const installGlobal = (name: 'localStorage' | 'fetch', value: unknown) => {
++  Object.defineProperty(globalThis, name, { value, configurable: true, writable: true });
++};
++const restoreGlobals = () => {
++  if (originalLocalStorage) Object.defineProperty(globalThis, 'localStorage', originalLocalStorage);
++  else delete (globalThis as Record<string, unknown>).localStorage;
++  if (originalFetch) Object.defineProperty(globalThis, 'fetch', originalFetch);
++  else delete (globalThis as Record<string, unknown>).fetch;
++};
++
++interface FakeResponse { ok: boolean; json(): Promise<unknown> }
++const fakeFetch = (respond: (url: string) => Promise<FakeResponse> | FakeResponse) => {
++  const calls: string[] = [];
++  const fetcher = (async (url: string) => { calls.push(url); return respond(url); }) as unknown as typeof fetch;
++  return { fetcher, calls };
++};
++const okJson = (body: unknown): FakeResponse => ({ ok: true, json: async () => body });
++
++const feature = (id: string, name: string, extra: Partial<CollectibleFeature> = {}): CollectibleFeature => ({
++  id, name, center: [52.3729, 4.8936], wikipediaUrl: `https://en.wikipedia.org/wiki/${name}`, wikipediaExtract: 'Text.', ...extra,
++});
++
++const record = (id: string, lastEarnedAt: number): StampRecord => ({
++  id, kind: 'poi', name: id.toUpperCase(), firstEarnedAt: 10, lastEarnedAt, how: 'arrived', count: 1,
++});
++
++test('stampView lists records newest first and counts progress against the pool', () => {
++  const view = stampView([record('a', 50), record('b', 90)], [
++    { id: 'a', tier: 'alist' }, { id: 'b', tier: 'other' }, { id: 'c', tier: 'other' },
++  ]);
++  assert.deepEqual(view.records.map(r => r.id), ['b', 'a'], 'newest first');
++  assert.deepEqual(view.all().map(r => r.id), ['b', 'a']);
++  assert.deepEqual(view.progress(), {
++    earned: 2, total: 3, byTier: { alist: { earned: 1, total: 1 }, other: { earned: 1, total: 2 } },
++  });
++  const empty = stampView([], [{ id: 'a', tier: 'alist' }]);
++  assert.deepEqual(empty.progress(), {
++    earned: 0, total: 1, byTier: { alist: { earned: 0, total: 1 }, other: { earned: 0, total: 0 } },
++  });
++});
++
++test('loadPool returns the stored pool snapshot without fetching', async () => {
++  const storage = memoryStorage();
++  storage.setItem(POI_STAMP_POOL_STORAGE_KEY, JSON.stringify([['a', 1], ['b', 0]]));
++  installGlobal('localStorage', storage);
++  try {
++    const { fetcher, calls } = fakeFetch(() => okJson([]));
++    const pool = await loadPool(fetcher);
++    assert.deepEqual(pool, [{ id: 'a', tier: 'alist' }, { id: 'b', tier: 'other' }]);
++    assert.deepEqual(calls, [], 'the snapshot means no fetch');
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('loadPool fetches the extract once and reuses it for the life of the page', async () => {
++  installGlobal('localStorage', memoryStorage()); // no snapshot
++  try {
++    const first = fakeFetch(() => okJson([feature('a', 'Alpha')]));
++    const pool = await loadPool(first.fetcher);
++    assert.deepEqual(pool.map(p => p.id), ['a']);
++    assert.deepEqual(first.calls, [LANDMARKS_URL]);
++    const second = fakeFetch(() => okJson([feature('b', 'Beta')]));
++    const again = await loadPool(second.fetcher);
++    assert.deepEqual(again.map(p => p.id), ['a'], 'the pool from the first fetch is kept');
++    assert.deepEqual(second.calls, [], 'no second fetch');
++    assert.equal(first.calls.length, 1, 'still one fetch in total');
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('loadPool from a fresh page: a failed response or a thrown fetch gives an empty pool', async () => {
++  installGlobal('localStorage', memoryStorage());
++  try {
++    const notOk = fakeFetch(() => ({ ok: false, json: async () => [feature('a', 'Alpha')] }));
++    const freshA = await freshStamps();
++    assert.deepEqual(await freshA.loadPool(notOk.fetcher), []);
++    assert.equal(notOk.calls.length, 1);
++
++    const throws = fakeFetch(() => { throw new Error('offline'); });
++    const freshB = await freshStamps();
++    assert.deepEqual(await freshB.loadPool(throws.fetcher), []);
++    assert.equal(throws.calls.length, 1);
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('loadPool from a fresh page: a stored snapshot wins over the fetch', async () => {
++  const storage = memoryStorage();
++  const snapshot: PoolEntry[] = [{ id: 'x', tier: 'other' }];
++  storage.setItem(POI_STAMP_POOL_STORAGE_KEY, JSON.stringify(snapshot.map(p => [p.id, p.tier === 'alist' ? 1 : 0])));
++  installGlobal('localStorage', storage);
++  try {
++    const { fetcher, calls } = fakeFetch(() => okJson([feature('a', 'Alpha')]));
++    const fresh = await freshStamps();
++    assert.deepEqual(await fresh.loadPool(fetcher), snapshot);
++    assert.deepEqual(calls, []);
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('a failed fetch is remembered: the next loadPool on the same page does not fetch again', async () => {
++  installGlobal('localStorage', memoryStorage()); // no snapshot
++  try {
++    const fresh = await freshStamps();
++    const failing = fakeFetch(() => ({ ok: false, json: async () => [] }));
++    assert.deepEqual(await fresh.loadPool(failing.fetcher), []);
++    const next = fakeFetch(() => okJson([feature('a', 'Alpha')]));
++    assert.deepEqual(await fresh.loadPool(next.fetcher), [], 'the failed result is kept for the page');
++    assert.deepEqual(next.calls, [], 'no second fetch after a failure');
++    assert.equal(failing.calls.length, 1);
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('a localStorage that throws when touched still gives a pool and no error', async () => {
++  Object.defineProperty(globalThis, 'localStorage', { configurable: true, get() { throw new Error('blocked'); } });
++  try {
++    const fresh = await freshStamps();
++    const { fetcher, calls } = fakeFetch(() => okJson([feature('a', 'Rijksmuseum', { wikidata: 'Q190804' })]));
++    assert.deepEqual((await fresh.loadPool(fetcher)).map(p => p.id), ['a'], 'the fetch still runs');
++    assert.deepEqual(calls, [LANDMARKS_URL]);
++    const freshFailing = await freshStamps();
++    const failing = fakeFetch(() => ({ ok: false, json: async () => [] }));
++    assert.deepEqual(await freshFailing.loadPool(failing.fetcher), [], 'a failed fetch is an empty pool, not an error');
++    const freshLocal = await freshStamps();
++    const globalFake = fakeFetch(() => okJson([feature('a', 'Rijksmuseum', { wikidata: 'Q190804' })]));
++    installGlobal('fetch', globalFake.fetcher);
++    const view = await freshLocal.loadLocalStamps();
++    assert.deepEqual(view.all(), [], 'no stamps readable from blocked storage');
++    assert.deepEqual(view.progress(), {
++      earned: 0, total: 1, byTier: { alist: { earned: 0, total: 1 }, other: { earned: 0, total: 0 } },
++    });
++    assert.deepEqual(globalFake.calls, [LANDMARKS_URL]);
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('the fetched extract goes through collectiblePool: thin and far features are not in the pool', async () => {
++  installGlobal('localStorage', memoryStorage()); // no snapshot
++  try {
++    const fresh = await freshStamps();
++    const { fetcher } = fakeFetch(() => okJson([
++      feature('a', 'Rijksmuseum', { wikidata: 'Q190804' }), // teachable, A-list by name
++      feature('b', 'Bare Name', { wikipediaUrl: undefined, wikipediaExtract: undefined, funFact: '' }), // not a teachable destination
++      feature('c', 'Far Fort', { center: [52.2, 5.2] }), // more than 4 km from the centre
++    ]));
++    const pool = await fresh.loadPool(fetcher);
++    assert.deepEqual(pool.map(p => [p.id, p.tier]), [['a', 'alist']]);
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('loadLocalStamps reads stamps and the stored pool from localStorage', async () => {
++  const storage = memoryStorage();
++  storage.setItem(POI_STAMPS_STORAGE_KEY, JSON.stringify({
++    a: { id: 'a', kind: 'poi', name: 'Alpha', firstEarnedAt: 5, lastEarnedAt: 5, how: 'named', count: 1 },
++  }));
++  storage.setItem(POI_STAMP_POOL_STORAGE_KEY, JSON.stringify([['a', 1], ['b', 0]]));
++  installGlobal('localStorage', storage);
++  try {
++    const view = await loadLocalStamps();
++    assert.deepEqual(view.all().map(r => r.id), ['a']);
++    assert.equal(view.progress().earned, 1);
++    assert.equal(view.progress().total, 2);
++  } finally {
++    restoreGlobals();
++  }
++});
++
++test('loadLocalStamps from a fresh page fetches the pool when no snapshot is stored', async () => {
++  const storage = memoryStorage();
++  storage.setItem(POI_STAMPS_STORAGE_KEY, JSON.stringify({
++    a: { id: 'a', kind: 'poi', name: 'Alpha', firstEarnedAt: 5, lastEarnedAt: 5, how: 'named', count: 1 },
++  }));
++  installGlobal('localStorage', storage);
++  const { fetcher, calls } = fakeFetch(() => okJson([feature('a', 'Alpha')]));
++  installGlobal('fetch', fetcher);
++  try {
++    const fresh = await freshStamps();
++    const view = await fresh.loadLocalStamps();
++    assert.deepEqual(view.all().map(r => r.id), ['a']);
++    assert.equal(view.progress().earned, 1, 'the fetched pool has the one landmark');
++    assert.equal(view.progress().total, 1);
++    assert.deepEqual(calls, [LANDMARKS_URL]);
++  } finally {
++    restoreGlobals();
++  }
++});
