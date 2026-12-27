@@ -1,0 +1,7128 @@
+{
+ "0363100012064417": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012064417",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "tiled",
+  "unsure": [
+   "balconies",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012065130": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012065130",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012065567": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012065567",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012066258": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012066258",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012066649": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012066649",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012061973": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012061973",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012061995": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012061995",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "flat",
+  "unsure": [
+   "view",
+   "top"
+  ],
+  "view": "side",
+  "windows_across": null
+ },
+ "0363100012063071": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012063071",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012063820": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012063820",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 18
+ },
+ "0363100012064292": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012064292",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 13
+ },
+ "0363100012066712": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012066712",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012067068": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012067068",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "gable",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012067476": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012067476",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012067779": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012067779",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012068732": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012068732",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012069453": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012069453",
+  "storeys": null,
+  "storeys_seen": 6,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 10
+ },
+ "0363100012069472": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012069472",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012069524": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012069524",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "gable",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012070128": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012070128",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012070463": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012070463",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012072893": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "home",
+  "photo": "0363100012072893",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012072970": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012072970",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012074015": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012074015",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012074709": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012074709",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012074774": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012074774",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 17
+ },
+ "0363100012070928": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012070928",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012071668": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012071668",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012071966": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012071966",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "tiled",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012072109": {
+  "balconies": 2,
+  "bay_windows": 2,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012072109",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 14
+ },
+ "0363100012072660": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012072660",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 0
+ },
+ "0363100012074818": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012074818",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "dormers",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012075107": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012075107",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 23
+ },
+ "0363100012075294": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012075294",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012075603": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012075603",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012075930": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012075930",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012076301": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012076301",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012076302": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012076302",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012076908": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012076908",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "balconies"
+  ],
+  "view": "side",
+  "windows_across": 0
+ },
+ "0363100012077824": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012077824",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012078020": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012078020",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "gable",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "side",
+  "windows_across": 2
+ },
+ "0363100012078155": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012078155",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012079596": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012079596",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012079920": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012079920",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012080335": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012080335",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012081306": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012081306",
+  "storeys": null,
+  "storeys_seen": 6,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 10
+ },
+ "0363100012081743": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012081743",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen",
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012083568": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012083568",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "gable",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012084132": {
+  "balconies": null,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012084132",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012084756": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012084756",
+  "storeys": 7,
+  "storeys_seen": 7,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012084790": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012084790",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "side",
+  "windows_across": 0
+ },
+ "0363100012084818": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012084818",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012085639": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012085639",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012086045": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012086045",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012086074": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012086074",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "gable",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012086997": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012086997",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012087781": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012087781",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012087993": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012087993",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "top",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012088035": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012088035",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "windows_across",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012088131": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012088131",
+  "storeys": null,
+  "storeys_seen": 6,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012088681": {
+  "balconies": null,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012088681",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012093491": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012093491",
+  "storeys": null,
+  "storeys_seen": 6,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012093651": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012093651",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012094362": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012094362",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "view"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012094391": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012094391",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012096166": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012096166",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [
+   "view",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012097002": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012097002",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [],
+  "view": "side",
+  "windows_across": 1
+ },
+ "0363100012097220": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012097220",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012097280": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012097280",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012097347": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 5,
+  "ground": "shop",
+  "photo": "0363100012097347",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "windows_across",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012097464": {
+  "balconies": 4,
+  "bay_windows": 0,
+  "dormers": 4,
+  "ground": "home",
+  "photo": "0363100012097464",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "tiled",
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 12
+ },
+ "0363100012097653": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012097653",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012098057": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012098057",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012098259": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012098259",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012098759": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012098759",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [
+   "windows_across",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012098805": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012098805",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012098962": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012098962",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012099206": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012099206",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012099258": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012099258",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012099392": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012099392",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012099490": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012099490",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012101846": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012101846",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012102476": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012102476",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012102932": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012102932",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012103105": {
+  "balconies": 0,
+  "bay_windows": 2,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012103105",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012103717": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012103717",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012099544": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012099544",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012099914": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012099914",
+  "storeys": 7,
+  "storeys_seen": 7,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012100120": {
+  "balconies": 3,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012100120",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "tiled",
+  "unsure": [
+   "windows_across",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 10
+ },
+ "0363100012100497": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012100497",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012101536": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012101536",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012104594": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012104594",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012104663": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012104663",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "tiled",
+  "unsure": [],
+  "view": "side",
+  "windows_across": 1
+ },
+ "0363100012106344": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012106344",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012107044": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012107044",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012107743": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012107743",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "cornice",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 12
+ },
+ "0363100012108957": {
+  "balconies": null,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012108957",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012109125": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012109125",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012109184": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012109184",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012109511": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012109511",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012109573": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012109573",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012114073": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012114073",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012114256": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012114256",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012114829": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012114829",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012115542": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012115542",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [],
+  "view": "side",
+  "windows_across": 3
+ },
+ "0363100012115783": {
+  "balconies": 4,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012115783",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": null,
+  "unsure": [
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012110122": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012110122",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012110801": {
+  "balconies": 0,
+  "bay_windows": 2,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012110801",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012113082": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012113082",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012113133": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012113133",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012113618": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012113618",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012115810": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012115810",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012117496": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012117496",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012117498": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012117498",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012117851": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012117851",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "gable",
+  "unsure": [
+   "top",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012118042": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012118042",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [
+   "bay_windows",
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012118150": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012118150",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012118941": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012118941",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012119219": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012119219",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012119704": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012119704",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012120098": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012120098",
+  "storeys": null,
+  "storeys_seen": 6,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 12
+ },
+ "0363100012122849": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012122849",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012123270": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012123270",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012124441": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012124441",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012124842": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012124842",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012124885": {
+  "balconies": 4,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012124885",
+  "storeys": 7,
+  "storeys_seen": 7,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012121060": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012121060",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "gable",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012121676": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012121676",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012122674": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012122674",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012122743": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012122743",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012122816": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012122816",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012126811": {
+  "balconies": null,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012126811",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "bay_windows"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012126945": {
+  "balconies": 3,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012126945",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "flat",
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012127257": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012127257",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012127790": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012127790",
+  "storeys": 7,
+  "storeys_seen": 7,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 11
+ },
+ "0363100012128384": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012128384",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012125230": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012125230",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "top",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012125686": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012125686",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012125926": {
+  "balconies": 2,
+  "bay_windows": 2,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012125926",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012126525": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012126525",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [
+   "view"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012126608": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012126608",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012128832": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012128832",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012130582": {
+  "balconies": 4,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012130582",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012132071": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012132071",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012132308": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012132308",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012132560": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012132560",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "gable",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012132812": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012132812",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012133871": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012133871",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012134103": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012134103",
+  "storeys": 7,
+  "storeys_seen": 7,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012135013": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012135013",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "view": "side",
+  "windows_across": 1
+ },
+ "0363100012135655": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012135655",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012136106": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012136106",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012136182": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012136182",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012136962": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012136962",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "balconies",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012137039": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012137039",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 16
+ },
+ "0363100012137121": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012137121",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012138284": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012138284",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012138401": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012138401",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "tiled",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012139830": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012139830",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012141334": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012141334",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "side",
+  "windows_across": null
+ },
+ "0363100012141539": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012141539",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [
+   "ground"
+  ],
+  "view": "side",
+  "windows_across": 2
+ },
+ "0363100012141772": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012141772",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012142916": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012142916",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012142974": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012142974",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012143090": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012143090",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012143359": {
+  "balconies": 2,
+  "bay_windows": 1,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012143359",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012143360": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012143360",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012143406": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012143406",
+  "storeys": 5,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012143844": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012143844",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "top",
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012143961": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012143961",
+  "storeys": null,
+  "storeys_seen": 7,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012146165": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012146165",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012149626": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012149626",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012149837": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012149837",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "tiled",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012150677": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012150677",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012150775": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012150775",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012151107": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012151107",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012146224": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012146224",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012146524": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012146524",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012147606": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012147606",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012148356": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012148356",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "storeys"
+  ],
+  "view": "side",
+  "windows_across": 0
+ },
+ "0363100012148827": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": null,
+  "photo": "0363100012148827",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012151564": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012151564",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012152073": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012152073",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012152074": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012152074",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012152451": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012152451",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012152672": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012152672",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012152689": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012152689",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012152713": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012152713",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012152759": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012152759",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012153078": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012153078",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012153167": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012153167",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "gable",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012153173": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012153173",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012153256": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012153256",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012153783": {
+  "balconies": null,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012153783",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012154608": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012154608",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012155428": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012155428",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012155430": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012155430",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "windows_across",
+   "top",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012155462": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012155462",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012155592": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012155592",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012155629": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012155629",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012155737": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012155737",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012155907": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012155907",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012155928": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012155928",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012156290": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012156290",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012156292": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012156292",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012156338": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": null,
+  "photo": "0363100012156338",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "slate",
+  "unsure": [
+   "view",
+   "top",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012156474": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012156474",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012156643": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012156643",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "storeys",
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012156849": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012156849",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012156935": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "home",
+  "photo": "0363100012156935",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012157093": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012157093",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012157625": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "home",
+  "photo": "0363100012157625",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "balconies",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012157663": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012157663",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012157831": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012157831",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012157925": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012157925",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012158027": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "shop",
+  "photo": "0363100012158027",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012158059": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012158059",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012158358": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012158358",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012158718": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012158718",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012158719": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012158719",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012158751": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "shop",
+  "photo": "0363100012158751",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "windows_across",
+   "balconies",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012159083": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012159083",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012159205": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012159205",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012159362": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012159362",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012159381": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012159381",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012159442": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012159442",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012159601": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012159601",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012159775": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012159775",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "storeys",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012159821": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012159821",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012159853": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012159853",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012159918": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012159918",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012159986": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012159986",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012160030": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012160030",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012160222": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012160222",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012160381": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012160381",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012160412": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 4,
+  "ground": "home",
+  "photo": "0363100012160412",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "windows_across",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012160445": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012160445",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012160475": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012160475",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012160685": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012160685",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012161024": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012161024",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012161255": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012161255",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012161863": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012161863",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012161928": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012161928",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012162014": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012162014",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012162100": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012162100",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012162167": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012162167",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012161303": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012161303",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012161325": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012161325",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012161430": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012161430",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "windows_across",
+   "top",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012161580": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012161580",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [
+   "storeys"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012161795": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012161795",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012162273": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012162273",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012162387": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012162387",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012162599": {
+  "balconies": null,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012162599",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012162750": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012162750",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012163129": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012163129",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012163198": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012163198",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012163459": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012163459",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012163482": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012163482",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012163716": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012163716",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012163775": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012163775",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012164734": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012164734",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012164809": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012164809",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012164883": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 3,
+  "ground": "shop",
+  "photo": "0363100012164883",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012164886": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012164886",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012165319": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012165319",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "balconies",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012164095": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012164095",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012164141": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012164141",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012164359": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012164359",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012164564": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012164564",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012164634": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012164634",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012165840": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012165840",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "top",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012165841": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012165841",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012166096": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012166096",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "balconies",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012166142": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012166142",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012166899": {
+  "balconies": null,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012166899",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "bay_windows"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012165558": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012165558",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012165657": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012165657",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012165678": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012165678",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012165692": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012165692",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012165735": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012165735",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012167445": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012167445",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012167459": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012167459",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012167544": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012167544",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ },
+ "0363100012167883": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012167883",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012168080": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012168080",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "gable",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012166937": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012166937",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012166975": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "shop",
+  "photo": "0363100012166975",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012166980": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012166980",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012167142": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012167142",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "tiled",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012167161": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012167161",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012168095": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012168095",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012168117": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012168117",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ },
+ "0363100012168178": {
+  "balconies": 2,
+  "bay_windows": 2,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012168178",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012168343": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012168343",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "view",
+   "windows_across"
+  ],
+  "view": "side",
+  "windows_across": 1
+ },
+ "0363100012168353": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012168353",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012168372": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012168372",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012168464": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012168464",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "side",
+  "windows_across": null
+ },
+ "0363100012168475": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012168475",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012168533": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012168533",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012168576": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012168576",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "view",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012168913": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012168913",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012168918": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012168918",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012168920": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012168920",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012169060": {
+  "balconies": 0,
+  "bay_windows": 2,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012169060",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 11
+ },
+ "0363100012169097": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012169097",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012168726": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012168726",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012168754": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012168754",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012168770": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012168770",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012168773": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012168773",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012168880": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012168880",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012169106": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012169106",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012169162": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012169162",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012169179": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012169179",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012169247": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012169247",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012169290": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012169290",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012169300": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012169300",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012169302": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012169302",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012169545": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012169545",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012169827": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012169827",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012169841": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012169841",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012170404": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012170404",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012170407": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012170407",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012170474": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012170474",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012170544": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012170544",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012170545": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012170545",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012169897": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012169897",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012170225": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012170225",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012170229": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012170229",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012170371": {
+  "balconies": 0,
+  "bay_windows": 2,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012170371",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012170394": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012170394",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ },
+ "0363100012170760": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012170760",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012170809": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012170809",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012170889": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012170889",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012170894": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012170894",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012170974": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012170974",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012171212": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012171212",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012171317": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012171317",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012171426": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012171426",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012171463": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012171463",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012171485": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012171485",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012171638": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012171638",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012171711": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012171711",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012172142": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012172142",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012172406": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012172406",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012172449": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012172449",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012172460": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012172460",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012172574": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012172574",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012173419": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012173419",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012173881": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012173881",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012173895": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012173895",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012174603": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012174603",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012174644": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012174644",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012174645": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012174645",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012174662": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012174662",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012175030": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012175030",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012173923": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012173923",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012173938": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012173938",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012173991": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012173991",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012173992": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012173992",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012174174": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012174174",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012175133": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012175133",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012175161": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012175161",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012175261": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012175261",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "view",
+   "storeys_seen"
+  ],
+  "view": "side",
+  "windows_across": 0
+ },
+ "0363100012175381": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012175381",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012175474": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012175474",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012175487": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012175487",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012175585": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012175585",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012175811": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012175811",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "ground",
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012175812": {
+  "balconies": 0,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012175812",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "bay_windows",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012176338": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012176338",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012176339": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012176339",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012176340": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012176340",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012176391": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012176391",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012177521": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012177521",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012177525": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": null,
+  "photo": "0363100012177525",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012177526": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012177526",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012177902": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012177902",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012177962": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012177962",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ },
+ "0363100012178053": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012178053",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012178148": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012178148",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012178234": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012178234",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012178485": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012178485",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "top",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012178489": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012178489",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012178661": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012178661",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012178662": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012178662",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "view",
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012179060": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012179060",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012179067": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012179067",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012179125": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012179125",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "view",
+   "ground"
+  ],
+  "view": "side",
+  "windows_across": null
+ },
+ "0363100012179385": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012179385",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012179399": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012179399",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012179401": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012179401",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012179450": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012179450",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012179464": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012179464",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012179612": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012179612",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012179685": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012179685",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012179814": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012179814",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012179859": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012179859",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "storeys_seen",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012180097": {
+  "balconies": 2,
+  "bay_windows": 2,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012180097",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012180098": {
+  "balconies": null,
+  "bay_windows": 2,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012180098",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012180099": {
+  "balconies": 2,
+  "bay_windows": 2,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012180099",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012180601": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012180601",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012180743": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012180743",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012180945": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012180945",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012180952": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012180952",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181153": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012181153",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "gable",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012180368": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012180368",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012180370": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012180370",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012180373": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012180373",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "view"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012180506": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012180506",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012180600": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012180600",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012181309": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012181309",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181322": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012181322",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181324": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012181324",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "top",
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181332": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012181332",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181438": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012181438",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181439": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012181439",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012181445": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012181445",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012181446": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012181446",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181517": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012181517",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012181651": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012181651",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012181708": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012181708",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012181709": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012181709",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181741": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012181741",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181745": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012181745",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181747": {
+  "balconies": 1,
+  "bay_windows": 1,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012181747",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012181987": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012181987",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012182087": {
+  "balconies": 0,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012182087",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "windows_across",
+   "bay_windows",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012182294": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012182294",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012182335": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012182335",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012182359": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012182359",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012182502": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012182502",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012182843": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012182843",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012182913": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012182913",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012182924": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012182924",
+  "storeys": 8,
+  "storeys_seen": 8,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012183030": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012183030",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012183035": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012183035",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012183113": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012183113",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012185403": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012185403",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012190229": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012190229",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012204075": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012204075",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012233583": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012233583",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012233601": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012233601",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012233679": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012233679",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012233697": {
+  "balconies": 2,
+  "bay_windows": 1,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012233697",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012234998": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012234998",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "flat",
+  "unsure": [
+   "ground",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012207329": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012207329",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012213476": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012213476",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012222390": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012222390",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [],
+  "view": "side",
+  "windows_across": 0
+ },
+ "0363100012232429": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012232429",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "slate",
+  "unsure": [
+   "view",
+   "top",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 0
+ },
+ "0363100012233499": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012233499",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across",
+   "top",
+   "dormers",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012236231": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012236231",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012236333": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012236333",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012236447": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 2,
+  "ground": "shop",
+  "photo": "0363100012236447",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012236533": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012236533",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012236635": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012236635",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012235963": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 4,
+  "ground": "shop",
+  "photo": "0363100012235963",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "slate",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012236057": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012236057",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "balconies",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012236066": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012236066",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012236147": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012236147",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "tiled",
+  "unsure": [
+   "top",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012236179": {
+  "balconies": 2,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012236179",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "windows_across",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012236640": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012236640",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012236698": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012236698",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012236744": {
+  "balconies": 0,
+  "bay_windows": 2,
+  "dormers": 0,
+  "ground": "shop",
+  "photo": "0363100012236744",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012236777": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012236777",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012236826": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012236826",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012236847": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012236847",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 11
+ },
+ "0363100012236848": {
+  "balconies": 2,
+  "bay_windows": 2,
+  "dormers": 2,
+  "ground": "home",
+  "photo": "0363100012236848",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012236908": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012236908",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012236941": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012236941",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012236995": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012236995",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "tiled",
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012237072": {
+  "balconies": 3,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012237072",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "gable",
+  "unsure": [
+   "storeys",
+   "balconies",
+   "top"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012237115": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012237115",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012237134": {
+  "balconies": 3,
+  "bay_windows": 0,
+  "dormers": 3,
+  "ground": "home",
+  "photo": "0363100012237134",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "slate",
+  "unsure": [
+   "dormers"
+  ],
+  "view": "front",
+  "windows_across": 9
+ },
+ "0363100012237144": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": 1,
+  "ground": "home",
+  "photo": "0363100012237144",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012237230": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 1,
+  "ground": "shop",
+  "photo": "0363100012237230",
+  "storeys": 3,
+  "storeys_seen": 3,
+  "top": "cornice",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012237238": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012237238",
+  "storeys": null,
+  "storeys_seen": 4,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 5
+ },
+ "0363100012237371": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012237371",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012238347": {
+  "balconies": 0,
+  "bay_windows": 1,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012238347",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012240299": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012240299",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012241555": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012241555",
+  "storeys": 1,
+  "storeys_seen": 1,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "side",
+  "windows_across": 2
+ },
+ "0363100012245936": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012245936",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012249710": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012249710",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012249776": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012249776",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012251648": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012251648",
+  "storeys": null,
+  "storeys_seen": 3,
+  "top": null,
+  "unsure": [
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 6
+ },
+ "0363100012252878": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012252878",
+  "storeys": 5,
+  "storeys_seen": 5,
+  "top": "flat",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012241618": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012241618",
+  "storeys": null,
+  "storeys_seen": 5,
+  "top": null,
+  "unsure": [
+   "storeys_seen"
+  ],
+  "view": "front",
+  "windows_across": 11
+ },
+ "0363100012242645": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": "shop",
+  "photo": "0363100012242645",
+  "storeys": null,
+  "storeys_seen": 1,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012242993": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "other",
+  "photo": "0363100012242993",
+  "storeys": 2,
+  "storeys_seen": 2,
+  "top": "flat",
+  "unsure": [
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 2
+ },
+ "0363100012243514": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": null,
+  "photo": "0363100012243514",
+  "storeys": 7,
+  "storeys_seen": 7,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "storeys_seen",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 1
+ },
+ "0363100012244156": {
+  "balconies": 4,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012244156",
+  "storeys": 6,
+  "storeys_seen": 6,
+  "top": "flat",
+  "unsure": [
+   "storeys",
+   "windows_across"
+  ],
+  "view": "front",
+  "windows_across": 8
+ },
+ "0363100012570014": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012570014",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ },
+ "0363100012571527": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012571527",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012571528": {
+  "balconies": 0,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "home",
+  "photo": "0363100012571528",
+  "storeys": null,
+  "storeys_seen": 2,
+  "top": null,
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012571609": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012571609",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ },
+ "0363100012572095": {
+  "balconies": 3,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012572095",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "gable",
+  "unsure": [
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": 4
+ },
+ "0363100012253902": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012253902",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "hidden",
+  "windows_across": null
+ },
+ "0363100012253946": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": 0,
+  "ground": "home",
+  "photo": "0363100012253946",
+  "storeys": 4,
+  "storeys_seen": 4,
+  "top": "cornice",
+  "unsure": [],
+  "view": "front",
+  "windows_across": 3
+ },
+ "0363100012253954": {
+  "balconies": 1,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012253954",
+  "storeys": null,
+  "storeys_seen": 7,
+  "top": null,
+  "unsure": [
+   "storeys_seen",
+   "balconies"
+  ],
+  "view": "front",
+  "windows_across": null
+ },
+ "0363100012254654": {
+  "balconies": null,
+  "bay_windows": 0,
+  "dormers": null,
+  "ground": "other",
+  "photo": "0363100012254654",
+  "storeys": null,
+  "storeys_seen": 7,
+  "top": null,
+  "unsure": [
+   "windows_across",
+   "ground"
+  ],
+  "view": "front",
+  "windows_across": 7
+ },
+ "0363100012255028": {
+  "balconies": null,
+  "bay_windows": null,
+  "dormers": null,
+  "ground": null,
+  "photo": "0363100012255028",
+  "storeys": null,
+  "storeys_seen": null,
+  "top": null,
+  "unsure": [],
+  "view": "other",
+  "windows_across": null
+ }
+}
