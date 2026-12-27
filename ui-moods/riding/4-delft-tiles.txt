@@ -1,0 +1,17 @@
+Look at the image file screen.jpg in this folder. It is a phone screen of a cycling game about Amsterdam: you look down on a canal, the Prinsengracht, with a bike riding on the quay beside it.
+
+Generate one new picture with your image tool: the same moment as a finished, beautifully art-directed game screen. One upright phone screen, tall 9:19 format, the picture filling the whole frame. No phone body, no hand, no browser bars, no second screen beside it.
+
+Keep the same high view, the canal running up the picture, the trees, the roofs, and the bike in the middle, a little below centre. Keep the road ahead of the bike clear.
+
+On top of the view stand only these things:
+1. the street name: PRINSENGRACHT
+2. a small map
+3. the landmark's name: Westerkerk, with this one line under it: Tallest church tower in the city
+No other text, no buttons, no score, no logo.
+
+THE LOOK: Delft tiles. The city is painted in cobalt blue brushwork on white glazed tiles with fine joints and crackle. The names are painted by hand on a tile panel with small corner ornaments, and the map is one tile. The bike is the only thing in full colour.
+
+Go all the way with this look: lettering, colours, the map, how the name and the line are carried, and the colour and light of the city itself must all belong to it. It should look like the work of a designer with a strong opinion. Do not use: cream or white rounded cards, copper or terracotta accents, serif headlines, frosted glass, soft drop shadows, gradients behind text.
+
+Save the picture in this folder as 4-delft-tiles.jpg (or .png). Make exactly one picture and change no other file.
